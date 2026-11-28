@@ -2,44 +2,60 @@
 
 **Capítulo:** `23` — Ensayo III: La massmediatización de la política: su devenir hoy  
 **Sección:** Quinta Parte: De la opinión pública a las democracias mass-mediáticas  
-**Archivo editable:** [`libro/23_parte5_ensayo_3.md`](../../libro/23_parte5_ensayo_3.md) | **Extensión base (2006):** 9,359 palabras (folios 425–454)  
+**Archivo editable:** [`libro/23_parte5_ensayo_3.md`](../../libro/23_parte5_ensayo_3.md) | **Extensión base (2006):** 9,359 palabras (27 notas) → **borrador 2.ª ed.:** 10,564 palabras (folios 425–454, 32 notas al pie)  
 **Notas globales:** [`notas/NOTAS.md`](../NOTAS.md)
 
 ---
 
 ## Enfoque actual del capítulo (base 2006)
-*La massmediatización de la política: su devenir hoy* (epígrafes de Hitler, Ramoneda, Benhabib, Hardt/Negri, Mezzadra; apartados sobre banalización de la política como tecnología del biopoder, desintegración, legitimación y desplazamiento del aura).
+*La massmediatización de la política: su devenir hoy* (epígrafes de Hitler, Ramoneda, Benhabib, Hardt/Negri y Mezzadra; cuatro apartados: *La banalización de la política: una tecnología del biopoder*, *La massmediática y los procesos de desintegración*, *Problemas de legitimación en las democracias mediáticas* y *El aura no desaparece, se desplaza*).
 
-## Sugerencias de actualización y ampliación
-- [ ] En *La banalización de la política: una tecnología del biopoder*: actualizar las referencias coyunturales de 2006 (clase media venezolana / Partido Republicano de aquella época) con las nuevas dinámicas de guerra cognitiva, campañas algorítmicas, polarización afectiva y liderazgos de plataforma.
-- [ ] Incorporar a **Byung-Chul Han** (psicopolítica y estetización vacía de la política en redes), **Mark Fisher** (despolitización bajo el realismo capitalista) y **Slavoj Žižek** (cinismo posideológico y crisis de legitimación democrática).
-- [ ] En *El aura no desaparece, se desplaza* (`L127–198`): reflexionar sobre cómo el aura política se desplaza hoy hacia el creador digital, el micro-liderazgo viral y la performance permanente en pantalla, articulando como caso empírico el ciclo electoral de **Jordi Wild (*The Wild Project*)** en España (ver desglose completo abajo).
+## Plan de intervención editorial en 7 puntos (aplicado en borrador `en_revision`)
 
-### Desarrollo pautado: Caso Jordi Wild (*The Wild Project*) y desplazamiento contemporáneo del aura
-- **Ubicación principal recomendada:** Cuarto y último apartado de [`libro/23_parte5_ensayo_3.md`](../../libro/23_parte5_ensayo_3.md), **`### El aura no desaparece, se desplaza`** (`L127–198`).
-  * *Coordinación con otros capítulos (evitar repeticiones):* Desarrollar el argumento en profundidad aquí en `23`; dejar únicamente un guiño o remisión breve al actualizar el relevo histórico del aparato televisivo en [`19_parte4_ensayo_3.md`](19_parte4_ensayo_3.md) (*TV: ¿Dispositivo o aparato?*) o al tratar la colonización algorítmica de la esfera pública en [`22_parte5_ensayo_2.md`](22_parte5_ensayo_2.md) (*La colonización de la democracia*).
-- **Referencia empírica verificada (noviembre de 2026):** Convocatoria del creador de contenido **Jordi Wild** en su videopódcast *The Wild Project* a los principales candidatos a la presidencia del Gobierno de España (con participación de Pedro Sánchez, Alberto Núñez Feijóo y Ada Colau, y la aceptación inicial seguida de cancelación de última hora de Santiago Abascal, convertida en sí misma en hecho de campaña), bajo la premisa de conversaciones extensas (60–90+ minutos), íntegras, sin cortes pactados y **«sinceras, sin preguntas preparadas»**, acumulando millones de reproducciones en YouTube en el arranque de la campaña general.
-- **Puntos de engarce directo con el texto base de 2006 (`L127–198`):**
-  1. *Del «tribunal televisivo» a la mesa conversacional (`L133–148`):* Barreto analiza con Balandier (*El poder en escenas*) y Foucault (*Sobre la justicia popular*) cómo los noticieros y paneles políticos de la TV de 2006 calcaban la disposición espacial e ideológica del tribunal burgués (mesa interpuesta, periodista «investigador-fiscal», moderador «juez y árbitro»). Hoy ese dispositivo sufre desgaste de legitimidad y cede el paso a la intimidad simulada del estudio de *streaming*.
-  2. *«Instituciones improvisadas», «familiaridades» y artefacto afectivo (`L167–176`):* Barreto anticipa la emergencia de nuevos dispositivos de visualización que instalan *«vecindades, [...] instituciones improvisadas, familiaridades»* y cita a Omar Rincón sobre el medio como artefacto *«afectivo y lúdico»* que es a la vez *«negocio, narratividad, práctica cultural y minima moralia»*. El canal unipersonal masivo opera hoy como esa «institución improvisada» ante la que peregrinan los partidos tradicionales para alcanzar a audiencias juveniles desafectadas de la televisión lineal.
-  3. *La «cultura de la sospecha» y el fetiche del «tras bastidores» (`L195–197`):* En el cierre con Jesús Ibáñez sobre la conciencia desencantada que *«siempre imagina una trastienda»*, el reclamo de la entrevista «sin preguntas preparadas» capitaliza exactamente esa sospecha ciudadana frente al guion prefabricado de los grandes grupos mediáticos.
-- **Desarrollo conceptual en cuatro movimientos dialécticos (en concordancia con la posición del autor):**
-  1. *Crisis hegemónica del viejo monopolio enunciativo:* Que los aspirantes presidenciales se sometan al formato de un *youtuber* —y que ausencias o dudas de última hora alteren la agenda electoral— certifica el agotamiento simbólico del viejo complejo prensa-televisión como único consagrador de verosimilitud política.
-  2. *La «sinceridad sin guion» como nuevo pliegue del espectáculo («apariencia de novedad»):* Siguiendo a Balandier (`[^1]`, *«creación de apariencia de novedad»*) y Baudrillard, la ausencia de cuestionario previo no suprime la mediación ni restituye una transparencia desmediada: **desplaza el código escénico hacia la retórica de la autenticidad**. El tuteo coloquial, la larga duración y el gesto espontáneo operan como *significante-signo* de cercanía, diseñado además para trocearse luego en decenas de micro-clips virales.
-  3. *El medio sigue siendo el ventrílocuo (subsunción en feudos de plataforma):* Retomando la tesis vertebral del ensayo (`L59–61`: no basta juzgar la buena voluntad del comunicador concreto, porque *«la lógica de sentido del capital precede como sustancia a lo mediático»* y los medios *«son el ventrílocuo mismo»*), aunque el anfitrión actúe con autonomía frente a partidos y cadenas clásicas, el encuentro transcurre dentro de la infraestructura extractiva de una megaplataforma global (YouTube), regida por métricas de retención, monetización atencional y recomendación algorítmica. Engarzar aquí el diálogo con:
-     * **Byung-Chul Han** ([`han_unlp_infocracia.md`](../fuentes/han_unlp_infocracia.md)): paso de la acción comunicativa a la *infocracia* y psicopolítica del sujeto que «se cree libre y auténtico».
-     * **Yanis Varoufakis** ([`varoufakis_tecnofeudalismo_resena_cts.md`](../fuentes/varoufakis_tecnofeudalismo_resena_cts.md)): traslado de la contienda electoral hacia feudos privados en la nube (*capital-nube*).
-     * **Raul Anthony Olmedo Neri** ([`cuaderno_plc_n108.md`](../fuentes/cuaderno_plc_n108.md)): la *plataformización* como reconfiguración material y simbólica de la mediatización.
-  4. *Horizonte constituyente (espectador-suscriptor vs. cuerpo-potencia):* Conectando con `L33–37`, millones de visualizaciones digitales prolongan el «ritual estadístico» que reduce la multitud a masa cuantificable de espectadores serializados. Mudar la campaña del plató televisivo al set del *streamer* renueva mediadores y formatos, pero no quiebra por sí solo la asimetría entre enunciadores consagrados y públicos consumidores; la ruptura efectiva sigue dependiendo de la irrupción colectiva de los *cuerpos-potencia* y del devenir-pueblo de la multitud.
-- **Boceto base de prosa en la cadencia del autor (insumo para la Fase 2 de edición):**
-  > ¿Significa el descrédito del viejo plató televisivo la conquista de una palabra política por fin despojada de máscaras? Baste observar el hito reciente en las campañas electorales europeas —como la peregrinación en España de los principales aspirantes a la presidencia del Gobierno hacia el videopódcast *The Wild Project*, de Jordi Wild, bajo la divisa de una conversación extensa, «sincera y sin preguntas pactadas»— para advertir cómo el aura no se extingue, sino que muda de emplazamiento. Allí donde el tribunal informativo de las viejas cadenas exhibe sus costuras y despierta la sospecha ciudadana ante el guion prefabricado, emerge la «institución improvisada» del creador digital como nuevo árbitro de verosimilitud. Y es que la promesa misma de espontaneidad e intimidad sin cortes opera hoy como la más eficaz «apariencia de novedad»: no disuelve el dispositivo, sino que traslada la puesta en escena desde la solemnidad institucional hacia una psicopolítica de la cercanía, alojada ahora en la arquitectura algorítmica de las grandes plataformas que rentabilizan la atención y trocean la contienda pública en secuencias virales.
+- [x] **1. Unificación del encabezado de apertura (`L1`):**
+  * Sustituido el título partido en tres niveles (`# III LA` / `## MASSMEDIATIZACIÓN` / `# DE LA POLÍTICA: SU DEVENIR HOY`) por `# Ensayo III: La massmediatización de la política: su devenir hoy`.
 
-## Erratas y detalles técnicos heredados de 2006
-- [ ] Unificar el encabezado partido `# III LA` / `## MASSMEDIATIZACIÓN` / `# DE LA POLÍTICA: SU DEVENIR HOY`.
-- [ ] Corregir `Masmediática` (una sola `s`) → `Massmediática` y añadir punto final a la nota `[^8]` (L215).
+- [x] **2. Apartado 1 — *La banalización de la política: una tecnología del biopoder* (`L7–67`): anclaje temporal y tránsito de la *videocracia* a la campaña algorítmica:**
+  * En `L7` y `L47`: contextualizadas históricamente las referencias coyunturales de 2006 (segmentos de la clase media venezolana, el Partido Republicano estadounidense de aquella década y la escena constituyente venezolana de comienzos de siglo) y tendido puente hacia las derechas radicales de plataforma, las clientelas de la indignación programada y las fracturas contemporáneas de representación.
+  * En `L65` (tras Balandier y Baudrillard): articulado el salto del sondeo demoscópico de la *videocracia* hacia la psicometría del teléfono inteligente, la micro-segmentación electoral y los *dark ads* bajo la *infocracia* (**Byung-Chul Han**, `[^1b]`, retomado desde `07`), en convergencia con la ofensiva tecnocrática-ciberlibertaria analizada por **J. Orovitz Sanmartino** (`[^1c]`).
 
-## Autores, citas o frases adicionales por incluir
-- [ ] *(Añade aquí citas, argumentos o ideas propias para este capítulo.)*
+- [x] **3. Apartado 2 — *La massmediática y los procesos de desintegración* (`L69–97`): cámaras de eco y «ligazón sin lazo»:**
+  * Preservado íntegro el núcleo teórico de 2006 (Benhabib, Verón, Habermas, Deleuze y Guattari) e integrado en `L95` el puente sobre cómo las antiguas «opciones de audiencias» se radicalizan hoy en cámaras de eco y flujos algorítmicos personalizados que automatizan la «ligazón sin lazo» guattariana.
+
+- [x] **4. Apartado 3 — *Problemas de legitimación en las democracias mediáticas* (`L99–125`): incorporación de Mark Fisher junto a Žižek y Laclau:**
+  * En `L117` (entre la discusión con **Slavoj Žižek** sobre «el cauce de lo posible» y la tesis constituyente de Barreto sobre el devenir-pueblo de la multitud): introducido **Mark Fisher** (`[^10b]`, [`fisher_ucm_teknokultura.md`](../fuentes/fisher_ucm_teknokultura.md)) con las categorías de *realismo capitalista*, «mátrix comunicacional de sensaciones y estímulos» e «interpasividad» cómplice en las sociedades de control.
+
+- [x] **5. Apartado 4 — *El aura no desaparece, se desplaza* (`L127–201`): desarrollo central sobre Jordi Wild (*The Wild Project*) y la plataformización electoral:**
+  * En `L179`: engarzada la politización de los conflictos psíquicos señalada por Barreto con la crítica de Fisher a la «hedonía depresiva» posfordista.
+  * En `L197–201` (tras la «cultura de la sospecha» y la «trastienda» de Jesús Ibáñez en `L195`): desplegados en dos párrafos extensos + bisagra final los **4 movimientos dialécticos** sobre la peregrinación electoral en España (noviembre de 2026) al videopódcast *The Wild Project* de Jordi Wild bajo la promesa de charla larga «sincera, sin preguntas preparadas», el desplazamiento del «tribunal televisivo» a la «institución improvisada» del creador digital, la «apariencia de novedad» y psicopolítica de la cercanía (**Han**, `[^27b]`), la subsunción en la **plataformización** (**R. A. Olmedo Neri**, `[^27c]`, [`cuaderno_plc_n108.md`](../fuentes/cuaderno_plc_n108.md)) y en los feudos de *capital-nube* (**Y. Varoufakis**, `[^27c]`, retomado desde `08`), cerrando con la irrupción de los *cuerpos-potencia* y sus líneas de fuga.
+  * *Coordinación con otros capítulos:* Desarrollado a fondo aquí en `23`; dejar solo remisión breve si se alude al formato en [`19_parte4_ensayo_3.md`](19_parte4_ensayo_3.md) o [`22_parte5_ensayo_2.md`](22_parte5_ensayo_2.md).
+
+- [x] **6. Saneamiento ortotipográfico, erratas de imprenta de 2006 y ajuste sintáctico confirmado en `L69` (`L1–201`):**
+  * Aplicada la totalidad de correcciones detalladas abajo.
+
+- [x] **7. Uniformidad del aparato crítico y notas al pie (`L203–265`):**
+  * Conservada intacta la numeración `[^1]`–`[^27]`, añadidas las 5 notas temporales verificadas (`[^1b]`, `[^1c]`, `[^10b]`, `[^27b]`, `[^27c]`) y normalizados `Ibíd.`, `Op. cit.`, comillas latinas `«»`, `Vadell Hermanos` (`[^26]`) y punto final en `[^8]`.
+
+- [ ] **Términos nuevos que debutan en este capítulo (consolidar al aprobar en `mapa_obra.md` y evaluar para `31_glosario.md`):** *Realismo capitalista* (junto a *interpasividad* y *hedonía depresiva*, M. Fisher) y *Plataformización* (R. A. Olmedo Neri).
+
+---
+
+## Erratas y detalles técnicos heredados de 2006 (resueltos en borrador)
+- [x] **Encabezado de apertura partido:** unificado como `# Ensayo III: La massmediatización de la política: su devenir hoy` (`L1`).
+- [x] **Ajuste sintáctico confirmado (`L67`, antes `L69`):** corregido a *«...prácticas transformadoras de las que hoy nacen las prácticas de construcción de subjetividades políticas»*.
+- [x] **Grafía y cortes de línea en el cuerpo:** corregidos `costo-oportunidad` y `massmediática` (`L51`), `desterritorialización` (`L57`), `Valéry` (`L61`), `ético-epistemológicas` (`L79`), `*El Anti-Edipo*` (`L89`), `Qué error` (`L91`), `¿En qué son` (`L95`), `cómo puede` (`L101`), `este rasgo` (`L125`), `sofistas` (`L133`), `contrapuestos` (`L147`), `simbólico— no` (`L151`), `órganos-aparatos-máquinas` (`L153`), punto final en `L185`, `confrontan` (`L193`), rayas de inciso y comillas (`«»` / `""`).
+- [x] **Notas al pie:** punto final añadido en `[^8]`, estandarizados `Ibíd.` (`[^5]`, `[^6]`, `[^7]`), `Op. cit.` (`[^17]`, `[^19]`, `[^24]`), `pp. 47-48.` (`[^17]`), `Vadell Hermanos` (`[^26]`) y comillas latinas `«»`.
+
+## Pendientes de verificación bibliográfica y notas temporales (resolver al cierre antes de `estado: aprobado`)
+- [ ] **IDs temporales de notas al pie por renumerar al cierre (`L207–265`):** `[^1b]`, `[^1c]`, `[^10b]`, `[^27b]` y `[^27c]`.
+  * *Nota sobre folios e imprenta verificados:* Folios impresos verificados en `Teknokultura` (`pp. 256-257`, con páginas internas `51` y `52` de Caja Negra, 2018) y en `Revista CTS` (`pp. 224-226`). Editorial y ciudad de B.-C. Han (*Infocracia*, `Taurus, Barcelona, 2022`) verificadas en la bibliografía de `Cuaderno-PLC-N108.pdf` (`p. 5 [PDF]`); se mantiene `[PDF]` en las páginas de `Han_UNLP_Infocracia.pdf` (`pp. 6-7, 15-16, 19-20 [PDF]`) y de `Cuaderno-PLC-N108.pdf` (`pp. 1-2 [PDF]`) por carecer ambos archivos de foliación impresa en página.
+
+## Autores, citas o frases adicionales por incluir (banco aplicado)
+- [x] **Mark Fisher:** [`fisher_ucm_teknokultura.md`](../fuentes/fisher_ucm_teknokultura.md) (`pp. 256-257`; citas de Caja Negra, 2018, `pp. 51 y 52`).
+- [x] **Raul Anthony Olmedo Neri:** [`cuaderno_plc_n108.md`](../fuentes/cuaderno_plc_n108.md) (`pp. 1-2 [PDF]`).
+- [x] **Jorge Orovitz Sanmartino:** [`tecnologia_digital_y_fantasias_de_un_mundo_administr.md`](../fuentes/tecnologia_digital_y_fantasias_de_un_mundo_administr.md) (Secciones 1 y 4).
+- [x] **Byung-Chul Han** ([`han_unlp_infocracia.md`](../fuentes/han_unlp_infocracia.md), `pp. 6-7, 15-16 y 19-20 [PDF]`) y **Yanis Varoufakis** ([`varoufakis_tecnofeudalismo_resena_cts.md`](../fuentes/varoufakis_tecnofeudalismo_resena_cts.md), `pp. 224-226`).
 
 ## Observaciones del autor (rondas de revisión)
-- [ ] *(Registra aquí las orientaciones del autor antes de aplicarlas al archivo en `libro/`.)*
+- [x] **2026-11-28 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan completo de 7 puntos (incluyendo el caso Jordi Wild / *The Wild Project* y el ajuste confirmado de `L69`), validación sin errores ni advertencias (`10,564` palabras, `32` notas al pie), compilación limpia en `dist/cap_23_parte5_ensayo_3.pdf` (`27` páginas) y reporte comparativo en `dist/cambios_cap_23_parte5_ensayo_3.md`.
+- [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_23_parte5_ensayo_3.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
