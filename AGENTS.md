@@ -79,7 +79,7 @@ Detalle normativo (21 compuestos protegidos, ejemplo antes/después y las **7 ad
   2. **Anclaje temporal:** contextualizar cifras/ejemplos de 2006 históricamente y tender puente al presente verificado.
   3. **Fuentes en otro idioma:** traducir cita al español en el cuerpo + nota europea a la edición original con `[trad. propia]`.
   4. **Autores invitados (`03`–`06`, `29` L101+):** conservar íntegros como memoria de 2006 (explicado en el futuro Prefacio y en el Anexo `A1`).
-  5. **Entrega por defecto al autor:** **PDF limpio** (`compilar_pdf.py --capitulo <id>`) + resumen de 5–10 viñetas (`.docx` o `--etiquetar-parrafos` solo bajo pedido).
+  5. **Entrega por defecto al autor:** **PDF limpio** (`compilar_pdf.py --capitulo <id>`), reporte detallado contra 2006 (`reporte_cambios.py --capitulo <id> --incluir-diffs`) y resumen de 5–10 viñetas (`.docx` o `--etiquetar-parrafos` solo bajo pedido).
   6. **Uniformidad al paso:** `«»` citas / `""` énfasis / sustituir `‹›`; `Ibíd.`, `Op. cit.` y punto final; corregir `Masmediática`, `S. i ek`, `Gumis`, `Foweler`, `Lippman` y encabezados partidos; mantener `· Término:` en `31_glosario.md` hasta el cierre.
   7. **Anexo editorial de cierre (`libro/anexo_cambios_segunda_edicion.md`, `id: A1`):** *Anexo editorial: Relación de cambios respecto a la Primera Edición (2006)* al final de `cierre`; actualizarlo junto a `notas/registro_cambios_edicion.md` con cada cambio estructural y cada capítulo aprobado, y cerrarlo tras aprobación del autor.
 

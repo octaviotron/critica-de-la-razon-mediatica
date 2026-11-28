@@ -61,10 +61,10 @@ Este flujo se ejecuta **una sola vez al cierre de la Segunda Edición** (o por b
 ## 5. Compilación Completa, Índice Onomástico y Revisión Final
 
 1. **Verificar orden final de `libro.yaml` y limpiar `dist/`:** Confirmar que todos los capítulos nuevos (como el futuro `prefacio_segunda_edicion.md`, si se creó) y `A1` (`anexo_cambios_segunda_edicion.md`) estén en su posición definitiva en `libro.yaml`, y retirar borradores antiguos de `dist/` antes de la compilación final.
-2. Ejecutar validación estricta global y reporte completo contra 2006:
+2. Ejecutar validación estricta global y reporte completo contra 2006 (con `--incluir-diffs`):
    ```bash
    python3 -B scripts/edicion/validar_libro.py --verificar-respaldo --estricto
-   python3 -B scripts/edicion/reporte_cambios.py
+   python3 -B scripts/edicion/reporte_cambios.py --incluir-diffs
    ```
 3. Compilar el manuscrito completo en `dist/` (entregas de lectura PDF/DOCX y **maqueta editorial `LuaLaTeX`** siguiendo [`SSOT/guia_maquetacion_segunda_edicion.md`](../../../SSOT/guia_maquetacion_segunda_edicion.md)):
    ```bash

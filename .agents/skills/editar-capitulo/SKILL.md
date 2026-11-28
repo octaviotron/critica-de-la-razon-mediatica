@@ -78,9 +78,9 @@ Aplicar las **7 decisiones editoriales confirmadas** (`SSOT/guia_estilo_editoria
    python3 -B scripts/edicion/compilar_pdf.py --capitulo <id>
    ```
    *(Usar `--formato docx` o `--etiquetar-parrafos` únicamente si el usuario/autor lo pide.)*
-3. **Generar reporte de cambios contra 2006:**
+3. **Generar reporte detallado de cambios contra 2006 (pasar siempre `--incluir-diffs` para que el archivo no quede reducido a los metadatos de cabecera):**
    ```bash
-   python3 -B scripts/edicion/reporte_cambios.py --capitulo <id>
+   python3 -B scripts/edicion/reporte_cambios.py --capitulo <id> --incluir-diffs
    ```
 4. **Entregar al usuario:** ruta del archivo compilado en `dist/` + **resumen breve (5–10 viñetas)** de los cambios y cualquier duda puntual de 2006 para Juan Barreto. Actualizar `notas/estado_sesion.md` con el próximo paso.
 

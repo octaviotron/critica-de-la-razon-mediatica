@@ -31,7 +31,8 @@ Todo el avance de la Segunda Edición se basa en repetir este ciclo simple:
 2. Editar y actualizar el contenido con la IA (siguiendo SSOT/guia_estilo_editorial.md)
         │
         ▼
-3. La IA valida ese capítulo y prepara la entrega al autor (PDF limpio en dist/ por defecto + resumen breve)
+3. La IA valida ese capítulo, prepara la entrega al autor (PDF limpio en dist/ por defecto + resumen breve)
+   y genera su reporte detallado contra 2006 (reporte_cambios.py --capitulo <id> --incluir-diffs)
         │
         ▼
 4. Revisión del autor ──► ¿Solicita cambios? ──► Sí ──► Registrar observaciones en notas/capitulos/
