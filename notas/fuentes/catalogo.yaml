@@ -39,6 +39,7 @@ fuentes:
   - '11'
   - '19'
   - '21'
+  - '23'
   - '31'
   estado: fichado
   ficha: notas/fuentes/cuaderno_plc_n108.md
@@ -685,6 +686,7 @@ fuentes:
   - '19'
   - '21'
   - '22'
+  - '23'
   - '24'
   estado: fichado
   ficha: notas/fuentes/varoufakis_tecnofeudalismo_resena_cts.md

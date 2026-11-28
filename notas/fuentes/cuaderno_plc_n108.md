@@ -23,4 +23,5 @@ Propone teorizar las **plataformas sociodigitales** como objeto de estudio comun
 - [ ] [`11_parte2_ensayo_1.md`](../capitulos/11_parte2_ensayo_1.md)
 - [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
+- [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
 - [ ] [`31_glosario.md`](../capitulos/31_glosario.md)
