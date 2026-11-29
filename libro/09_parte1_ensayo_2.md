@@ -1,8 +1,4 @@
-# II
-
-## UN EJERCICIO SOBRE
-
-### MATERIA OSCURA Y AGUJEROS NEGROS, VIRUS Y ADN
+# Ensayo II: Un ejercicio sobre materia oscura y agujeros negros, virus y ADN
 
 > *Una manera de buscar agujeros negros, consiste en conseguir materia que gire alrededor de lo que parece un objeto compacto e invisible de gran masa… Para ello, precisaría conocer la parte de ella que hay ya en su interior. Esta contiene parte de la información de lo que cayó dentro. La cantidad de información puede ser grande, porque un agujero negro de masa y velocidad de rotación determinadas puede ser formado a partir de un número muy elevado de diferentes conjuntos de partículas.*
 
@@ -50,6 +46,10 @@ Esto garantiza la estabilidad inestable, “el equilibrio” gravitacional del c
 
 Esta es la materia prima del dispositivo información-comunicación, en la era en la que la producción inmaterial desborda a la llamada producción material, la subsume y la contiene, sin liquidarla, manteniéndola como referente simbólico opaco, estimulándola de manera que siga siendo el referente imaginario del simulacro.
 
+Dos décadas después, aquella «materia oscura» que en los albores del siglo apenas podíamos nombrar por analogía ha encontrado una concreción técnica inesperada: la opacidad de los modelos algorítmicos que gobiernan la mediación contemporánea. Ya no hablamos en sentido figurado de un campo de fuerza invisible, sino de un espesor material —el de los trillones de parámetros numéricos que ordenan la información y la actualidad— cuya lógica interna ni siquiera sus propios creadores alcanzan a desentrañar: «Los modelos actuales de inteligencia artificial funcionan mediante trillones de parámetros numéricos cuya interacción exacta ni siquiera sus propios creadores comprenden del todo»[^matute]. Esta materia oscura algorítmica curva el campo de visibilidad social sin mostrarse a sí misma: succiona los rastros de la actividad humana y devuelve, a cambio, actualidad.
+
+Conviene, sin embargo, no confundir la dirección de la amenaza. Buena parte de la reflexión contemporánea —la que Bostrom resume al advertir que «una catástrofe existencial» podría amenazarnos «como el resultado predeterminado de una explosión de inteligencia»[^bostrom]— desplaza el peligro hacia una superinteligencia por venir; pero la lógica que aquí describimos opera ya, en el presente, como producción de opacidad sobre los cuerpos. No hace falta aguardar a ningún dios algorítmico para padecer el gobierno de una gramática que nadie lee del todo.
+
 Para comprender el movimiento de propagación del dispositivo información-comunicación, echamos mano de *la lógica de lo viviente*, como dijera F. Jacob. Trabajamos el modelo derivado de la bioquímica de la vida. Esto nos colocó al interior de procesos tales como la intensidad vital de la inmunidad de las cepas bacterianas lisogénicas, invulnerables a la infección por contaminación a partir del contacto con nuevas *partículas mágicas*, es decir, de cualquier orden distinto a sí mismas.
 
 Así mismo, nos aproximamos también al comportamiento de los plásmidos, el descubrimiento del ARN mensajero, en las células y la síntesis de las proteínas; la reciente secuenciación del genoma, las llamadas mutaciones y la forma como se rompe de manera química o mecánica una cadena de ADN, produciendo trozos más pequeños llamados enzimas de restricción que rompen la lógica del sistema conservativo del ADN, causando cadenas mutantes.
@@ -59,6 +59,10 @@ Todo ello nos acercó al problema de la reproducción, la transformación y la c
 Del mismo modo, penetramos los misterios de las fluctuaciones estadísticas medibles en cada factor de la herencia (Mendel); las combinaciones posibles de proteínas enzimáticas que catalizan las reacciones del metabolismo y los fenómenos de variación de la herencia por efecto de la incorporación o modificación de un radical químico o una radiación. El fenómeno de variación, es ampliamente conocido en lo que se acepta comúnmente como evolución, salto, mutación o extensión.
 
 Finalmente, la forma semicircular del cromosoma bacteriano y su relación con el universo viral, nos dio la clave para acercarnos a una teoría de la propagación de los agenciamientos informativo-comunicativos; los cuales asimilamos al modelo bioquímico de la vida y a su devenir, como veremos. Comprendimos así, al dispositivo información-comunicación y sus distintos agenciamientos de sentido, actuando por lógica de infección viral. El modo de producción biopolítica apareció entonces, más claro ante nuestros ojos. Estábamos cerca de otra mirada.
+
+Aquella lógica de infección viral que tomamos prestada de la bioquímica ha dejado de ser, también, una metáfora: la viralidad digital —memes que se replican de pantalla en pantalla, contagios afectivos que se propagan por cámaras de eco, mutaciones de sentido que se estabilizan sin autor reconocible— es hoy el modo corriente de circulación del dispositivo información-comunicación, la forma en que el *gel mediático* se replica y se renueva sobre los cuerpos.
+
+Y así como el modelo genético nos sirvió para leer la reproducción del capital, el discurso que hoy se pretende más lúcido reduce, en cambio, la vida a pura computación de lo viviente. Cuando Harari sostiene que «los organismos son algoritmos»[^harari], no hace sino extender al conjunto de lo vivo la lógica de equivalencia que el capital impone al trabajo: el cuerpo-potencia deviene código procesable, el deseo un dato, la voluntad política una variable por optimizar. Frente a este reduccionismo —que, como advierte Lafferrière, disuelve a la persona en sus componentes materiales y desconoce cuanto excede a la mera reacción bioquímica[^lafferriere]—, nuestra apuesta es exactamente la inversa: no la reducción de la vida a algoritmo, sino la potencia del cuerpo como aquello que ninguna gramática termina de capturar.
 
 Lo que pretendemos desde allí, es hacer-nos de un modelo que tome a su cargo lo real, en el instante en el que la producción inmaterial y su circulación son el soporte hegemónico del modo de producción; cuando, como dijera Marx[^3], «todo lo sólido se desvanece en el aire» y es opacidad e ilusión: cuerpo social recuperado por un nuevo régimen de sentido y su dispositivo, con todo y sus campos de prácticas asociados. Este es el momento de *El Capital* como (re)producción pura de sí mismo. Como presente puro, como estado de realidad permanente. Vale la metáfora de *Alicia y el espejo*, pues detrás de él no hay nada.
 
@@ -99,3 +103,11 @@ Sin detenernos demasiado, todo ello reactualiza a lo político mediatizado, como
 [^5]: A. Gorelik, Adrián, *Miradas sobre Buenos Aires*, Siglo XXI, México, 2004.
 
 [^6]: M. Bisbal, *Pensar la cultura de los medios*, UCAB, Caracas, 1999. Este concepto captura sin pretenderlo, la idea de J. L. Borges, quien habla de la realidad como la última y más temida ficción.
+
+[^matute]: Ó. Reyes Matute, «Contrarreloj en Berkeley: en busca de la fórmula matemática para salvar a la humanidad de la IA», comentario inédito enviado por mensajería a Juan Barreto [VERIFICAR MATERIAL PUBLICADO CITABLE].
+
+[^bostrom]: N. Bostrom, *Superinteligencia. Caminos, peligros, estrategias*, Teell Editorial, Zaragoza, 2016, p. 127.
+
+[^harari]: Y. N. Harari, *Homo Deus. Breve historia del mañana*, Debate, Buenos Aires, 2016, p. 360.
+
+[^lafferriere]: J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"? Una reflexión crítica sobre el libro *Homo Deus. Breve historia del mañana*», *El Derecho*, 272-406, Buenos Aires, 2017.

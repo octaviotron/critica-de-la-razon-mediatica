@@ -98,7 +98,7 @@ secciones:
         titulo: "Ensayo II: Un ejercicio sobre materia oscura y agujeros negros, virus y ADN"
         tipo: "cuerpo"
         folios_2006: "111–121"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "10"
         archivo: "10_parte1_ensayo_3.md"
         titulo: "Ensayo III: Un acercamiento crítico a las tradiciones teóricas en el campo de la comunicación"

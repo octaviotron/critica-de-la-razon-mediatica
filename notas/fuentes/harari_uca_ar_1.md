@@ -3,7 +3,7 @@
 **Archivo original:** `externos/Harari_UCA_AR_1.pdf` (`11` págs. PDF · `es`)  
 **Postura de diálogo:** `dialogo_critico`  
 **Estado:** `fichado`  
-**Cita europea:** J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"? Una reflexión crítica sobre el libro *Homo Deus. Breve historia del mañana*», *El Derecho*, 272-406, Buenos Aires, [VERIFICAR AÑO].
+**Cita europea:** J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"? Una reflexión crítica sobre el libro *Homo Deus. Breve historia del mañana*», *El Derecho*, 272-406, Buenos Aires, 2017.
 
 ---
 

@@ -8,7 +8,16 @@
 ---
 
 ## Enfoque actual del capítulo (base 2006)
-Ensayo breve de fuerte carga metafórica (*Un ejercicio sobre materia oscura y agujeros negros, virus y ADN*; epígrafe de S. Hawking). Explora nuevos repertorios teóricos para pensar la (re)producción y la política mediatizada como «no lugar» (Marc Augé).
+Ensayo breve de fuerte carga metafórica (*Un ejercicio sobre materia oscura y agujeros negros, virus y ADN*; epígrafe de S. Hawking). Propone modelos analógicos tomados de la astrofísica (materia oscura, agujeros negros, campo de Higgs, lente gravitacional, teoría inflacionaria) y de la bioquímica/genética (inmunidad lisogénica, plásmidos, ARN mensajero, ADN y enzimas de restricción, cromosoma bacteriano y universo viral) para explicar la (re)producción del capital y del dispositivo información-comunicación por lógica viral y de infección. Acuña el *gel mediático* o *éter simbólico* como metáfora de la opinión pública y su campo de fuerza, y desemboca en la política mediatizada como «no lugar» (Marc Augé), enlazando al cierre con Martin-Barbero y Žižek (mutación del mercado, metáfora vampírica del capital y autofagia por lógica de agujero negro).
+
+## Plan de intervención editorial (edición híbrida — aplicado en borrador `en_revision`)
+1. **Encabezado partido:** unificar `# II` / `## UN EJERCICIO SOBRE` / `### MATERIA OSCURA…` → `# Ensayo II: Un ejercicio sobre materia oscura y agujeros negros, virus y ADN` (título de `libro.yaml`; no repetir el rótulo de Parte que ya abre `08`).
+2. **Diálogo 1 — «materia oscura» → cajas negras algorítmicas** (tras el bloque del *gel mediático*): puente de la materia oscura astrofísica a la opacidad de los modelos de aprendizaje profundo, con **Nick Bostrom** (*Superinteligencia*) y **Óscar Reyes Matute** (ARC Berkeley, trillones de parámetros inescrutables), en contrapunto crítico entre el fetichismo especulativo del riesgo existencial futuro y los efectos biopolíticos ya vigentes.
+3. **Diálogo 2 — «virus/ADN» → viralidad digital y dataísmo** (tras la sección bioquímica): actualizar hacia memes, contagio afectivo y cámaras de eco, y tender el puente con **Yuval Noah Harari** (*Nexus*, ya retomado de `07`/`08`, no re-presentado) desmontado desde la biopolítica y el `cuerpo-potencia` con la crítica de **J. N. Lafferrière** al «mero algoritmo» (fuente inédita).
+4. **Anclaje temporal:** transición breve que señale que dos décadas después la «materia oscura» y la lógica viral se concretan en la infraestructura algorítmica y las plataformas (sin repetir el *agujero negro* político ya usado en `24`).
+5. **Notas al pie:** IDs temporales (`[^1b]`, `[^bostrom]`, etc.), estilo europeo, folio impreso verificado (`p. X [PDF]` solo si no hay paginación); no borrar ni renumerar las 6 notas de 2006.
+6. **Verificación de citas:** resolver `[VERIFICAR MEDIO Y FECHA]` de Matute y `[VERIFICAR AÑO]` de Lafferrière; consultar acepciones exactas en el Glosario (*gel mediático*, *agujeros negros*, *fractal*, *opacidad*) para no redefinirlas.
+7. **Densidad de fuentes:** 2 diálogos sustantivos (Bostrom + Matute; Harari + Lafferrière), sin menciones forzadas.
 
 ## Sugerencias de actualización y ampliación
 - [ ] **Criterio estratégico de secuencia y fuentes inéditas:**
@@ -20,10 +29,20 @@ Ensayo breve de fuerte carga metafórica (*Un ejercicio sobre materia oscura y a
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Corregir el corte de párrafo y palabra `teó-` / `ricos` en el primer párrafo.
-- [ ] Unificar el encabezado partido `# II` / `## UN EJERCICIO SOBRE` / `### MATERIA OSCURA...`.
+- [x] Unificar el encabezado partido `# II` / `## UN EJERCICIO SOBRE` / `### MATERIA OSCURA...`.
 
-## Autores, citas o frases adicionales por incluir
-- [ ] *(Añade aquí citas, argumentos o ideas propias para este capítulo.)*
+## Autores, citas o frases adicionales por incluir (banco de fuentes asignadas)
+- [x] **Nick Bostrom:** [`nick_bostrom_superinteligencia_caminos_peligros_estr.md`](../fuentes/nick_bostrom_superinteligencia_caminos_peligros_estr.md) — *Superinteligencia*; opacidad y alineación de los modelos.
+- [x] **Óscar Reyes Matute:** [`matute.md`](../fuentes/matute.md) — cajas negras del aprendizaje profundo.
+- [x] **Yuval Noah Harari:** citado por *Homo Deus. Breve historia del mañana* (Debate, Buenos Aires, 2016, p. 360) vía las citas verificadas de [`harari_uca_ar_1.md`](../fuentes/harari_uca_ar_1.md) — tesis dataísta «los organismos son algoritmos». *(Se prefirió *Homo Deus* a *Nexus* por el eje «algoritmo + ADN»; *Nexus* ya debutó en `07`/`08`.)*
+- [x] **J. N. Lafferrière:** [`harari_uca_ar_1.md`](../fuentes/harari_uca_ar_1.md) — crítica al reduccionismo del organismo humano como «mero algoritmo».
+
+## Pendientes de verificación bibliográfica y notas temporales (resolver antes de `estado: aprobado`)
+- [ ] **IDs temporales de notas por renumerar al cierre:** `[^matute]`, `[^bostrom]`, `[^harari]` y `[^lafferriere]`.
+- [ ] **Ó. Reyes Matute** (`[^matute]`): la fuente (`externos/matute.txt`, «Contrarreloj en Berkeley…») es un **comentario inédito enviado por mensajería** a Juan Barreto (amigo y colaborador de textos e ideas). **Pendiente:** validar si dispone de material publicado citable en el libro; en caso contrario, reformular la nota como comunicación personal o retirar la fuente. *(Registrado también en [`notas/NOTAS.md`](../NOTAS.md).)*
+- [x] **J. N. Lafferrière** (`[^lafferriere]`): año verificado — **2017** (artículo en *El Derecho*, 272-406, según el registro de la Biblioteca del Ministerio Público Fiscal de la Nación).
+- [x] **N. Bostrom** (`[^bostrom]`): folio impreso verificado — **p. 127** (Capítulo 9, «El problema del control», según el Índice de contenidos del propio volumen).
 
 ## Observaciones del autor (rondas de revisión)
-- [ ] *(Registra aquí las orientaciones del autor antes de aplicarlas al archivo en `libro/`.)*
+- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Aplicado el plan de intervención (encabezado unificado, 2 diálogos sustantivos con Bostrom/Matute y Harari/Lafferrière, 4 notas temporales), validación sin errores (2 advertencias de `[VERIFICAR]` esperadas), compilación de `dist/cap_09_parte1_ensayo_2.pdf` y reporte `dist/cambios_cap_09_parte1_ensayo_2.md`.
+- [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_09_parte1_ensayo_2.pdf` antes de la Fase 4 (cierre editorial del capítulo).
