@@ -3,7 +3,7 @@
 **Archivo original:** `externos/Han_UNLP_Infocracia.pdf` (`59` págs. PDF · `es`)  
 **Postura de diálogo:** `afin`  
 **Estado:** `fichado`  
-**Cita europea:** B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, [VERIFICAR EDITORIAL/CIUDAD], 2022.
+**Cita europea:** B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022.
 
 > **Nota técnica del PDF:** Texto íntegro alojado en repositorio de cátedra de la UNLP; las páginas PDF `1–5` y `57–58` están en blanco (el cuerpo inicia en p. 6 PDF y el índice figura en p. 59 PDF). Verificar folio impreso o marcar `[PDF]` si se cita por página del archivo.
 
