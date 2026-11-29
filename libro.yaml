@@ -104,7 +104,7 @@ secciones:
         titulo: "Ensayo III: Un acercamiento crítico a las tradiciones teóricas en el campo de la comunicación"
         tipo: "cuerpo"
         folios_2006: "123–174"
-        estado: "pendiente"
+        estado: "en_revision"
 
   - id: "parte_2"
     titulo: "Segunda Parte: Cultura(s), campos y massmediática"

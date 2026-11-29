@@ -1,14 +1,10 @@
-# III
+# Ensayo III: Un acercamiento crítico a las tradiciones teóricas en el campo de la comunicación
 
-## UN ACERCAMIENTO CRÍTICO A LAS TRADICIONES TEÓRICAS
-
-### EN EL CAMPO DE LA COMUNICACIÓN
-
-> *Muchos de los más sabios y eruditos se adhirieron al nuevo método de expresarse por medio de cosas: lo que presenta como único inconveniente, el de que cuando un hombre se ocupa de grandesy diversos asuntos se ve obligado, en proporción, a llevar a espaldas un gran talego de cosas, a menos que pueda pagar uno o dos robustos criados que le asistan.*
+> *Muchos de los más sabios y eruditos se adhirieron al nuevo método de expresarse por medio de cosas: lo que presenta como único inconveniente, el de que cuando un hombre se ocupa de grandes y diversos asuntos se ve obligado, en proporción, a llevar a espaldas un gran talego de cosas, a menos que pueda pagar uno o dos robustos criados que le asistan.*
 
 > — J. Swift.
 
-Los cambios ocurridos en el globo son , para algunos entendidos, anunciadores del fin de los paradigmas sintéticos con los que nos acostumbramos a pensar el mundo, por lo que pareciera que ya no hay lugares desde donde fundar lo que pensamos y decimos, ni siquiera en la especulación a muerte, que propone Baudrillard. Desde la caída de Europa del Este, hace casi tres décadas, se ha abierto la compuerta a represados charlatanes y oportunistas de oficio, para el ejercicio de su jerigonza optimista.
+Los cambios ocurridos en el globo son, para algunos entendidos, anunciadores del fin de los paradigmas sintéticos con los que nos acostumbramos a pensar el mundo, por lo que pareciera que ya no hay lugares desde donde fundar lo que pensamos y decimos, ni siquiera en la especulación a muerte, que propone Baudrillard. Desde la caída de Europa del Este, hace casi tres décadas, se ha abierto la compuerta a represados charlatanes y oportunistas de oficio, para el ejercicio de su jerigonza optimista.
 
 Discursos optimistas o la ironía de un escepticismo militante y conservador, invaden el mapa político y las propuestas teóricas, paralizando la búsqueda de alternativas críticas, escamoteando los problemas y sepultando interrogantes nuevas y viejas que han quedado sin responder. Su resultado es el mismo: todo esfuerzo queda tapiado bajo el pragmatismo.
 
@@ -30,7 +26,7 @@ Para ello resulta necesario un acercamiento crítico al campo de la comunicació
 
 > *En la producción inmaterial, los productos ya no son más objetos materiales, sino nuevas formas sociales (interpersonales); en resumen, la producción inmaterial es directamente biopolítica, la producción es de vida social. Fue Marx quien subrayó cómo la producción material es siempre también (re) producción de las relaciones sociales dentro de las cuales ocurre.*
 
-> — S. i ek
+> — S. Žižek
 
 La Escuela de Frankfurt, en repetidas oportunidades, ha sido criticada por su presunto exceso de “culturalismo”; por su escepticismo apocalíptico de carácter nietzscheano, ante las crecientes demandas de la industria cultural y ante el desborde de la sociedad de masas; al igual que por cierto psicologismo al que finalmente quedarían reducidas muchas interpretaciones de dicha corriente.
 
@@ -82,7 +78,7 @@ Sin estos pasajes, sería imposible una lectura crítica de Benjamin, quien dest
 
 > *La ilusión es un fantasma y como todo fantasma está destinado a desvanecerse de un momento a otro.*
 
-> — R. Goubern
+> — R. Gubern
 
 La pregunta, antes de rechazar de plano a los frankfurtianos es: ¿qué es la forma-mercancía, qué es un objeto-signo, en qué movimiento se produce esta doble articulación y surge un régimen de sentido?:
 
@@ -99,6 +95,8 @@ Ningún bien le hace a la teoría crítica pensar en términos positivistas los 
 Habría que releer –siempre es buena una segunda lectura– a Marx, para comprender el proceso de fetichización de la mercancía. Saber de nuevo, cómo la mercancía aparece en su forma abstracta, separada del proceso social y cómo el trabajo pasado que contiene, se desdibuja de la forma valor, es decir, la opacidad. La forma mercancía es, en sí misma, opacidad generalizada y dispositivo organizador del tráfico social. Bajo esta óptica, Eliseo Verón describe el proceso de producción de los discursos y da cuenta de la manera como se comporta el campo de representaciones como producción[^16], recordando al respecto que Marx, en *La Sagrada Familia*, aborda los productos de la cultura con timidez, pero es capaz de reconocer «el momento material-cultural de la civilización en su forma sublimada», es decir, como discurso social producido y produciéndose.
 
 Andy Warhol, por ejemplo, no tenía el problema que tienen algunos con el *aura*, pues sabía que en la obra de arte existe un doble movimiento: dentro de lo social, pero separada a la vez de toda relación social, toda vez que ella misma es su espacio metafísico, porque es una mercancía peculiar que sintetiza la relación social abstrayéndola y aboliendo al trabajo como sustancia. Es el momento de la sacralización y mitificación de la opacidad. Lo abstracto-concreto del arte es un trance que se resuelve en el mercado del gusto.
+
+En esta sacralización de la opacidad anida, sin embargo, una paradoja que Žižek ha sabido leer con precisión: el fetichismo de la mercancía no exige creyentes. Quienes circulan por el mercado del gusto saben, en general, que tras el valor no hay sino trabajo objetivado, y aun así actúan como si la cosa valiera por sí misma; saben que el rectángulo de la pantalla es una convención geométrica, y aun así se entregan a él como a la ventana natural de lo real. La ideología opera, pues, no sobre la ignorancia sino sobre el desdoblamiento entre un saber declarado y una práctica que lo desmiente: la creencia queda depositada en una instancia impersonal —el mercado, la opinión, la técnica— que goza y juzga en nuestro lugar. Dos décadas más tarde, esa instancia se ha vuelto algorítmica: ya no necesita de nuestra convicción, porque calcula sobre lo que hacemos y anticipa lo que deseamos antes de que lo sepamos. El gran Otro de la creencia cede su sitio al gran Otro del dato.
 
 Puede sostenerse, así, que la discusión prejuiciada sobre el arte y su massmediatización viene dada por el desconocimiento o la incomprensión del concepto foucaultiano de *dispositivo* y, más específicamente, de *campo de dispositivos*, donde cabe el mediático-cultural, tal y como veremos más adelante.
 
@@ -168,9 +166,9 @@ Al respecto, Edward Shills asume que el advenimiento de la cultura de masas inco
 
 > — C. Parnet
 
-De estudios realizados por Abraham Moles -que en 1940 trabajó los campos de transferencia cibernéticos-, sobre la manera como una emisión llega a su destino sin mayores interferencias, empleando un repertorio de códigos comunes, surge la llamada Fórmula o Esquema Canónico: E–R (emisor-receptor). Más tarde, en 1949, los laboratorios Bell conseguirán que Shannon y Weaver perfeccionen este diseño incorporando la idea de ruido o interferencia. El así llamado modelo lineal pasa también por las manos de W. Shcramm quien le da forma circular, naciendo la famosa Tuba de Shcramm.
+De estudios realizados por Abraham Moles -que en 1940 trabajó los campos de transferencia cibernéticos-, sobre la manera como una emisión llega a su destino sin mayores interferencias, empleando un repertorio de códigos comunes, surge la llamada Fórmula o Esquema Canónico: E–R (emisor-receptor). Más tarde, en 1949, los laboratorios Bell conseguirán que Shannon y Weaver perfeccionen este diseño incorporando la idea de ruido o interferencia. El así llamado modelo lineal pasa también por las manos de W. Schramm quien le da forma circular, naciendo la famosa Tuba de Schramm.
 
-Paralelamente, inspirados en los principios liberales aplicados al terreno de la información-comunicación, en el año 44, aparecen los llamados padres fundadores. Ellos son: Félix Paul Lazarsfeld, Carl Hovland y Harold Laswell, cuyos planteamientos constituyen un paradigma que es el punto de partida de la corriente empírico funcionalista. Lazarsfeld, venido de Europa con profundos vínculos con la corriente crítica, abandona estos postulados y se propone hacer de las mediciones un método que venga en relevo de las especulaciones. Escribe *The people choice,* un libro sobre sondeos de opinión en tiempos electorales y el uso de los medios, y desarrolla la llamada teoría de la influencia o modelo hipodérmico, que supone un efecto directo e inmediato luego de la inoculación de los mensajes en las audiencias, tesis que luego es refutada. Havland es un psicólogo social que estudia la persuasión dependiendo del tiempo de exposición de los individuos a los medios. Mientras Laswell elabora el concepto *acción de comunicación* o paradigma de funcionamiento de los medios de comunicación de masas. Es decir, ellos trabajan la influencia, la circulación de los mensajes y el rol de los medios.
+Paralelamente, inspirados en los principios liberales aplicados al terreno de la información-comunicación, en el año 44, aparecen los llamados padres fundadores. Ellos son: Félix Paul Lazarsfeld, Carl Hovland y Harold Lasswell, cuyos planteamientos constituyen un paradigma que es el punto de partida de la corriente empírico funcionalista. Lazarsfeld, venido de Europa con profundos vínculos con la corriente crítica, abandona estos postulados y se propone hacer de las mediciones un método que venga en relevo de las especulaciones. Escribe *The people choice,* un libro sobre sondeos de opinión en tiempos electorales y el uso de los medios, y desarrolla la llamada teoría de la influencia o modelo hipodérmico, que supone un efecto directo e inmediato luego de la inoculación de los mensajes en las audiencias, tesis que luego es refutada. Hovland es un psicólogo social que estudia la persuasión dependiendo del tiempo de exposición de los individuos a los medios. Mientras Lasswell elabora el concepto *acción de comunicación* o paradigma de funcionamiento de los medios de comunicación de masas. Es decir, ellos trabajan la influencia, la circulación de los mensajes y el rol de los medios.
 
 Luego, en los 50, Parsons, desde los modelos sistémicos, y Merton, desde el estructuralismo positivista, se encargan de darle mayor consistencia al modelo. Así, entusiastas investigadores como Berelson y Wright, llevan a cabo numerosas investigaciones cuantitativas. De Fleur[^29] crea la noción de retro alimentación (*feed-back*) o modelo isomórfico, y Dance[^30] le da circularidad en un espiral dinámico que sirve a Gerbner para crear el modelo psicológico conductista de la percepción.
 
@@ -182,7 +180,7 @@ Esta corriente trata de responder a una interrogante general que actúa como par
 
 El énfasis en los vehículos, la circulación, las audiencias y su comportamiento, el alcance, la penetración y la exposición a los mensajes y al medio, son algunos de los tópicos tratados. Para muchos representantes de la Escuela Americana las nociones durkheimianas son familiares y, en general, le otorgan a los contenidos un valor heterogéneo, disperso y efímero. Autores como Janowitz, Schramm y Schulze[^32], reducen la comunicación de masas a los procedimientos difusivos de los especialistas que se sirven de los dispositivos técnicos para distribuir contenidos simbólicos a audiencias anónimas, heterogéneas y dispersas, por ello la necesidad de la redundancia, pues el contenido es irrelevante. Janis piensa, en el mismo sentido, que los medios de masas son preparatorios en el proceso de modificación de los marcos de referencia y, de allí, la teoría del refuerzo.
 
-Carl I. Hovland[^33] postuló desde la corriente conductista, la revisión de los efectos de la comunicación de masas, estudios que consideró como irregulares. Pero fue Walter Weiss quien creó la llamada Escuela de los Efectos, a fin de conocer los cambios de actitud en la opinión pública[^34]. Y luego Schcramm incorpora elementos como los de codificación, decodificación e interpretación, y descubre que es un proceso social que se desarrolla en el grupo de referencia, antes que en el individuo. Paradoja de la comunicación de masas, dirán, el receptor no puede argumentar frente al contenido, por eso es más vulnerable que cuando lo puede hacer, pero el comunicador puede perder la audiencia cuando ignora la existencia de puntos de vista discrepantes.
+Carl I. Hovland[^33] postuló desde la corriente conductista, la revisión de los efectos de la comunicación de masas, estudios que consideró como irregulares. Pero fue Walter Weiss quien creó la llamada Escuela de los Efectos, a fin de conocer los cambios de actitud en la opinión pública[^34]. Y luego Schramm incorpora elementos como los de codificación, decodificación e interpretación, y descubre que es un proceso social que se desarrolla en el grupo de referencia, antes que en el individuo. Paradoja de la comunicación de masas, dirán, el receptor no puede argumentar frente al contenido, por eso es más vulnerable que cuando lo puede hacer, pero el comunicador puede perder la audiencia cuando ignora la existencia de puntos de vista discrepantes.
 
 Ya Fredman y Sears[^35], sabían que los mensajes son flujos que entran al mercado especulativo de la información y desde allí pueden ser rechazados, distorsionados y, sólo a veces, producir cambios. Por eso, Fredman y Lartwright señalan que los cambios son producto, principalmente, de las emociones y, luego, de las áreas cognitivas, razón por la cual el todo no cambia si no cambian las creencias periféricas teñidas de emocionalidad. En todo caso, la información es un elemento importante a la hora de la elección. Aquí, la información discrepante sólo consolidará las creencias ya existentes, de ahí que la evidencia experimental puede ser contradictoria. Luego vendrán los aportes de Feather sobre el soldado americano, en donde, por primera vez, se habla de efectos en términos de tendencias. Estas ideas serán reivindicadas posteriormente por Robert y McCoby.
 
@@ -192,7 +190,7 @@ Para Klapper, los medios actúan como agente de refuerzo y el cambio de actitud 
 
 De manera que la comunicación de masas, no es causa necesaria y suficiente de la ocurrencia de efectos, omisiones o refuerzos[^37]. En todo caso el nexo entre factores e influencias mediadoras es el que facilita el cambio en el proceso. Surge así la figura del líder de opinión y la influencia personal. Los medios, entonces, sólo podrían crear conversión en situaciones de debilidad, o crear actitudes allí donde no existen, o reforzar las ya existentes, a partir de la aprobación mediática que allí sí produciría influencia.
 
-Schramm trata de suavizar estas afirmaciones situando la discusión en el estado de preparación para la acción que promueven los medios. Los estados aprendidos son variables a la hora de la generación de actitudes, por lo cual, los medios son espacios de condiciones para el refuerzo, la generalización de mensajes y el olvido. Katz y Lippman, desde la antropología social, introducen la noción de estereotipos y los hábitos perceptivos en la consistencia y estabilidad de los prejuicios. Se trata del enfoque funcional que entiende la acción como agregado de actitudes instrumentales, adaptativas, utilitarias, defensivas, expresivas y cognitivas.
+Schramm trata de suavizar estas afirmaciones situando la discusión en el estado de preparación para la acción que promueven los medios. Los estados aprendidos son variables a la hora de la generación de actitudes, por lo cual, los medios son espacios de condiciones para el refuerzo, la generalización de mensajes y el olvido. Katz y Lippmann, desde la antropología social, introducen la noción de estereotipos y los hábitos perceptivos en la consistencia y estabilidad de los prejuicios. Se trata del enfoque funcional que entiende la acción como agregado de actitudes instrumentales, adaptativas, utilitarias, defensivas, expresivas y cognitivas.
 
 En la misma dirección Cooper y Johoda[^38] introducen la problemática, siempre presente, de las condiciones en las que se presenta cierta información, por lo que no puede haber resultados a corto plazo. En todo caso, lo que sí se puede establecer, dicen, es la actitud de ciertas personas ante ciertos efectos. De ahí la necesidad de seleccionar la muestra, dado el sesgo perceptivo de las audiencias. Estas lecturas fijan las condiciones de lo que va a llamarse anclaje de opinión, el cual reduce los impactos de la comunicación masiva gracias al ruido que producen los intereses que se forman en torno a la información, dados los prejuicios y los mecanismos de evasión de los individuos.
 
@@ -204,7 +202,7 @@ Otros autores, como E. Noëlle-Neumann, ponen el énfasis en los medios como pro
 
 El llamado organicismo de Lasswell establece distintos niveles en el organismo social mediático: (a) función de equilibrio, (b) respuesta a las transformaciones del entorno, (c) proceso esencial en la vida de cualquier organismo. Este organicismo está presente en casi todos los exponentes de la corriente, para quienes los medios serían también instrumentos de poder en relación con categorías fácticas de valor, así como símbolos de identificación.
 
-Recogiendo el trabajo de Laswell, en un intento de eclecticismo interdisciplinario, Lang y Lang[^43], establecen que la información contenida en la comunicación de masas es un dispositivo de búsqueda de correspondencia entre el conocimiento ya existente, la motivación y los intereses de grupo primario, que intervienen las actitudes, siempre difíciles de cambiar. La influencia de los medios debe conseguir repercusión en el grupo primario para que haya cambio, pues el grupo es un entorno de juicios y en él hay un clima de opinión dado. El grupo produce comportamientos especulativos e imitativos. En ese sentido, los medios ofrecen alternativas al mostrar formas de canalizar la violencia, invitan a la catarsis, permiten la sobre inclusión al grupo y refuerzan las expectativas, por la vía de la resonancia de los mensajes en la continua dramatización del mundo de la vida que produce la mediática.
+Recogiendo el trabajo de Lasswell, en un intento de eclecticismo interdisciplinario, Lang y Lang[^43], establecen que la información contenida en la comunicación de masas es un dispositivo de búsqueda de correspondencia entre el conocimiento ya existente, la motivación y los intereses de grupo primario, que intervienen las actitudes, siempre difíciles de cambiar. La influencia de los medios debe conseguir repercusión en el grupo primario para que haya cambio, pues el grupo es un entorno de juicios y en él hay un clima de opinión dado. El grupo produce comportamientos especulativos e imitativos. En ese sentido, los medios ofrecen alternativas al mostrar formas de canalizar la violencia, invitan a la catarsis, permiten la sobre inclusión al grupo y refuerzan las expectativas, por la vía de la resonancia de los mensajes en la continua dramatización del mundo de la vida que produce la mediática.
 
 Lazarsfeld y Stanton, a pesar de ser los más pragmáticos, nunca se opusieron a admitir que toda la acción mediática opera sobre valores y creencias ya existentes, y sobre el papel de los grupos. Mientras que Berelson agrega que las funciones personales de los individuos en la sociedad producen la diferenciación de las percepciones y la forma de utilizar los medios. La “motivación” da el rango de filtro aprobador o desaprobador de la influencia de los medios y el uso de la información para la adaptación social.
 
@@ -244,7 +242,7 @@ Independientemente de las intenciones (confesadas o inconfesadas) con que estas 
 
 > …está mucho más cerca de una teoría cuando dice que ‘el medio es el mensaje’… [aunque] totalmente ciego a la forma social de la que hablamos (la forma general del intercambio), exalta los media y su mensaje planetario con un optimismo tribal y delirante. *Medium is messages* no es una proposición crítica, pero, bajo su forma paradójica, tiene valor analítico...[^52]
 
-Al respecto, veamos lo que opinan Morris Janowitz y Robert Schuize, animadores de esta corriente: «…pero confesar que nuestros esfuerzos empíricos han estado poco nutridos de consideraciones teóricas, y sí en cambio de consideraciones prácticas, no equivale a afirmar que hayan carecido forzosamente de referencias sistemáticas».[^53]
+Al respecto, veamos lo que opinan Morris Janowitz y Robert Schulze, animadores de esta corriente: «…pero confesar que nuestros esfuerzos empíricos han estado poco nutridos de consideraciones teóricas, y sí en cambio de consideraciones prácticas, no equivale a afirmar que hayan carecido forzosamente de referencias sistemáticas».[^53]
 
 Estos autores critican inclusive a Parsons, por excesivamente teórico. Así, la investigación de medios privilegiaba, desde esta óptica pragmática, el estudio de objetos aislados, con los cuales se pueda experimentar. La recopilación del dato, o el levantamiento de cuadros, son los puntos de partida para elaborar posibles predicciones, aunque su tendencia fundamental sea presentar resultados. Esto ha llevado –según muchos conocedores de la materia– a generalizar los resultados de algunas experiencias concretas, producidas en momentos y situaciones particulares, hacia otras. A pesar de ello, la investigación específica que propugnan sigue siendo, hoy por hoy, el norte de las indagaciones de medios y de los sondeos electorales. A decir de Miguel de Moragas Spá: «...muchas veces surgen [contradicciones y limitaciones] de elementales marginaciones de su tema de estudio y de sus formulaciones. Así aparecen, mejor sería decir desaparecen, una serie de temas de cuya importancia social no puede dudarse».[^54]
 
@@ -268,7 +266,7 @@ Wright[^57], es un buen ejemplo de cómo en esta escuela se confunden ideas del 
 
 > — G. Deleuze.
 
-Pero donde el asunto se torna más ecléctico, es entre los llamados neomarxistas como Curran, Gurvitch, Murdok, Golding y otros, que intentan conciliar, en una supuesta interpretación holística, lo aportado por la corriente *Americana,* con categorías de supuesto origen marxista como ideología, estructura de poder y, en general, conceptos económicos. Al respecto, son significativos los esfuerzos de investigadores como Edward Shils, cuando expone argumentos críticos contra la sociedad industrializada y masificada, junto a Vance Packard y sus desarrollos sobre la industria publicitaria, a la cual acusa de manipuladora de las motivaciones y de contener formas ocultas para la inducción del consumo. Igualmente, tiene un gran impacto el estudio de Hans Mágnus Ensensbeergeer en la búsqueda de una comunicación sin dominio. Más tarde, en los 80, Noam Chomsky trabaja la dimensión imperial en las relaciones de comunicación, y en los 90, se suman otros autores como Sergei Moscovici, reivindicando una suerte de psicologismo, convocando a una lectura de los individuos como conglomerado de agregados que pueden ser persuadidos desde adentro, por medio de una identidad sugerida, símbolos estereotipados y conductores mediáticos.[^59]
+Pero donde el asunto se torna más ecléctico, es entre los llamados neomarxistas como Curran, Gurvitch, Murdok, Golding y otros, que intentan conciliar, en una supuesta interpretación holística, lo aportado por la corriente *Americana,* con categorías de supuesto origen marxista como ideología, estructura de poder y, en general, conceptos económicos. Al respecto, son significativos los esfuerzos de investigadores como Edward Shils, cuando expone argumentos críticos contra la sociedad industrializada y masificada, junto a Vance Packard y sus desarrollos sobre la industria publicitaria, a la cual acusa de manipuladora de las motivaciones y de contener formas ocultas para la inducción del consumo. Igualmente, tiene un gran impacto el estudio de Hans Magnus Enzensberger en la búsqueda de una comunicación sin dominio. Más tarde, en los 80, Noam Chomsky trabaja la dimensión imperial en las relaciones de comunicación, y en los 90, se suman otros autores como Sergei Moscovici, reivindicando una suerte de psicologismo, convocando a una lectura de los individuos como conglomerado de agregados que pueden ser persuadidos desde adentro, por medio de una identidad sugerida, símbolos estereotipados y conductores mediáticos.[^59]
 
 La influencia de esos teóricos llegó lejos. En nuestro contexto latinoamericano, el más famoso exponente ha sido Armand Mattelart, quien en una amplia bibliografía reciente[^60], ha avanzado hacia posiciones críticas del proceso de globalización incorporando un análisis que se desplaza hacia el posestructuralismo, al identificar los dispositivos de la comunicación como espacio de relaciones de poder, sin abandonar su crítica a los norteamericanos y manteniendo su apego a la teoría frankfurtiana. Mattelart nos habla de «la gestión invisible de la sociedad» como acción indirecta y modelo de gestión de lo social y el mundo de la vida. La ideología de la comunicación total y el mercado único de la información y la imagen, han sustituido a las ideas del desarrollo, del crecimiento y el progreso, en la medida en que las propias concepciones del proceso de la comunicación sufren metamorfosis.
 
@@ -346,11 +344,19 @@ Este crecimiento y expansión de las nuevas tecnologías y su impacto concreto, 
 
 Por ejemplo, el uso o no de publicidad exterior, la colocación de hipermercados o la venta por afiliación y por TV, además de los estudios de marca y completísimos trabajos sobre perfiles de consumidores, que ocupa al sector de la publicidad. Lo que supone nuevas posibilidades para los estudios de *marketing* que han acaparado a buena parte de los intelectuales latinoamericanos. En el caso venezolano, la publicidad de tecnologías de comunicación abarca casi el 30% de la torta de inversión publicitaria, así mismo, la publicidad de cultos religiosos y la de productos de entrega inmediata por TV, ascienden al 13% de la misma, lo que ha determinado un movimiento migratorio de muchos profesionales hacia la especialización en la colocación de estos productos.
 
+Ese mapa, trazado entre la UNESCO, CIESPAL y los fundadores, se ha visto reorganizado, en lo que va de siglo, por la irrupción de las plataformas sociodigitales como objeto central del campo. La lectura situada que propone Raul Anthony Olmedo Neri prolonga, desde América Latina, la tradición crítica que este capítulo desbroza: la plataformización no es una simple «infraestructura» técnica, sino una «metainfraestructura» —infraestructura levantada sobre otras infraestructuras— que desintermedia, mediatiza y terceriza los procesos sociales y productivos[^olmedo]. En ese movimiento se consuma el fetichismo que la Escuela de Frankfurt denunciaba en la industria cultural, ahora desplazado a la mercancía digital: plataformas, algoritmos e inteligencia artificial devienen, en palabras de Olmedo Neri, «los fetiches del capitalismo digital contemporáneo»[^olmedo]. No es sino la «gestión invisible» de la que hablara Mattelart, reterritorializada ahora en un *Silicon Empire* que se impone como brújula ideológica de la plataformización.
+
 Un nuevo acceso teórico, que descubre a las multitudes como matriz de producción cultural y al consumo como producción secundaria, construye una combinatoria que avanza hacia nuevas mediaciones del saber. El horizonte de esta alteridad consigue trabajar desde lo que, hasta hoy, habían sido los márgenes de antiguas formaciones epistemológicas.
+
+### Dos décadas después
+
+Este mapa no se detiene en las fronteras de 2006. Dos décadas después, el campo ha sido reorganizado por dos desplazamientos que conviene nombrar para situar el horizonte que aquí se propone. Byung-Chul Han resume el primero: del régimen de la disciplina, que fabricaba cuerpos dóciles, se ha pasado al régimen de la información, donde el sujeto «no es dócil ni obediente. Más bien se cree libre, auténtico y creativo»[^han]; la dominación ya no reprime, explota la libertad misma y degrada a las personas «a la condición de datos y ganado consumidor»[^han]. Yanis Varoufakis formula el segundo: el capitalismo habría cedido su lugar al tecnofeudalismo, un orden en el que los mercados ceden a las plataformas-feudo y el beneficio a la «renta de la nube»[^varoufakis]. Contra quienes anuncian allí un más allá del capital, la crítica de la economía política recuerda, con Cristóbal Reyes, que la inteligencia artificial no es neutral ni democrática: es, antes que nada, una forma renovada de la acumulación de capital[^reyes].
+
+En el fondo de ambos desplazamientos se consuma la figura que este capítulo dejó apenas esbozada: la del receptor que ya no es el término pasivo de la emisión, sino productor gratuito de valor. Lo que en 2006 se anunciaba como «las multitudes como matriz de producción cultural y el consumo como producción secundaria» se ha vuelto literal bajo la forma del prosumidor, que al navegar, publicar y valorar produce, sin salario, la materia prima de la economía de las plataformas. Queda abierta la pregunta que recorre todo este libro: si esa potencia —hoy puesta a trabajar como dato— puede reterritorializarse en poder constituyente, o si quedará confinada a los márgenes de una nueva formación de dominio.
 
 ---
 
-[^1]: "Hoy vemos definirse vulgarmente la virtualización como digitalización de todos los flujos semióticos y signaléticos y su integración cibernética en redes de cooperación y comunicación socio-técnicas y productivas. De todo esto a nosotros nos interesa, por un lado, discriminar entre el citado sentido vulgar y la construcción ontológica del concepto de virtualidad como potencia contextualmente determinada, y, por otro, acercarnos a aquellos aspectos de las tecnologías numéricas que arrojan luz sobre los modos de existencia y producción de general intellect y contribuyen a dilucidar los rasgos pertinentes de una nueva estética trascendental o de una fenomenología constitutiva de la corporeidad colectiva en las condiciones de lo que Felix Guattari denomina l´age de L´información planétaire. Simplificando al máximo, diremos que la televisión, por un lado, así como otras formas de telepresencia, consagran la transformación del espectador en experto, en "autor" (por más que la realidad dominante del fenómeno televisivo se oponga y minimice esta situación); la continua recepción simultánea constituye un flujo temporal en continua contracción y expansión que ritma la cotidianidad, el hacerse del tiempo colectivo -y la indistinción entre lo real y la imagen cobra aquí una durísima realidad-. Esta socialización de la percepción-trabajo colectiva solo despliega sus virtualidades con la mise en réseau de los dispositivos numéricos y telemáticos, en estos interfaces humano-maquínicos trabajo, percepción, actividad lingüística, imaginación configuran el esqueleto material de la cooperación productiva (inmaterial y afectiva) posfordista; pero lo que nos interesa señalar ante todo es cómo en estos dispositivos e interfaces se trabaja la materia temporal, es decir, cómo la percepción-trabajo opera con cristalizaciones y modulaciones de secuencias temporales con cristalizaciones y modulaciones de secuencias temporales singulares, las modifica, reconfigura y suscita construyendo circuitos de cooperación que son además arquitecturas temporales. El contenido mismo de estos procesos de producción consiste en una modulación continua de singularidades temporales ritmadas por configuraciones de secuencias semióticas, signaléticas y perceptivas, por las variaciones continuas de su intensidad". T. Negri, *Arte y multitud*, Simancas, Barcelona, 2000, pp. 11-12
+[^1]: "Hoy vemos definirse vulgarmente la virtualización como digitalización de todos los flujos semióticos y signaléticos y su integración cibernética en redes de cooperación y comunicación socio-técnicas y productivas. De todo esto a nosotros nos interesa, por un lado, discriminar entre el citado sentido vulgar y la construcción ontológica del concepto de virtualidad como potencia contextualmente determinada, y, por otro, acercarnos a aquellos aspectos de las tecnologías numéricas que arrojan luz sobre los modos de existencia y producción de general intellect y contribuyen a dilucidar los rasgos pertinentes de una nueva estética trascendental o de una fenomenología constitutiva de la corporeidad colectiva en las condiciones de lo que Felix Guattari denomina l´age de L´información planétaire. Simplificando al máximo, diremos que la televisión, por un lado, así como otras formas de telepresencia, consagran la transformación del espectador en experto, en "autor" (por más que la realidad dominante del fenómeno televisivo se oponga y minimice esta situación); la continua recepción simultánea constituye un flujo temporal en continua contracción y expansión que ritma la cotidianidad, el hacerse del tiempo colectivo -y la indistinción entre lo real y la imagen cobra aquí una durísima realidad-. Esta socialización de la percepción-trabajo colectiva solo despliega sus virtualidades con la mise en réseau de los dispositivos numéricos y telemáticos, en estos interfaces humano-maquínicos trabajo, percepción, actividad lingüística, imaginación configuran el esqueleto material de la cooperación productiva (inmaterial y afectiva) posfordista; pero lo que nos interesa señalar ante todo es cómo en estos dispositivos e interfaces se trabaja la materia temporal, es decir, cómo la percepción-trabajo opera con cristalizaciones y modulaciones de secuencias temporales con cristalizaciones y modulaciones de secuencias temporales singulares, las modifica, reconfigura y suscita construyendo circuitos de cooperación que son además arquitecturas temporales. El contenido mismo de estos procesos de producción consiste en una modulación continua de singularidades temporales ritmadas por configuraciones de secuencias semióticas, signaléticas y perceptivas, por las variaciones continuas de su intensidad". T. Negri, *Arte y multitud*, Simancas, Barcelona, 2000, pp. 11-12.
 
 [^2]: I. Ramonet, *La golosina audiovisual*, Fácil, Caracas, 1993, p. 141.
 
@@ -364,13 +370,13 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^7]: T. Adorno, *Mínima moralia*, Amecar, Barcelona, 1983, p. 87.
 
-[^8]: *Ibid.*, p. 30-31.
+[^8]: *Ibíd.*, p. 30-31.
 
-[^9]: *Ibid*., p. 89
+[^9]: *Ibíd*., p. 89.
 
 [^10]: A. Mattelart y M. Mattelart, *Historia de las teorías de la comunicación*, Paidós, Barcelona, 1997, p. 54.
 
-[^11]: D. Volpe, *Crítica de la ideología contemporánea*, Icaria, Barcelona, 1995, p. 118
+[^11]: D. Volpe, *Crítica de la ideología contemporánea*, Icaria, Barcelona, 1995, p. 118.
 
 [^12]: J. Martín-Barbero, *Comunicación masiva: discurso y poder*, Época, Quito, 1978, p. 26.
 
@@ -422,7 +428,7 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^36]: W. J. Mc Guire, *Order of presentation as a factor in conditioning persuasive,* Yale University Press, New Haven, 1985, p. 114.
 
-[^37]: J. T. Klapper y W. Schcramm, *Efectos de las comunicaciones de masas,* Aguilar, Madrid, 1974.
+[^37]: J. T. Klapper y W. Schramm, *Efectos de las comunicaciones de masas,* Aguilar, Madrid, 1974.
 
 [^38]: E. Cooper y G. Johoda, "The evasión of propaganda", *The Journal of Psychology,* University of New York, 1972.
 
@@ -436,7 +442,7 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^43]: G. E. Lang y K. Lang, *Mass communication and public opinion,* Basic Books, Nueva York, 1981, p. 653.
 
-[^44]: S. Hall, *La cultura de los medios de comunicación,* Fondo de Cultura Económica, Madrid, 1982, p. 46
+[^44]: S. Hall, *La cultura de los medios de comunicación,* Fondo de Cultura Económica, Madrid, 1982, p. 46.
 
 [^45]: M. Bisbal, *Televisión, pan nuestro de cada día*, Alfadil, Caracas, 2005.
 
@@ -450,19 +456,19 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^50]: "En el marco de la teoría y sociología de la comunicación funcionalista se ha impuesto como el modelo lasswelliano de la comunicación, inspirado en la estructura: fuente de información-transmisor-mensaje-receptor-destino; de Shannon y Weaver. Gradualmente los conceptos de la electrónica y la cibernética fueron trasladados al campo de la comunicación humana sin una alteración crítica". J. M. Aguirre y M. Bisbal, *La ideología como mensaje y masaje*, Monte Ávila, Caracas, 1981, p. 79.
 
-[^51]: *Ibid.,* p. 80.
+[^51]: *Ibíd.,* p. 80.
 
 [^52]: J. Baudrillard, *Crítica a la economía política del signo*, Siglo XXI, México, 1986, pp. 205-206.
 
-[^53]: Citado por M. De Moragas Spá (ed.), *Sociología de la comunicación,* Gustavo Gili, Barcelona, 1986, p. 28
+[^53]: Citado por M. De Moragas Spá (ed.), *Sociología de la comunicación,* Gustavo Gili, Barcelona, 1986, p. 28.
 
-[^54]: *Ibid.,* p. 17.
+[^54]: *Ibíd.,* p. 17.
 
 [^55]: L Bisky, *La teoría burguesa de la comunicación de masas*, De La Torre, Madrid, 1982, p. 45.
 
 [^56]: R. Zallo, *Economía de la comunicación y la cultura,* p. 13.
 
-[^57]: C. R. Wright, *Functional analysis and mass communication,* Quarterly, Chicago, 1960, pp. 605-620
+[^57]: C. R. Wright, *Functional analysis and mass communication,* Quarterly, Chicago, 1960, pp. 605-620.
 
 [^58]: D. Berlo, *El proceso de la comunicación,* Ateneo, Buenos Aires, 1999.
 
@@ -472,7 +478,7 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^61]: C. Castilla Del Pino, *La incomunicación,* Península, Barcelona, 1975.
 
-[^62]: "Cada estructura social permite implícitamente hablar de determinadas cosas, lo cual supone su reverso, la no permisión de otras, es la dialéctica entre la necesidad de decir algo y su imposibilidad dadas las imposiciones normativas de la diferenciación social que delimita con claridad lo que es o no permitido, que puede aludir o no a una situación de consenso, pues lo que digo está estrechamente relacionado con lo que no digo y con lo que me es permitido, con lo que conozco y con lo que desconozco, por lo que no es posible decir o se me es negado. Cuando los medios masivos orientan la agenda en una sola dirección entonces refuerzan el orden de la exclusión y de la prohibición y violentan la subjetividad". *Ibid.,* p. 143.
+[^62]: "Cada estructura social permite implícitamente hablar de determinadas cosas, lo cual supone su reverso, la no permisión de otras, es la dialéctica entre la necesidad de decir algo y su imposibilidad dadas las imposiciones normativas de la diferenciación social que delimita con claridad lo que es o no permitido, que puede aludir o no a una situación de consenso, pues lo que digo está estrechamente relacionado con lo que no digo y con lo que me es permitido, con lo que conozco y con lo que desconozco, por lo que no es posible decir o se me es negado. Cuando los medios masivos orientan la agenda en una sola dirección entonces refuerzan el orden de la exclusión y de la prohibición y violentan la subjetividad". *Ibíd.,* p. 143.
 
 [^63]: "Ahora bien, toda descripción de las estructuras generales de los actos de habla en términos de pragmática formal tienen que basarse en nuestro saber preteórico, es decir, en el saber preteórico de unos hablantes que pertenecemos a un mundo de vida moderno, o en un sentido que aún hemos de dilucidar de forma más precisa: a un mundo de la vida racionalizado". J. Habermas, *Teoría de la acción comunicativa,* Tomo II, Taurus, Madrid, 1998, p. 111.
 
@@ -484,9 +490,9 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^67]: J. Martín-Barbero, *Pretextos,* p. 32.
 
-[^68]: *Ibid*., p. 34.
+[^68]: *Ibíd*., p. 34.
 
-[^69]: "La institución informal de la mediática es una capacidad de interpelación que no puede ser confundida con los rating de audiencias, pues la verdadera influencia que ejercen reside en la construcción de los imaginarios colectivos, esto es, una mezcla de imágenes, discursos y representaciones de lo que vivimos y soñamos. De lo que esperamos y deseamos y eso va más allá de lo medible en horas". *Ibid.,* p. 59.
+[^69]: "La institución informal de la mediática es una capacidad de interpelación que no puede ser confundida con los rating de audiencias, pues la verdadera influencia que ejercen reside en la construcción de los imaginarios colectivos, esto es, una mezcla de imágenes, discursos y representaciones de lo que vivimos y soñamos. De lo que esperamos y deseamos y eso va más allá de lo medible en horas". *Ibíd.,* p. 59.
 
 [^70]: G. Deleuze, *Diferencia y repetición*, Universidad Júcar, Madrid, 1988, p. 438.
 
@@ -498,6 +504,14 @@ Un nuevo acceso teórico, que descubre a las multitudes como matriz de producci�
 
 [^74]: J. M. Aguirre: *"Ciencias de la Comunicación: Identidades y Fronteras. El pensamiento latinoamericano",* Anuario del ININCO, Vo 1, No 10, 1999, pp. 13-36.
 
-[^75]: *Ibid.*
+[^75]: *Ibíd.*
 
 [^76]: O. Capriles, *"El debate sobre políticas de comunicación en América Latina"*, Anuario ININCO, Vol. 1, Nº2, 1989, pp. 13- 40.
+
+[^olmedo]: R. A. Olmedo Neri, «La plataformización como objeto de estudio comunicacional: premisas, quimeras y líneas emergentes desde el contexto latinoamericano», *Cuadernos del Pensamiento Crítico Latinoamericano*, N.º 108, CLACSO, Buenos Aires, octubre de 2026, pp. 1-2 [PDF].
+
+[^han]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022, pp. 6-7 [PDF].
+
+[^varoufakis]: Y. Varoufakis, *Tecnofeudalismo. El sigiloso sucesor del capitalismo*, Ariel, Barcelona, 2024.
+
+[^reyes]: C. Reyes, *Inteligencia artificial y acumulación de capital. Elementos para una crítica de la economía política de la inteligencia artificial*, Secretaría de Cultura — Centro de Cultura Digital, Ciudad de México, 2026.
