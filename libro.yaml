@@ -196,7 +196,7 @@ secciones:
         titulo: "Ensayo II: La sociedad mediática"
         tipo: "cuerpo"
         folios_2006: "407–424"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "23"
         archivo: "23_parte5_ensayo_3.md"
         titulo: "Ensayo III: La massmediatización de la política: su devenir hoy"
