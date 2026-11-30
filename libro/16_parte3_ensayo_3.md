@@ -1,12 +1,8 @@
-# III EL MITO: PASAJE NARRATIVO
+# Ensayo III: El mito: pasaje narrativo del significante-signo al símbolo
 
-## del significante signo
+> *…los regímenes de signos no están determinados ni por las funciones orgánicas del lenguaje ni siquiera por un “organon” de la lengua. Al contrario, son los propios regímenes de signos (pragmática) los que fijan en una lengua como flujo de expresión los agenciamientos colectivos de enunciación, y a la vez los agenciamientos maquínicos de deseo en los flujos de contenido.*
 
-### -
-
-## al SÍMBOLO
-
-> *…los regímenes de signos no están determinados ni por las funciones orgánicas del lenguaje ni siquiera por un “organon” de la lengua. Al contrario, son los propios regímenes de signos (pragmática) los que fijan en una lengua como flujo de expresión los agenciamientos colectivos de enunciación, y a la vez los agenciamientos maquínicos de deseo en los flujos de contenido. G. Deleuze .*
+> — G. Deleuze.
 
 ### simbolizar: ¿una tarea del lenguaje?
 
@@ -34,7 +30,7 @@ En el símbolo (para la corriente de La Escuela de Eranos, a partir de la teorí
 
 Tal postura se expresa en dos postulados. El primero, es el del *uso*, que cuestiona la función del lenguaje como mera comunicación y entiende a éste, al lenguaje, «*como forma de vida*» que evoca, expresa y representa, es decir, organiza la *función simbólica* de la cual, la comunicación podría ser una de las consecuencias. Es así como una palabra sin contexto tiene un significado de difícil determinación.
 
-Por esta razón, el lenguaje, andamiaje significante, diría Lacan, no es una emulación de la realidad, sino que su objeto es simbolizar, aproximarnos a un sentido que deja de ser objetivo para asumir lo que de subjetivo presenta, mediante una «subjetividad trascendental o intersubjetividad» que enmarca a la palabra dentro de las múltiples formas en que puede ser con-figurada y que, además, genera sentido tras un contexto que habla de la significación. Así pues, cada palabra dentro de cada discurso muestra la ambición de la significación, de lo que se quiere decir. Admite, no sólo un sentido, sino que incluye también la develación de un personaje. La palabra “encarnada” evidencia una situación pragmática específica, y más, una experiencia antropológica subyacente.
+Por esta razón, el lenguaje, andamiaje significante, diría Lacan, no es una emulación de la realidad, sino que su objeto es simbolizar, aproximarnos a un sentido que deja de ser objetivo para asumir lo que de subjetivo presenta, mediante una «subjetividad trascendental o intersubjetividad» que enmarca a la palabra dentro de las múltiples formas en que puede ser configurada y que, además, genera sentido tras un contexto que habla de la significación. Así pues, cada palabra dentro de cada discurso muestra la ambición de la significación, de lo que se quiere decir. Admite, no sólo un sentido, sino que incluye también la develación de un personaje. La palabra “encarnada” evidencia una situación pragmática específica, y más, una experiencia antropológica subyacente.
 
 El segundo postulado es el de la *apertura en profundidad*, en donde la significación desborda el orden superficial de los significantes. Es decir, entre la forma del discurso (arquitectura visual, articulación, organización, fonética o buena escritura) y la ambición de sentido, hay una ruptura de nivel. El sentido es la propia subjetividad en el trabajo de una interpretación simbólica, contextualizada dentro de parámetros antropológicos-vitales.
 
@@ -50,7 +46,7 @@ Desde la hermenéutica corbiniana, analizada por Garagalza, la comprensión del 
 
 Hay quienes sostienen que el signo es fijado como término que “economiza” lo real, ya que relaciona la alegoría y el significante abarcando a las categorías abstractas, mientras el símbolo -de interés para la hermenéutica- es el mediador por excelencia. Para nosotros se trata de planos, segmentos, estratos y relaciones de sentido desde donde el lenguaje funciona o se deja funcionar de manera fecunda. Es el movimiento que va de la posición a la velocidad y, como la música y el pensamiento, ocurre en el espacio-tiempo.
 
-El signo, como materia abstracta que se hace símbolo, siempre podrá renovarse en una suerte de dialéctica, en un *dasein* que supone *negación, conservación y superación*, que promueve su configuración trascendente: el sentido simbólico. Lo inmanente es la figura sensible. En palabras de Garagalza: «Lo inmanente y lo trascendente, lo profano y lo sagrado, lo consciente y lo inconsciente quedan por tanto, reunidos, vinculados por el símbolo como mediación, que inaugura una dialéctica inextinguible... como el mensajero de la trascendencia en el mundo de la encarnación y de la muerte».[^9]
+El signo, como materia abstracta que se hace símbolo, siempre podrá renovarse en una suerte de dialéctica, en un *Dasein* que supone *negación, conservación y superación*, que promueve su configuración trascendente: el sentido simbólico. Lo inmanente es la figura sensible. En palabras de Garagalza: «Lo inmanente y lo trascendente, lo profano y lo sagrado, lo consciente y lo inconsciente quedan por tanto, reunidos, vinculados por el símbolo como mediación, que inaugura una dialéctica inextinguible... como el mensajero de la trascendencia en el mundo de la encarnación y de la muerte».[^9]
 
 Desde este enfoque, para Durand, el símbolo no reconoce la arbitrariedad, porque la figura manifiesta un sentido y obtiene una consistencia propia que les otorga la familiaridad entre la figura sensible y el sentido, gracias al «trayecto antropológico». Esta dialéctica interna al símbolo y su apertura fundante, admite la lectura hermenéutica que asimila la seducción interiorizada de sentidos, los cuales no se instauran en una temporalidad, sino en la convergencia de símbolos que apuntan hacia una significación. Por ello, dice Garagalza, en Durand:
 
@@ -68,7 +64,7 @@ En el régimen nocturno, la imaginación organiza y mide el tiempo, o -sublimand
 
 ### el mito como agenciamiento
 
-> *El mito es un engranaje funcional. Así pues, una semiótica debería tener un primer elemento *generati - vo* de un punto de subjetivación, que muestre cómo un agenciamiento pone en juego a varios regímenes de signos, o varias máquinas abstractas; haciendo que cada una juegue en el engranaje de las demás. Un segundo componente *transformacional,* que muestre cómo un régimen de signos puede devenir en otro, desde residuos de archivos aparentemente inasimilables y cómo jugar con nuevas variaciones e innovaciones.*
+> *El mito es un engranaje funcional. Así pues, una semiótica debería tener un primer elemento *generativo* de un punto de subjetivación, que muestre cómo un agenciamiento pone en juego a varios regímenes de signos, o varias máquinas abstractas; haciendo que cada una juegue en el engranaje de las demás. Un segundo componente *transformacional,* que muestre cómo un régimen de signos puede devenir en otro, desde residuos de archivos aparentemente inasimilables y cómo jugar con nuevas variaciones e innovaciones.*
 
 > — F. Guattari.
 
@@ -76,7 +72,7 @@ En el régimen nocturno, la imaginación organiza y mide el tiempo, o -sublimand
 
 Vivir el mito, cosa que siempre ocurre, pues está inscrito en la piedra del lenguaje con el que desciframos el mundo, no impide estar prevenidos. Cassirer nos advierte sobre el devenir y la intuición mítica que nos conecta con lo sagrado, la fe en el futuro, siempre incierto, siempre promesa, siempre falso performativo, siempre optimismo presente ante lo desconocido. Dionisios, por ejemplo, en palabras de J. L. Mujica, sirve de antídoto «para romper con el patetismo infeliz de las Hades»
 
-*Mythos*, es lo que no pude existir en la realidad, es la Teogonía como totalidad que no se puede concebir ni como objeto pensado ni como forma existente. Sólo es posible como relato que funda la separación irreductible del mundo profano con el espacio de lo sagrado (el deseo). Por esto el mito es, entonces, una estructura permanente que se refiere de manera simultánea al modo de conjurar la muerte y de organizar la vida: presente, pasado y futuro se funden en dicha genealogía para la aprehensión de las cosas. El mito ordena el sentido del ser en el mundo dándole una visión cósmica que lo dota de relación con el infinito, autorizándolo para actuar e intervenir en nosotros mismos.
+*Mythos*, es lo que no puede existir en la realidad, es la Teogonía como totalidad que no se puede concebir ni como objeto pensado ni como forma existente. Sólo es posible como relato que funda la separación irreductible del mundo profano con el espacio de lo sagrado (el deseo). Por esto el mito es, entonces, una estructura permanente que se refiere de manera simultánea al modo de conjurar la muerte y de organizar la vida: presente, pasado y futuro se funden en dicha genealogía para la aprehensión de las cosas. El mito ordena el sentido del ser en el mundo dándole una visión cósmica que lo dota de relación con el infinito, autorizándolo para actuar e intervenir en nosotros mismos.
 
 Mitos y ritos se cruzan creando el espacio de lo sagrado, lo negativo, las positividades y los ritos de paso que marcan el tiempo del signo y de su significado. Este diacronismo viene emparentado por la forma en que se presenta, que lleva una densidad semiótica. Como artificio y momento de articulación simbólica, que unifica al texto del mundo.
 
@@ -87,6 +83,8 @@ En ello podemos advertir que las contradicciones insertas en un mito permiten un
 La importancia de los mitos y de los ritos de todo tipo -de paso, de confirmación, negativos, positivos- en la reificación del sentido, viene dado por la necesidad de un sentido de pertenencia en la cual el despliegue metahistórico de significaciones ideales actúa creando un marco de significación para los objetos preexistentes (Foucault). En este marco, la búsqueda del origen, esencia irreductible pero susceptible de ser resignificada, como sostiene Del Búfalo «es un vacío de la razón reificadora en el cual se centra la tentación del dominio de la metafísica».[^17]
 
 Por esto, cualquier discurso es, en sí mismo, una visión del mundo que ordena el universo, es una terminal de un universo simbólico centrado en sí mismo y auto-referido, lo que nos relaciona con una cierta cantidad de mitos fundantes, grandes relatos e imaginarios culturales totalizadores de la generalidad social, que otros llaman «sistema de mitos compensados».
+
+Los mitos fundantes que la modernidad heredó —el progreso, la nación, la revolución— ceden hoy su lugar a nuevas mitologías técnicas. La más ambiciosa es la que Harari y sus críticos llaman *dataísmo*: una cosmovisión que «considera que el universo consiste en flujos de datos, y que el valor de cualquier fenómeno o entidad está determinado por su contribución al procesamiento de datos»[^dataismo]. A su sombra se tejen otros relatos menores pero no menos eficaces: la «nube» que promete una inmaterialidad sin centro ni costo, la neutralidad algorítmica que presenta como juicio objetivo lo que es cálculo interesado, el solucionismo que promete a cada problema técnico una salida técnica. Todos repiten la operación que este capítulo ha descrito: conjuran la muerte, ordenan la vida y autorizan la intervención sobre el mundo, ahora bajo el signo del algoritmo. El mito no ha desaparecido de la razón técnica; se ha alojado en ella.
 
 ### el sentido fuera del sentido
 
@@ -132,25 +130,25 @@ En este punto, Guattari muestra como se mezclan las semióticas en la interpreta
 
 ---
 
-[^1]: A. Ortíz-Osés, *El inconsciente colectivo vasco,* Antrhopos, Barcelona, 1990, p. 209.
+[^1]: A. Ortíz-Osés, *El inconsciente colectivo vasco,* Anthropos, Barcelona, 1990, p. 209.
 
-[^2]: Citado en L. Garagalza. *La interpretación de los símbolos,* p. 129.
+[^2]: Citado en L. Garagalza, *La interpretación de los símbolos,* p. 129.
 
-[^3]: L. Garagalza. *Op. cit,* p. 136.
+[^3]: L. Garagalza, *Op. cit.,* p. 136.
 
-[^4]: *Ibid.,* p. 11.
+[^4]: *Ibíd.,* p. 11.
 
-[^5]: *Ibid.,* p. 26.
+[^5]: *Ibíd.,* p. 26.
 
-[^6]: "En definitiva, la tragedia (la apuesta, que es lo que cuenta) supone una creencia que se conoce que es tal, que sabe que no puede aspirar a ser más que ello -esto es, una mera creencia privada ya, una vez quebrado el tipo de transparencia que proveía el determinismo, de toda garantía objetiva - pero que, para serlo, no puede tampoco, sin embargo, resignarse a no ser algo más que ello: indudablemente, no tiene sentido apostar si no contásemos más que con una mera creencia, esto es, si existiera la posibilidad de alguna evidencia (ya sea de que Dios existe o de que no existe) pero, inversamente, no sería razonable apostar si aceptáramos que se trata de un mera creencia ‹un pura ‹construcción discursiva›, ‹un ‹mito›, en palabras de Laclau y Mouffe." E. J. Palti, *Op. cit.* p. 85.
+[^6]: "En definitiva, la tragedia (la apuesta, que es lo que cuenta) supone una creencia que se conoce que es tal, que sabe que no puede aspirar a ser más que ello -esto es, una mera creencia privada ya, una vez quebrado el tipo de transparencia que proveía el determinismo, de toda garantía objetiva - pero que, para serlo, no puede tampoco, sin embargo, resignarse a no ser algo más que ello: indudablemente, no tiene sentido apostar si no contásemos más que con una mera creencia, esto es, si existiera la posibilidad de alguna evidencia (ya sea de que Dios existe o de que no existe) pero, inversamente, no sería razonable apostar si aceptáramos que se trata de una mera creencia, "una pura construcción discursiva", "un mito", en palabras de Laclau y Mouffe." E. J. Palti, *Op. cit.,* p. 85.
 
-[^7]: L. Garagalza. *Op. cit.,* p. 110.
+[^7]: L. Garagalza, *Op. cit.,* p. 110.
 
 [^8]: Citado en L. Garagalza, *Op. cit.,* p. 111.
 
-[^9]: *Ibid.,* p. 53.
+[^9]: *Ibíd.,* p. 53.
 
-[^10]: *Ibid.,* p. 56.
+[^10]: *Ibíd.,* p. 56.
 
 [^11]: P. Ricoeur, *La metáfora viva,* Trotta, Madrid, 2001, p. 332.
 
@@ -160,7 +158,7 @@ En este punto, Guattari muestra como se mezclan las semióticas en la interpreta
 
 [^14]: L. Garagalza, *Op. cit.,* p. 74.
 
-[^15]: *Ibid.,* p. 79.
+[^15]: *Ibíd.,* p. 79.
 
 [^16]: G. Gusdorf, *Mito y Metafísica,* Nova, Buenos Aires, 1960.
 
@@ -174,11 +172,11 @@ En este punto, Guattari muestra como se mezclan las semióticas en la interpreta
 
 [^21]: H. G. Gadamer, *Verdad y método,* p. 185.
 
-[^22]: *Ibid.,* p. 142.
+[^22]: *Ibíd.,* p. 142.
 
 [^23]: L. Garagalza, *La interpretación de los símbolos,* pp. 143-144.
 
-[^24]: "La reflexión hermenéutica ha elaborado así una teoría de los prejuicios que, sin menoscabar el sentido de crítica de todos los prejuicios que amenazan al conocimiento, hace justicia al sentido productivo de la pre-comprensión, que es premisa de toda comprensión". H.G. Gadamer. *Verdad y método,* p. 371. Así, el sabio fija los parámetros desde los cuales es posible una toma de partido desde la posibilidad de la comprensión desprejuiciada, es decir, la fundación del juicio sin la carga argumentativa de la descalificación.
+[^24]: "La reflexión hermenéutica ha elaborado así una teoría de los prejuicios que, sin menoscabar el sentido de crítica de todos los prejuicios que amenazan al conocimiento, hace justicia al sentido productivo de la pre-comprensión, que es premisa de toda comprensión". H. G. Gadamer, *Verdad y método,* p. 371. Así, el sabio fija los parámetros desde los cuales es posible una toma de partido desde la posibilidad de la comprensión desprejuiciada, es decir, la fundación del juicio sin la carga argumentativa de la descalificación.
 
 [^25]: L. Garagalza, *Op. cit.,* p. 146.
 
@@ -186,8 +184,10 @@ En este punto, Guattari muestra como se mezclan las semióticas en la interpreta
 
 [^27]: Por ello se pregunta: "¿Se ha comprendido bien el signo mismo, en sí mismo? Dicho de otra manera, ¿se ha entendido bien lo que ha dicho y querido decir Descartes? Esta comprensión del signo en sí mismo, en su materia inmediata de signo, si puede decirse así, no es más que el primer momento, pero es también la condición indispensable al significado. En términos generales, cuando se intenta pasar de un lenguaje patente a un lenguaje latente, hay que asegurarse primero con todo rigor del sentido patente". J. Derrida, *La escritura y la diferencia,* Anthropos, Madrid, 1989, p. 49.
 
-[^28]: *Ibid.,* p. 12.
+[^28]: *Ibíd.,* p. 12.
 
-[^29]: *Ibid.,* p. 13.
+[^29]: *Ibíd.,* p. 13.
 
 [^30]: F. Guattari y G. Deleuze, *¿Qué es la filosofía?,* p. 75.
+
+[^dataismo]: J. L. Meza-Rueda y C. A. López-Saavedra, «El dataísmo: ¿una nueva religión?», *Revista Siwo*, Vol. 19, N.º 1, Heredia, 2026, p. 6.
