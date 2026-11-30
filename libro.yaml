@@ -115,7 +115,7 @@ secciones:
         titulo: "Ensayo I: Campos híbridos y lecturas transversales"
         tipo: "cuerpo"
         folios_2006: "177–193"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "12"
         archivo: "12_parte2_ensayo_2.md"
         titulo: "Ensayo II: ¿Una teoría lingüística del valor?"
