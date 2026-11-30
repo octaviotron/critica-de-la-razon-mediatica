@@ -80,7 +80,7 @@ La obra se organiza en **10 secciones editoriales** (`33` capítulos base de 200
 | [`scripts/`](scripts/) | Herramientas internas de validación, compilación (PDF/Word y maquetación `LuaLaTeX`), búsqueda e indexación, más el pipeline histórico de 2006. | [`scripts/README.md`](scripts/README.md) |
 | [`maquetacion/`](maquetacion/) | Configuración declarativa y plantillas `LuaLaTeX` para compilar la maqueta editorial fiel al diseño de 2006 (digital y de imprenta). | [`maquetacion/README.md`](maquetacion/README.md) |
 | [`SSOT/`](SSOT/) | Documentación rectora del proyecto: flujo editorial, guía de estilo, perfil de voz del autor, guía de maquetación y auditoría histórica. | [`SSOT/README.md`](SSOT/README.md) |
-| [`AGENTS.md`](AGENTS.md) y [`.agents/skills/`](.agents/skills/) | Reglas universales del workspace y 4 guías modulares bajo demanda (`editar-capitulo`, `procesar-externos`, `cierre-editorial` y `mantenimiento-proyecto`) para la edición asistida. | [`AGENTS.md`](AGENTS.md) |
+| [`AGENTS.md`](AGENTS.md) y [`.agents/skills/`](.agents/skills/) | Reglas universales del workspace y 5 guías modulares bajo demanda (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto` y `empaquetar-revision`) para la edición asistida. | [`AGENTS.md`](AGENTS.md) |
 
 ---
 

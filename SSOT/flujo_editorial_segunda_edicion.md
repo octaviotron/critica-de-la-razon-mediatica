@@ -4,7 +4,7 @@
 **Asesor Informático:** Octavio Rossell Tabet (<octavio.rossell@gmail.com> — https://github.com/octaviotron)  
 **Propósito:** Establecer el flujo editorial simple, centrado en editar los archivos `.md` de [`libro/`](../libro/) con asistencia de IA, someter cada capítulo a revisión y aprobación del autor, minimizar el uso manual de comandos CLI y preservar un respaldo inmutable de la primera edición en [`respaldo_v1.0/`](../respaldo_v1.0/).
 
-> **Inicio rápido para agentes nuevos:** La regla universal siempre activa vive en [`AGENTS.md`](../AGENTS.md) y los procedimientos paso a paso en las 4 Skills de [`.agents/skills/`](../.agents/skills/) (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`). Consulta [`SSOT/README.md`](README.md) para ver qué archivos leer (y cuáles NO cargar) y revisa la normativa en [`SSOT/guia_estilo_editorial.md`](guia_estilo_editorial.md) y [`SSOT/perfil_voz_autor.md`](perfil_voz_autor.md).
+> **Inicio rápido para agentes nuevos:** La regla universal siempre activa vive en [`AGENTS.md`](../AGENTS.md) y los procedimientos paso a paso en las 5 Skills de [`.agents/skills/`](../.agents/skills/) (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`). Consulta [`SSOT/README.md`](README.md) para ver qué archivos leer (y cuáles NO cargar) y revisa la normativa en [`SSOT/guia_estilo_editorial.md`](guia_estilo_editorial.md) y [`SSOT/perfil_voz_autor.md`](perfil_voz_autor.md).
 
 ---
 
@@ -141,9 +141,9 @@ respaldo_v1.0/
 
 ### 6.1. Herramientas Activas de Edición (`scripts/edicion/`)
 
-El catálogo oficial completo de los 11 scripts activos (`manifiesto.py`, `contexto_capitulo.py`, `validar_libro.py`, `compilar_pdf.py`, `compilar_maqueta.py`, `recalcular_onomastico.py`, `reporte_cambios.py`, `generar_indice.py`, `indexar_externos.py`, `buscar_externos.py` y `buscar_libro.py`), sus opciones CLI y requisitos del entorno se mantiene en un **único sitio** para evitar duplicaciones: **[`scripts/README.md`](../scripts/README.md)**.
+El catálogo oficial completo de los 14 scripts activos (`manifiesto.py`, `contexto_capitulo.py`, `validar_libro.py`, `compilar_pdf.py`, `compilar_maqueta.py`, `recalcular_onomastico.py`, `reporte_cambios.py`, `generar_indice.py`, `indexar_externos.py`, `buscar_externos.py`, `buscar_libro.py`, `fichas.py`, `sumario_modificaciones.py` y `resumen_cambios_autor.py`), sus opciones CLI y requisitos del entorno se mantiene en un **único sitio** para evitar duplicaciones: **[`scripts/README.md`](../scripts/README.md)**.
 
-> **Sincronización ante cambios del proyecto:** Siempre que se añada o modifique un script, directorio, función, Skill o paso del flujo editorial, activar la Skill [`.agents/skills/mantenimiento-proyecto/SKILL.md`](../.agents/skills/mantenimiento-proyecto/SKILL.md) para mantener alineados `AGENTS.md`, las 4 Skills, `SSOT/` y los 6 `README.md` sin contradicciones.
+> **Sincronización ante cambios del proyecto:** Siempre que se añada o modifique un script, directorio, función, Skill o paso del flujo editorial, activar la Skill [`.agents/skills/mantenimiento-proyecto/SKILL.md`](../.agents/skills/mantenimiento-proyecto/SKILL.md) para mantener alineados `AGENTS.md`, las 5 Skills, `SSOT/` y los 6 `README.md` sin contradicciones.
 
 ### 6.2. Pipeline Histórico de Extracción 2006 (`scripts/extraccion_v1/`)
 Congelado para trazabilidad y auditoría reproducible de la 1.ª edición:

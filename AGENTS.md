@@ -1,6 +1,6 @@
 # Reglas Universales del Workspace — *Crítica de la Razón Mediática* (2.ª Edición)
 
-Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque rápido para cualquier agente de IA. Los procedimientos paso a paso viven en las **4 Skills modulares** de `.agents/skills/` (carga bajo demanda).
+Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque rápido para cualquier agente de IA. Los procedimientos paso a paso viven en las **5 Skills modulares** de `.agents/skills/` (carga bajo demanda).
 
 ---
 
@@ -18,7 +18,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 
 1. **`AGENTS.md` (este archivo):** Reglas siempre activas, seguridad, mapa del repositorio y disparador de mantenimiento.
 2. **`SSOT/` (`guia_estilo_editorial.md`, `perfil_voz_autor.md`, `flujo_editorial_segunda_edicion.md`, `guia_maquetacion_segunda_edicion.md`):** Fuente única de verdad operativa para estilo, voz, citas, vocabulario, flujo y maquetación editorial.
-3. **`.agents/skills/` (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`):** Procedimientos paso a paso bajo demanda subordinados al `SSOT/`.
+3. **`.agents/skills/` (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`):** Procedimientos paso a paso bajo demanda subordinados al `SSOT/`.
 4. **`libro.yaml`:** Manifiesto maestro del orden de partes/capítulos (`10` secciones, `34` entradas), `estado` (`pendiente` | `en_revision` | `aprobado`) y `autoria` (`propia` | `ajena` | `aparato` | `preliminares`) para distinguir la revisión por autoría del estado editorial (detalle en `SSOT/flujo_editorial_segunda_edicion.md` §1.1).
 5. **`notas/` (`NOTAS.md`, `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/`, `fuentes/`, `estado_sesion.md`):** Pendientes, panorámica, bitácora de cambios al libro, observaciones del autor y fichas de `externos/`. `estado_sesion.md` es un archivo local (ignorado por Git, `<= 2 KB`, se sobrescribe) solo de seguimiento operativo: apunta a `notas/capitulos/` pero **no** los sustituye ni los contradice.
 6. **`CHANGELOG.md`:** Registro exclusivo de capítulos aprobados e hitos técnicos ya cerrados.
@@ -32,13 +32,13 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 | Ruta | Naturaleza | Responsabilidad exacta |
 | :--- | :--- | :--- |
 | `AGENTS.md` | Editable (aviso `> 20,000 B`, tope `24,000 B`) | Regla universal siempre activa del workspace. |
-| `.agents/skills/` | Editable (bajo demanda) | 4 Skills: `editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`. |
+| `.agents/skills/` | Editable (bajo demanda) | 5 Skills: `editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`. |
 | `libro/` | **Única copia viva** | Capítulos publicables en Markdown (sin notas internas). Los 33 nombres originales son IDs estables (**Opción A**); los nuevos usan nombre descriptivo (`anexo_cambios_segunda_edicion.md`, `id: A1`). |
 | `libro.yaml` | Editable (manifiesto maestro) | Orden del índice (`10` secciones: `preliminares`, `prologos_2006`, `apertura`, Partes I–VI, `cierre`), `34` entradas y `estado`. |
 | `notas/` | Editable | `NOTAS.md`, `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/` (fichas espejo + futuro `prefacio_segunda_edicion.md`), `fuentes/` (`catalogo.yaml` + fichas `<slug>.md`) y `estado_sesion.md` (local, ignorado por Git). |
 | `externos/` | **Solo lectura (en Git)** | Biblioteca de bibliografía externa (PDF, HTML, TXT, MD, DOCX, EPUB). Nunca editar ni renombrar. |
 | `CHANGELOG.md` | Editable (hechos cerrados) | Exclusivo para capítulos aprobados e hitos ya completados. |
-| `scripts/edicion/` | Editable (herramientas internas) | 11 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |
+| `scripts/edicion/` | Editable (herramientas internas) | 14 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |
 | `maquetacion/` | Editable (diseño editorial) | Configuración YAML (`diseno_2ed.yaml`), plantillas `LuaLaTeX` (`plantilla/`), activos nuevos (`activos/`) y especificaciones de cubierta/lomo (`cubierta/`). |
 | `SSOT/` | Editable (documentación rectora) | Activos: `README.md`, `flujo_editorial_segunda_edicion.md`, `guia_estilo_editorial.md`, `perfil_voz_autor.md`, `guia_maquetacion_segunda_edicion.md`. Históricos (NO cargar en sesiones normales; se conservan en `SSOT/` por compatibilidad con `respaldo_v1.0/README.md` y `scripts/extraccion_v1/` congelados): `proceso_conversion_pdf_a_md.md` y `detalle_ejecucion_y_auditoria_conversion.md`. |
 | `fuente/` | **INTOCABLE (solo lectura)** | PDF maestro de 2006, QuarkXPress (`.qxp`), `FUENTES/`, `PORTADA/`, `RAZON/images/`. |
@@ -92,6 +92,7 @@ Activar la Skill correspondiente según la solicitud del usuario:
 * **Editar / validar / entregar / aprobar un capítulo:** `.agents/skills/editar-capitulo/SKILL.md`
 * **Añadir, indexar o fichar bibliografía en `externos/`:** `.agents/skills/procesar-externos/SKILL.md`
 * **Cierre editorial final (bibliografía, glosario, índice, anexo `A1`, onomástico):** `.agents/skills/cierre-editorial/SKILL.md`
+* **Empaquetar el lote de revisión para el autor (lectura de autoría propia, sumario y cambios/pendientes):** `.agents/skills/empaquetar-revision/SKILL.md`
 * **Modificar scripts, directorios, Skills, reglas o estructura del repo:** `.agents/skills/mantenimiento-proyecto/SKILL.md`
 
 ### Herramientas internas (`scripts/edicion/`, ejecutar siempre con `python3 -B`)

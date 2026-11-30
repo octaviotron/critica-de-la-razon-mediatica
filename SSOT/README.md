@@ -8,7 +8,7 @@
 
 | Prioridad | Documentos / Carpetas | Cuándo leerlos |
 | :--- | :--- | :--- |
-| **0. Regla raíz y Skills del workspace** | [`AGENTS.md`](../AGENTS.md) y [`.agents/skills/`](../.agents/skills/) | `AGENTS.md` se carga automáticamente en cada sesión (contexto raíz, límites inviolables y arranque rápido); las 4 Skills (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`) se activan bajo demanda según la tarea. |
+| **0. Regla raíz y Skills del workspace** | [`AGENTS.md`](../AGENTS.md) y [`.agents/skills/`](../.agents/skills/) | `AGENTS.md` se carga automáticamente en cada sesión (contexto raíz, límites inviolables y arranque rápido); las 5 Skills (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`) se activan bajo demanda según la tarea. |
 | **1. Obligatorio al editar un capítulo** | [`SSOT/guia_estilo_editorial.md`](guia_estilo_editorial.md), [`SSOT/perfil_voz_autor.md`](perfil_voz_autor.md), [`SSOT/flujo_editorial_segunda_edicion.md`](flujo_editorial_segunda_edicion.md), [`notas/mapa_obra.md`](../notas/mapa_obra.md), el archivo objetivo en [`libro/`](../libro/), su ficha espejo en [`notas/capitulos/`](../notas/capitulos/), los puntos pertinentes de [`notas/NOTAS.md`](../notas/NOTAS.md) y las fichas aplicables en [`notas/fuentes/`](../notas/fuentes/). | En cada sesión de edición asistida (siempre **un capítulo a la vez** para mantener foco y bajo consumo de contexto). Al retomar en una conversación nueva, `contexto_capitulo.py --estado` resume el estado local de sesión (`notas/estado_sesion.md`, si existe), el tablero y el último registro (ver `flujo_editorial_segunda_edicion.md` §2.2). |
 | **2. Solo consulta histórica** | [`SSOT/proceso_conversion_pdf_a_md.md`](proceso_conversion_pdf_a_md.md), [`SSOT/detalle_ejecucion_y_auditoria_conversion.md`](detalle_ejecucion_y_auditoria_conversion.md) y [`scripts/extraccion_v1/`](../scripts/extraccion_v1/). | **No cargar en sesiones normales.** Se conservan en esta ruta exacta por compatibilidad con `respaldo_v1.0/README.md` (inmutable) y `scripts/extraccion_v1/` (congelado). Consultar solo ante dudas sobre la extracción de 2006. |
 | **3. Intocables / solo lectura** | [`fuente/`](../fuente/), [`respaldo_v1.0/`](../respaldo_v1.0/), [`scripts/extraccion_v1/`](../scripts/extraccion_v1/) y [`externos/`](../externos/). | **Nunca editar, renombrar ni sobrescribir.** `externos/` se consulta únicamente mediante el índice local y las fichas de `notas/fuentes/` (sin cargar PDFs completos en memoria). |
@@ -17,7 +17,7 @@
 
 ## 2. Mapa de responsabilidades del repositorio (sin solapamientos)
 
-* **[`AGENTS.md`](../AGENTS.md) y [`.agents/skills/`](../.agents/skills/):** Regla universal siempre activa del workspace y 4 guías procedimentales modulares bajo demanda (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`).
+* **[`AGENTS.md`](../AGENTS.md) y [`.agents/skills/`](../.agents/skills/):** Regla universal siempre activa del workspace y 5 guías procedimentales modulares bajo demanda (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`).
 * **[`libro/`](../libro/):** Única copia viva del texto publicable (sin anotaciones internas ni borradores); su índice navegable vive en [`libro/README.md`](../libro/README.md).
 * **[`libro.yaml`](../libro.yaml):** Manifiesto maestro del orden de partes/capítulos y tablero de `estado` (`pendiente` | `en_revision` | `aprobado`) bajo la **Opción A** (los nombres actuales de `libro/` funcionan como IDs estables).
 * **[`notas/`](../notas/):** Espacio para pendientes y seguimiento editorial ([`notas/NOTAS.md`](../notas/NOTAS.md), [`notas/mapa_obra.md`](../notas/mapa_obra.md), [`notas/registro_cambios_edicion.md`](../notas/registro_cambios_edicion.md), [`notas/capitulos/`](../notas/capitulos/) y [`notas/fuentes/`](../notas/fuentes/)), más `notas/estado_sesion.md` (archivo local de seguimiento operativo, ignorado por Git, que puede no existir en un clon nuevo).
@@ -36,11 +36,12 @@
 critica-de-la-razon-mediatica/
 ├── README.md                  # Presentación pública general de la obra y del proyecto
 ├── AGENTS.md                  # Reglas universales del workspace, mapa y protocolo de mantenimiento
-├── .agents/skills/            # 4 guías procedimentales modulares bajo demanda:
+├── .agents/skills/            # 5 guías procedimentales modulares bajo demanda:
 │   ├── editar-capitulo/       #   Flujo por capítulo (briefing, edición, validación, entrega y cierre)
 │   ├── procesar-externos/     #   Indexación incremental, colofones y fichado de externos/
 │   ├── cierre-editorial/      #   Consolidación final (bibliografía, glosario, notas, índices y anexo A1)
-│   └── mantenimiento-proyecto/#   Matriz de sincronización y auditoría ante cambios estructurales
+│   ├── mantenimiento-proyecto/#   Matriz de sincronización y auditoría ante cambios estructurales
+│   └── empaquetar-revision/   #   Lote de revisión para el autor (lectura de autoría propia, sumario y cambios/pendientes)
 ├── CHANGELOG.md               # Bitácora editorial de capítulos aprobados e hitos completados
 ├── libro.yaml                 # Manifiesto maestro: orden del índice y estado por capítulo (Opción A)
 ├── .gitignore                 # Excluye dist/ (PDFs/DOCX/reportes/índice local), notas/estado_sesion.md (local) y temporales
