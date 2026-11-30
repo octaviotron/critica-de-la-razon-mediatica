@@ -248,7 +248,7 @@ secciones:
         titulo: "Post-scriptum: Por el socialismo (Con un ensayo de Javier Biardeau)"
         tipo: "cuerpo"
         folios_2006: "587–618"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "30"
         archivo: "30_bibliografia.md"
         titulo: "Bibliografía"
