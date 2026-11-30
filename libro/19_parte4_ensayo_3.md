@@ -1,6 +1,4 @@
-# III TV:
-
-## ¿DISPOSITIVO O APARATO?
+# Ensayo III: TV: ¿Dispositivo o aparato?
 
 > *El mundo es móvil y el claroscuro. Vemos las cosas a medias, siempre de un solo lado y siempre cambiantes. Su contorno se disuelve en la sombra, se esboza en el movimiento y luego se pierde en la oscuridad o en el exceso de luz. Y también nuestra atención está en claroscuro, va y viene de un objeto a otro y se concentra sucesivamente sobre detalles, luego sobre el conjunto.*
 
@@ -13,6 +11,8 @@
 > — A. Piscitelli.
 
 Latinoamérica consume casi 600.000 horas anuales de TV[^1]. Al cumplir 20 años, un latino ha visto alrededor de un millón de comerciales. Dentro de poco, contaremos con 500 canales. La TV es el medio de los medios, contiene a los demás y los somete. Hablar de ella, es un homenaje a la massmediatización acelerada de los tiempos que corren. ¿Qué hace posible la preponderancia de la TV? Veamos algunas respuestas de interés.
+
+Esas cifras pertenecen a un paisaje que dos décadas después ha cambiado de escenario: el «medio de los medios» ya no es el televisor de quinientos canales, sino el teléfono inteligente que cabe en el bolsillo, el *streaming* que reorganiza el tiempo de consumo y las plataformas de micro-video que fragmentan la atención en dosis de segundos. Lo que Olmedo Neri describe como plataformización de la vida social[^olmedo] no abandona la lógica de sentido que este capítulo examina; la desplaza hacia una arquitectura que no sólo emite, sino que registra, perfila y monetiza cada gesto. El *collage* de lo social que aquí se analizaba a propósito de la TV se ha vuelto un *collage* personalizado, compuesto en tiempo real por algoritmos que conocen al espectador mejor que la programación de antaño.
 
 Para Casetti, la TV es un medio que generaliza el *voyeur*, pues permite mirar sin ser mirado y visto. Así mismo, actúa como dispositivo ordenador de prácticas discursivas en varios sentidos:
 
@@ -58,13 +58,13 @@ En el mismo sentido, E. Mandel[^16], proporciona datos acerca de cómo ocurre es
 
 Descolocaciones, hipermercados de capitales y producción de renta del dinero por medio de emisión de papeles y negociación de deuda, aceleran la nueva lógica y la circulación del capital-dinero -tragándose por aceleración al resto de la cadena del proceso de valorización-, actuando como fin último de sí mismo, creando sus propios imperativos sistémicos y, con ello, provocado el debilitamiento y la posterior abolición de las fronteras por medio de tratados, entre otros dispositivos.
 
-No es ya tan sólo que Toyota pueda quedar en cualquier sitio distino a Japón y mudarse a gusto, sino que, también, los capitales, “que nunca tienen patria”, se mueven y, en su movimiento financiero rentístico, se tragan las fronteras materiales y simbólicas, con todo y el costo que eso significa para las identidades y la construcción de subjetividad.
+No es ya tan sólo que Toyota pueda quedar en cualquier sitio distinto a Japón y mudarse a gusto, sino que, también, los capitales, “que nunca tienen patria”, se mueven y, en su movimiento financiero rentístico, se tragan las fronteras materiales y simbólicas, con todo y el costo que eso significa para las identidades y la construcción de subjetividad.
 
 «La potencia del trabajo que nace de la cooperación» (C. Marx), se acelera por la intensidad que cobra el flujo tecnológico con la automatización cibernética y el papel que ocupan los flujos de información al interior de la actual fase capitalista de producción, ahora contenidos como parte integral del producto final y la consiguiente desvalorización del trabajo relativa a esta operación. Por eso, hay que tomarse en serio el análisis de Marx, en el Tomo I de *El Capital,* respecto del proceso de tecnificación y su impacto en la disminución del valor de la fuerza de trabajo, a favor del costo que la tecnología carga al producto final, arrastrando en cada mercancía el trabajo pasado contenido en la propia tecnología.
 
 Sin duda, esto contribuye a la elevación de la tasa general de plusvalía o tasa de explotación y está presente en el costo final del producto, contenedor frío de *información pura* en el tejido mismo de la materialidad de la mercancía (también por ejemplo, portador de trabajo inmaterial) para el consumo material (pero a veces, inmaterial e involuntario), lo que distingue cada fase en la cual aparece esta tendencia formando interrelaciones densas y cambiando la naturaleza de los mercados, de los gustos y del consumo.
 
-De modo que *el dispositivo información-comunicación no sólo opera como gel, o ambiente espeso, también opera aboliendo las distancias entre el adentro y el afuera, entre mercancía y producción inmaterial*, pues es de suyo materialidad del trabajo inmaterial. Es decir, subsunción real del trabajo material por un lado y, por el otro, síntesis dinámica del consumo material y el inmaterial en un solo y mismo movimiento, lo cual significa un cambio cualitativo en el metabolismo del plano e consistencia del capital como lógica.
+De modo que *el dispositivo información-comunicación no sólo opera como gel, o ambiente espeso, también opera aboliendo las distancias entre el adentro y el afuera, entre mercancía y producción inmaterial*, pues es de suyo materialidad del trabajo inmaterial. Es decir, subsunción real del trabajo material por un lado y, por el otro, síntesis dinámica del consumo material y el inmaterial en un solo y mismo movimiento, lo cual significa un cambio cualitativo en el metabolismo del plano de consistencia del capital como lógica.
 
 El valor, escondido bajo la forma dineraria (forma fetichizada), como liquidez de la relación de clases, también se comprime y sobre-acelera en la medida que el trabajo inmaterial y el consumo asociado a esta forma dominante se despliegan y consolidan. El capital, que es siempre movimiento (Marx tenía el coraje de este concepto), se mueve exprimiendo al trabajo que en la aceleración no logra distinguir que él es la sustancia primera de todo valor y tampoco distingue en el sobremovimiento cuál es su relación con el capital constante. En otras palabras, la supergravedad de la aceleración de la circulación, producto del impacto tecnológico, se impone sobre el trabajo (que aparece como sobre determinado al valor) y el tiempo del trabajo, que se comprime y reduce por sobregravedad, como ocurre con los agujeros negros.
 
@@ -86,7 +86,7 @@ Esta enseñanza de Marx, abre nuestra mirada hacia las condiciones de posibilida
 
 La realización del mundo que hoy tenemos es la materialización de un campo de múltiples posibilidades, debido a que las llamadas sociedades postindustriales son, siguiendo a Eliseo Verón «*sociedades en vías de mediatización*»[^17]. Mediatización que cruza lo social en sus distintas dimensiones a ritmos diferentes y produce diversas consecuencias, porque:
 
-> … una sociedad mediatizada es más compleja que las que le han pre-cedido. A pesar de lo que se diga, la publicidad, el discurso político, el discurso informativo, el discurso científico, etc., resultan de condiciones de producción y de reconocimiento, diferentes, específicas en cada caso... Respecto al sistema político, la pantalla chica se convierte en el sitio por excelencia de producción de acontecimientos que conciernen a la maquinaria estatal, a su administración, y muy especialmente a uno de los mecanismos básicos del funcionamiento de la democracia: los procesos electorales, lugar donde se construye el círculo entre el ciudadano y la ciudad. En otras palabras, estamos en la democracia audiovisual....[^18]
+> … una sociedad mediatizada es más compleja que las que le han precedido. A pesar de lo que se diga, la publicidad, el discurso político, el discurso informativo, el discurso científico, etc., resultan de condiciones de producción y de reconocimiento, diferentes, específicas en cada caso... Respecto al sistema político, la pantalla chica se convierte en el sitio por excelencia de producción de acontecimientos que conciernen a la maquinaria estatal, a su administración, y muy especialmente a uno de los mecanismos básicos del funcionamiento de la democracia: los procesos electorales, lugar donde se construye el círculo entre el ciudadano y la ciudad. En otras palabras, estamos en la democracia audiovisual....[^18]
 
 El decisivo papel de la *mediatización de lo político* en la producción del mito de la comunidad de intereses es, siguiendo a Verón, siempre un problema de interfaz, que hace de lo político registro de información. Lo político queda fascinado ante la fuerza mediática y las estadísticas del sondeo, y entonces produce reglas de sentido, a fin de intentar, inútilmente, reducir lo mediático a su esfera.
 
@@ -103,6 +103,8 @@ De esta manera, surge un mundo que borra las dimensiones temporales y espaciales
 Al respecto, es de interés enfatizar que lo hiperreal en Baudrillard, además del sarcasmo, propone la idea de simulacro como representación vacía, ilusoria. Pues «controlar el contexto es controlar la interpretación», jerarquizar y subrayar allí donde no es obvio y nada remite a un original. Entonces, el mundo ya no es el contexto único, los medios se refieren a sí mismos y al espacio desnaturalizado que transmiten, lo cual ratifica que «la aspiración del medio como espacio total es en sí mismo una lógica de sentido».[^21]
 
 Llegados a este punto, puede afirmarse que los massmedia no son comodines que pueden ser manipulados por unos u otros a su antojo y que pueden ser puestos al servicio “del bien y de la democracia”, si las buenas intenciones así lo prescriben. Los que así piensan suponen una escuela buena, vaciada de vicios, una cárcel redentora, un espacio público democrático y hasta un manicomio lúcido:
+
+Esa lógica interna que los medios imponen por encima de sus propietarios encuentra hoy una forma más acabada en la economía de las plataformas. La pantalla conectada no es sólo el escenario del espectáculo; es, como advierte Yanis Varoufakis, el territorio donde se cobra «una renta que debe pagarse por el acceso en particular a esas plataformas y en general a la nube»[^varoufakis]. Cada clic, cada búsqueda y cada hora de atención alimenta un capital que ya no necesita comprar nuestro trabajo para valorizarse, pues lo cosecha como materia prima gratuita. El dispositivo información-comunicación que este capítulo cartografía se revela así, plenamente, como una máquina de valorización: la subjetividad que la TV moldeaba como espectadora deviene, en las plataformas, productora no asalariada de datos.
 
 > Se olvidan, así, algunos de los puntos de partida esenciales del saber sociológico. Especialmente éste: que los hombres generan procesos que tienen su propia lógica interna -ciega desde el punto de vista humano, coherente, necesaria, en función a la dinámica del proceso mismo- que escapa a su control. La TV en cuanto aparato industrial y en cuanto fenómeno discursivo y espectacular, pertenece a ese tipo de fenómenos.[^22]
 
@@ -138,9 +140,9 @@ Los actores mediáticos que ensamblan “el mundo político” quedan atrapados 
 
 En este proceso actúa el poder, desde el régimen de opinión y el régimen de derecho. El gasto simbólico es por supuesto arbitrario, como ocurre con cualquier signo. Al respecto, es importante tener en cuenta a Regis Debray, quien define a los espectadores en el juego social de la videosfera o mediosfera, en la que lo mediático se regodea recomponiendo un ideal narciso e idólatra de individuo desterritorializado de toda subjetividad fundada en un relato específico[^28], modelado por la huella del dolor que el cuerpo autoritario va dejando desde específicas tecnologías del yo de cada régimen.
 
-Sobre este modo de funcionamiento del la lógica massmediática, Eduardo Subirats, en su libro *La cultura como espectáculo*, parodia los criterios de lo que se conoce como creatividad en los medios, asocian a la reproducción del imaginario global: «La cultura es espectacular -dice- pues divide al proceso cultural en pares opuestos y releva la incertidumbre de lo real. La lógica del espectáculo viene a tender lo que estamos postulando. Los media no son una nomenclatura, son un discurso».[^29]
+Sobre este modo de funcionamiento de la lógica massmediática, Eduardo Subirats, en su libro *La cultura como espectáculo*, parodia los criterios de lo que se conoce como creatividad en los medios, asocian a la reproducción del imaginario global: «La cultura es espectacular -dice- pues divide al proceso cultural en pares opuestos y releva la incertidumbre de lo real. La lógica del espectáculo viene a tender lo que estamos postulando. Los media no son una nomenclatura, son un discurso».[^29]
 
-Los medios tienen una gramática y unas reglas de enunciación que ordenan lo arbitrario y fundan sistemas de diferencias y oposiciones, estableciendo prerrequisitos, prioridades, prelaciones, combinatorias y fundando un orden del misterio y el secreto (Foucault). Lo medios, no son sólo una forma, son sustancias de lo social transformándose dentro de una dinámica autónoma que Verón llama *significación* y que trabaja en un doble sentido: como producción y como reconocimiento, es decir como un sistema de polaridades de los actos de lenguaje. Es esto lo que, precisamente, caracteriza a una teoría crítica y metacrítica de los dispositivos culturales, que Martin-Barbero resume de la siguiente manera:
+Los medios tienen una gramática y unas reglas de enunciación que ordenan lo arbitrario y fundan sistemas de diferencias y oposiciones, estableciendo prerrequisitos, prioridades, prelaciones, combinatorias y fundando un orden del misterio y el secreto (Foucault). Los medios, no son sólo una forma, son sustancias de lo social transformándose dentro de una dinámica autónoma que Verón llama *significación* y que trabaja en un doble sentido: como producción y como reconocimiento, es decir como un sistema de polaridades de los actos de lenguaje. Es esto lo que, precisamente, caracteriza a una teoría crítica y metacrítica de los dispositivos culturales, que Martin-Barbero resume de la siguiente manera:
 
 > Nombraremos entonces discurso de los medios al dispositivo de la mass-mediación en cuanto ritual operativo de producción y consumo, articulación de materias y sentidos, aparatos de base y puesta en escena, códigos de montaje, de percepción y reconocimiento. Ello exige la construcción de una teoría crítica de lo discursivo que nos lleve del espacio del signo al de las prácticas discursivas y ese desplazamiento marca los límites....[^30]
 
@@ -220,27 +222,27 @@ Sin embargo, siempre surge, de pronto, la desmesura cualitativa e intangible del
 
 [^3]: "En vez de afirmaciones tenemos preguntas, en vez de un discurso institucional asistimos a la apología de la opinión personal. En contraposición a las heterarquías de ayer, asistimos a una horizontalización de los actores, una relación de proximidad en la cual la vida cotidiana es el referente privilegiado". A. Piscitelli, *Ciberculturas en la era de las máquinas inteligentes,* Paidós, Buenos Aires, 1995, p. 189.
 
-[^4]: Para hablar de la nueva TV el autor dice: "La interactividad sería un simulacro de consulta; manipulación disfrazada... En vez de asistir a un nuevo modo de comunicación, estaríamos ante la desaparición de la comunicación y frente a su reemplazo por un modelo epidérmico y energético fundamentalmente social... Resulta sintomático que las críticas de la TV actual se haga en nombre de la TV de ayer. Invocando un pasado que ya no existe y que se añora, es más fácil desembarazarse, en nombre de tecnologías y humanismos varios, de los procesos comunicativos actuales". *Ibid.,* p. 190.
+[^4]: Para hablar de la nueva TV el autor dice: "La interactividad sería un simulacro de consulta; manipulación disfrazada... En vez de asistir a un nuevo modo de comunicación, estaríamos ante la desaparición de la comunicación y frente a su reemplazo por un modelo epidérmico y energético fundamentalmente social... Resulta sintomático que las críticas de la TV actual se haga en nombre de la TV de ayer. Invocando un pasado que ya no existe y que se añora, es más fácil desembarazarse, en nombre de tecnologías y humanismos varios, de los procesos comunicativos actuales". *Ibíd.,* p. 190.
 
-[^5]: La TV es el medio de lo simultáneo, de lo efímero en un mundo de pistas y frecuencias variables: "no es algo que se contempla; es, por el contrario, una máquina de contactar, que está simplemente encendida todo el tiempo. Por eso no hay ninguna afinidad entre ver TV y reflexionar o analizar un fenómeno. TVver es un proceso pasivo pero increíblemente eficiente de archivar y asociar información para utilizar más tarde". *Ibid.,* p. 193.
+[^5]: La TV es el medio de lo simultáneo, de lo efímero en un mundo de pistas y frecuencias variables: "no es algo que se contempla; es, por el contrario, una máquina de contactar, que está simplemente encendida todo el tiempo. Por eso no hay ninguna afinidad entre ver TV y reflexionar o analizar un fenómeno. TVver es un proceso pasivo pero increíblemente eficiente de archivar y asociar información para utilizar más tarde". *Ibíd.,* p. 193.
 
 [^6]: G. Deleuze, "Optimismo, pesimismo y viaje (carta a Serge Daney)”, *Conversaciones,* Pre-Textos, Valencia, 1995, p. 120-125.
 
-[^7]: *Ibid.,* p. 119.
+[^7]: *Ibíd.,* p. 119.
 
 [^8]: S. Zunzunegui, *Pensar la imagen,* Cátedra, Madrid, 1992, p. 211.
 
-[^9]: Pensar desde el aparato comunicacional supone: "En primer lugar, la convicción de que entre el mundo de la percepción y de la significación, no existe una muralla que los separe. Hacemos nuestra la posición de U. Eco cuando afirma la imposibidad de asegurar si es percepción la que está en la base de la semiosis o viceversa, para sugerir a continuación que la percepción, el pensamiento, la autoconciencia, las experiencias especulares, o la semiosis parecen formar un nudo gordiano difícil de desatar, un círculo en el que no es sencillo encontrar un punto del que pueda predicarse su carácter de origen de los demás". *Ibid.*, p. 15.
+[^9]: Pensar desde el aparato comunicacional supone: "En primer lugar, la convicción de que entre el mundo de la percepción y de la significación, no existe una muralla que los separe. Hacemos nuestra la posición de U. Eco cuando afirma la imposibidad de asegurar si es percepción la que está en la base de la semiosis o viceversa, para sugerir a continuación que la percepción, el pensamiento, la autoconciencia, las experiencias especulares, o la semiosis parecen formar un nudo gordiano difícil de desatar, un círculo en el que no es sencillo encontrar un punto del que pueda predicarse su carácter de origen de los demás". *Ibíd.*, p. 15.
 
 [^10]: G. Bettetini, *La conversación audiovisual,* Cátedra, Madrid, 1995, pp. 134 y 135.
 
-[^11]: "El escozor de lo cotidiano ya no se mitiga en la emisión de una colectividad participante, sino que se normaliza en la rutina de un espectáculo de consumo individualista: la masificación ahoga cualquier instancia de sociabilidad. Pese a las apariencias, el sistema de los mass-media (y el televisivo sobre todo) constituye una de las más grandes fuentes de opaca estabilización del contexto social. aboliendo la realidad, sustituyéndola con su discurso homogeneizante, proponiendo una continua espectacularización de lo sucesos, termina por satisfacer una vaga necesidad de información superficial y por distribuir características (y falsas) 'vivencias' de poder y dominio". *Ibid.,* p. 208.
+[^11]: "El escozor de lo cotidiano ya no se mitiga en la emisión de una colectividad participante, sino que se normaliza en la rutina de un espectáculo de consumo individualista: la masificación ahoga cualquier instancia de sociabilidad. Pese a las apariencias, el sistema de los mass-media (y el televisivo sobre todo) constituye una de las más grandes fuentes de opaca estabilización del contexto social. aboliendo la realidad, sustituyéndola con su discurso homogeneizante, proponiendo una continua espectacularización de lo sucesos, termina por satisfacer una vaga necesidad de información superficial y por distribuir características (y falsas) 'vivencias' de poder y dominio". *Ibíd.,* p. 208.
 
-[^12]: *Ibid.,* p. 203.
+[^12]: *Ibíd.,* p. 203.
 
 [^13]: J. M. Ferry, D. Wolton y Otros, *El nuevo espacio público,* Gedisa, Barcelona, 1992.
 
-[^14]: *Ibid,* p. 129.
+[^14]: *Ibíd.,* p. 129.
 
 [^15]: F. Jameson, *The political unconscious,* Ithaca, Cornell University, 1991.
 
@@ -248,11 +250,11 @@ Sin embargo, siempre surge, de pronto, la desmesura cualitativa e intangible del
 
 [^17]: "[…] es decir, sociedades en que las prácticas sociales (modalidades de funcionamiento institucional, mecanismos de toma de decisión, hábitos de consumo, conductas más o menos ritualizadas, etc.) se transforman por el hecho de que hay medios". E. Verón, "Interfaces, sobre la democracia audiovisual avanzada" en J. M. Ferry, D. Wolton y Otros, *Op. cit.*, p. 124.
 
-[^18]: *Ibid.,* pp. 124-125.
+[^18]: *Ibíd.,* pp. 124-125.
 
 [^19]: Esto coincide con lo expuesto por Rosa Ma. Rodríguez cuando afirma que hoy la información es "exceso, abultamiento plenipotenciario, asfixia y bloqueo. La acumulación de la información va haciendo estallar los vientres repletos de las memorias terminales; generando a su vez códigos, fichas de estrategias y metodologías para encontrar determinado dato, y así en un crescendo hasta el infinito. Es lo que llamamos la autopoyesis de la máquina comunicativa. Que todo se vea, que todo se sepa, que todo pueda ser constatado, es lo que se ha dado en llamar obscenidad de la producción, irónica ley entrópica que al multiplicar los mensajes los torna ineficaces, perdidos en el 'ruido' de la comunicación". R. Ma. Rodríguez, *La sonrisa de saturno,* Anthropos, Barcelona, 1989, p. 234.
 
-[^20]: J. Baudrillard, *La transparencia del mal,* Anagrama, Barcelona, 1991, p. 62
+[^20]: J. Baudrillard, *La transparencia del mal,* Anagrama, Barcelona, 1991, p. 62.
 
 [^21]: K. Hayles, *La evolución del caos,* Límites, Barcelona, 1993, p. 334.
 
@@ -260,7 +262,7 @@ Sin embargo, siempre surge, de pronto, la desmesura cualitativa e intangible del
 
 [^23]: "Con lo que la información 'en tiempo real' se sitúa en un espacio completamente irreal, y no por ello no verdadero. Que muestra por fin la imagen de la TV pura, inútil, instantánea, en el que se pone de manifiesto su función primordial, que consiste en llenar el vacío, el colmar el agujero de la pantalla a través del cual se esfuma la ausencia de acontecimiento". J. Baudrillard, *La guerra del golfo no ha tenido lugar,* Anagrama, Barcelona, 1991, p. 22.
 
-[^24]: *Ibid.,* p. 32.
+[^24]: *Ibíd.,* p. 32.
 
 [^25]: E. García Berrío, *Lingüística del texto,* Madrid, Corazón, 1978, p. 60.
 
@@ -282,18 +284,22 @@ Sin embargo, siempre surge, de pronto, la desmesura cualitativa e intangible del
 
 [^34]: J. Baudrillard, *La transparencia del mal,* p. 202.
 
-[^35]: *Ibid.,* p. 203.
+[^35]: *Ibíd.,* p. 203.
 
 [^36]: J. Baudrillard, "A la sombra de las mayorías silenciosas", en J. Baudrillard, *Cultura y simulacro,* p. 128.
 
-[^37]: *Ibid.,* p. 131.
+[^37]: *Ibíd.,* p. 131.
 
-[^38]: *Ibid.*
+[^38]: *Ibíd.*
 
-[^39]: J. Baudrillard, *"La precesión de los simulacros", Op. cit.,* p. 11.
+[^39]: J. Baudrillard, "La precesión de los simulacros", *Op. cit.,* p. 11.
 
 [^40]: "En efecto, la coyuntura es cantidad, en tanto la potencia es cualidad. Pero la una no puede transmutarse en la otra. Es natural que desde la mirada estadocéntrica surja, entonces, la pregunta sobre la utilidad de la potencia. Como la emancipación, la potencia no es útil, no puede metamorfosearse en valor de cambio en el altar del mercado político. Durante los momentos insurreccionales la movilización disuelve las instituciones, tanto las estatales como las de los movimientos sociales. Las sociedades en movimiento, articuladas desde el interior de su cotidianidad, fisuran los mecanismos de dominación, rasgan los tejidos del control social, dispersan las instituciones; dejan, en resumidas cuentas, expuestas las fracturas societales que la misma sociedad, al moverse, al deslizarse de su lugar anterior, pone al descubierto". X. R. Zibechi, *Dispersar el poder,* Argentina, Tintay Lironin, 2006. p. 33.
 
-[^41]: F. Savater, *Panfleto contra el todo,* Alianza, Madrid, 1989, p. 77. "En este sistema relacional de lo social, el individuo moderno, abstractamente idéntico por definición, a cualquier otro, padece la desigualdad como una incomprensible ofensa y se ve obligado a reconocer en el poder -sea en el que efectivamente hay, sea más frecuentemente, en el que cree debería haber- una proyección de su propio deseo, una delegación inevitable de su capacidad de decisión". *Ibid.,* p. 85.
+[^41]: F. Savater, *Panfleto contra el todo,* Alianza, Madrid, 1989, p. 77. "En este sistema relacional de lo social, el individuo moderno, abstractamente idéntico por definición, a cualquier otro, padece la desigualdad como una incomprensible ofensa y se ve obligado a reconocer en el poder -sea en el que efectivamente hay, sea más frecuentemente, en el que cree debería haber- una proyección de su propio deseo, una delegación inevitable de su capacidad de decisión". *Ibíd.,* p. 85.
 
 [^42]: J. Baudrillard, "La precesión de los simulacros", *Op. cit.,* p. 137.
+
+[^olmedo]: R. A. Olmedo Neri, «La plataformización como objeto de estudio comunicacional: premisas, quimeras y líneas emergentes desde el contexto latinoamericano», *Cuadernos del Pensamiento Crítico Latinoamericano*, N.º 108, CLACSO, Buenos Aires, 2026, p. 1.
+
+[^varoufakis]: J. M. Amuiune, «Reseña de *Tecno-feudalismo. El sigiloso sucesor del capitalismo* de Yanis Varoufakis», *Ciclos en la historia, la economía y la sociedad*, Vol. 35, N.º 62, Buenos Aires, 2024.

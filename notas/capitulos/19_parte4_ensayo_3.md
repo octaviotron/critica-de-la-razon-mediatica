@@ -10,17 +10,43 @@
 ## Enfoque actual del capítulo (base 2006)
 *TV: ¿Dispositivo o aparato?* (epígrafes de Chion, Piscitelli, Mészáros, Marx; apartados: *TV: Un collage de lo social y un tinglado de sentido*, *La forma y lo sagrado*, *La superabundancia del signo mediático*). Abre con cifras de 2006 («600.000 horas anuales de TV», «500 canales», «la TV es el medio de los medios»).
 
+## Plan de intervención editorial (edición híbrida — aplicado en borrador `en_revision`)
+
+### Fase A — Encabezados y limpieza
+1. **Encabezado partido:** `# III TV:` / `## ¿DISPOSITIVO O APARATO?` → `# Ensayo III: TV: ¿Dispositivo o aparato?`.
+2. **Nota `[^20]`** (L255): `p. 62` → `p. 62.` (punto final).
+3. **Uniformar `Ibid` → `Ibíd`** (13 notas); `[^14]` `*Ibid,* p. 129` → `*Ibíd.,* p. 129`.
+4. **Typos de cuerpo:** `distino` → `distinto` (L61); `plano e consistencia` → `plano de consistencia` (L67); `pre-cedido` → `precedido` (L89); `del la lógica` → `de la lógica` (L141); `Lo medios,` → `Los medios,` (L143).
+5. **Itálica rota en `[^39]`:** `*"La precesión de los simulacros", Op. cit.,*` → `"La precesión de los simulacros", *Op. cit.,*`.
+
+### Fase B — Diálogos de actualización (2)
+6. **Relevo TV → plataformas** (tras L15, cifras 2006): el «medio de los medios» ya no es el televisor de 500 canales sino el teléfono, el *streaming* y las plataformas de micro-video. Con **R. A. Olmedo Neri** (*plataformización*, CLACSO, 2026), nota `[^olmedo]`.
+7. **Pantalla → renta de la nube** (tras L105): la pantalla conectada como territorio de extracción de valor. Con **Yanis Varoufakis** (vía reseña Amuiune, *Ciclos*, 2024), nota `[^varoufakis]`.
+
+### Fase C — Validación y entrega
+8. Auto-revisión de voz, `validar_libro.py --capitulo 19` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
+
 ## Sugerencias de actualización y ampliación
-- [ ] **Capítulo prioritario de actualización 2006 → actualidad:** Contextualizar o actualizar las cifras iniciales de 2006 y plantear el relevo histórico: hoy el «medio de los medios» ya no es el televisor de 500 canales sino el teléfono inteligente, el *streaming* y las plataformas de micro-video.
-- [ ] Incorporar a **Yanis Varoufakis** (la pantalla conectada como territorio de extracción de renta en la nube) y a **Kingsley L. Dennis** (el paso del televisor doméstico al dispositivo móvil como prótesis corporal permanente).
-- [ ] En *La superabundancia del signo mediático*: dialogar con **Byung-Chul Han** (*Infocracia* / saturación informativa y colapso de la atención) sobre el paso del zapping televisivo al *scroll* infinito.
+- [x] **Capítulo prioritario de actualización 2006 → actualidad:** contextualizar cifras y plantear el relevo TV → plataformas. → **Hecho:** diálogo «relevo TV → plataformas» (Olmedo Neri, *plataformización*), nota `[^olmedo]`.
+- [x] Incorporar a **Yanis Varoufakis** (pantalla como extracción de renta en la nube). → **Hecho:** diálogo «pantalla → renta de la nube», nota `[^varoufakis]`. *(Dennis, contexto sin página, descartado.)*
+- [ ] En *La superabundancia del signo mediático*: dialogar con **Byung-Chul Han** (*Infocracia*, scroll infinito). → **Descartado** (Han ya usado en `17`).
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Separar `[^13]:`, `[^14]:`, `[^16]:`, `[^22]:` y `[^23]:` (antes pegadas al final de `[^12]:`, `[^15]:` y `[^21]:`).
-- [ ] Unificar el encabezado partido `# III TV:` / `## ¿DISPOSITIVO O APARATO?` y añadir punto final a la nota en L255 (*La transparencia del mal*).
+- [x] Unificar el encabezado partido → `# Ensayo III: TV: ¿Dispositivo o aparato?`; y punto final en `[^20]` (*La transparencia del mal*, `p. 62.`).
+- [x] **Uniformar:** `Ibid` → `Ibíd` (13 notas); `[^14]` `*Ibid,*` → `*Ibíd.,*`.
+- [x] **Typos de cuerpo:** `distino` → `distinto`; `plano e consistencia` → `plano de consistencia`; `pre-cedido` → `precedido`; `del la lógica` → `de la lógica`; `Lo medios` → `Los medios`.
+- [x] **Itálica rota en `[^39]`:** `*"La precesión de los simulacros", Op. cit.,*` → `"La precesión de los simulacros", *Op. cit.,*`.
 
 ## Autores, citas o frases adicionales por incluir
-- [ ] *(Añade aquí citas, argumentos o ideas propias para este capítulo.)*
+- [x] **R. A. Olmedo Neri** — `[^olmedo]`: *La plataformización como objeto de estudio comunicacional*, CLACSO, 2026, p. 1.
+- [x] **Yanis Varoufakis** — `[^varoufakis]`: vía J. M. Amuiune, «Reseña de *Tecno-feudalismo*», *Ciclos*, Vol. 35, N.º 62, 2024 («renta de la nube»).
+
+## Pendientes de verificación (resolver antes de `estado: aprobado`)
+- [ ] **IDs temporales por renumerar al cierre:** `[^olmedo]`, `[^varoufakis]`.
+- [ ] **Olmedo Neri:** cita `p. 1` — confirmar folio impreso del Cuaderno PLC N.º 108.
+- [ ] **Varoufakis:** la cita proviene de la reseña (Amuiune, *Ciclos*); opcional contrastar con *Tecnofeudalismo* (Ariel, 2024).
 
 ## Observaciones del autor (rondas de revisión)
-- [ ] *(Registra aquí las orientaciones del autor antes de aplicarlas al archivo en `libro/`.)*
+- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; `[^20]` con punto final; `Ibid`→`Ibíd`; typos (`distino`, `e consistencia`, `pre-cedido`, `del la`, `Lo medios`); itálica de `[^39]`; diálogos «relevo TV → plataformas» (Olmedo Neri, `[^olmedo]`) y «pantalla → renta de la nube» (Varoufakis, `[^varoufakis]`). Validación `0` errores, PDF `dist/cap_19_parte4_ensayo_3.pdf` (25 págs., 9.868 → 10.188 pal., 42 → 44 notas) y reporte `dist/cambios_cap_19_parte4_ensayo_3.md`.
+- [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_19_parte4_ensayo_3.pdf` antes de la Fase 4.

@@ -173,7 +173,7 @@ secciones:
         titulo: "Ensayo III: TV: ¿Dispositivo o aparato?"
         tipo: "cuerpo"
         folios_2006: "343–371"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "20"
         archivo: "20_parte4_ensayo_4.md"
         titulo: "Ensayo IV: Entonces lo mediático: Manual para ver TV"
