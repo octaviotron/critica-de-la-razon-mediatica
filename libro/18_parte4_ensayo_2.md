@@ -1,14 +1,12 @@
-# II LA SUBJETIVIDAD
-
-## MASSMEDIÁTICA
+# Ensayo II: La subjetividad massmediática
 
 > *Cuando los componentes de la experiencia humana son desnaturalizados, (es decir, son producidos maquínicamente) no sólo se revelan como construcciones: el sujeto humano, fuente de la experiencia, también es deconstruido y luego reconstruido de maneras diversas, que alteran fundamentalmente lo que significa ser humano. Lo postmoderno contiene y anuncia lo posthumano*
 
-> — N. Katerine Hayles.
+> — N. Katherine Hayles.
 
 ### Las marcas de los signos massmediáticos
 
-> *Y es que el verdadero mensaje que difunden los media… es aquél que es descifrado y consumido inconscientemente y profundamente, no en el contenido aparente de sonidos e imagen, sino como esquema apremiante, desarticulación, ligada a la propia esencia técnica del medio».*
+> *Y es que el verdadero mensaje que difunden los media… es aquél que es descifrado y consumido inconscientemente y profundamente, no en el contenido aparente de sonidos e imagen, sino como esquema apremiante, desarticulación, ligada a la propia esencia técnica del medio.*
 
 > — P. Virilio.
 
@@ -38,7 +36,7 @@ No hay medio en donde de vez en cuando no privilegien actitudes y programas de b
 
 ### Entre operadores y operaciones
 
-> *Con Hegel se empieza a dejar de pensar según las castas o los *estamentos*, para pensar según el *Estado*. Cuya *aristocracia* son precisamente los intelectuales. La concepción *patrimonial* del Estado (que es el modo de pensar por castas), es en lo inmediato la concepción que Hegel tiende a destruir. Sin esta *valorización* de los intelectuales hecha por Hegel no se comprende (históricamente) nada del idealismo moderno y de sus raíces sociales”.*
+> *Con Hegel se empieza a dejar de pensar según las castas o los *estamentos*, para pensar según el *Estado*. Cuya *aristocracia* son precisamente los intelectuales. La concepción *patrimonial* del Estado (que es el modo de pensar por castas), es en lo inmediato la concepción que Hegel tiende a destruir. Sin esta *valorización* de los intelectuales hecha por Hegel no se comprende (históricamente) nada del idealismo moderno y de sus raíces sociales.*
 
 > — A. Gramsci.
 
@@ -56,11 +54,11 @@ Por eso, decimos que la mediatización genera un no-lugar o lugar desplazado de 
 
 Siguiendo en esta línea de pensamiento, para Deleuze estamos saliendo de *la era de la dominación*, que correspondía con el tiempo espacio de la representación. Hoy, *la era del control* es el lugar sin fronteras de las trayectorias en las flechas de tiempo del signo cuya ubicuidad torna opaca su designación y las formas de representación se complejizan en el vértigo de la multiplicidad. Se trata de la crisis de la representación por exceso de representación, como dijera Foucault en *Las palabras y las cosas* -asunto retomado por Deleuze y Guattari en *Mil mesetas-*, del momento de la ruptura de la superficie de las planicies del lenguaje en las nuevas prácticas discursivas y no discursivas de sujetos y objetos que restallan más allá del estado total difuso de la mediática.[^5]
 
-Con Guattari, diremos que desde esta heterogénesis de las mediaciones sociales surgen también paradigmas de singularización y nuevos territorios existenciales y espacios de fundación del yo, por medio de *elementos de referencia incorpora*l. Pero esto supone implicarse en ciertas prácticas y mutaciones existenciales, es decir en campos de compromisos y de valores. O, para decirlo de otra manera, en cadenas maquínicas de conciencia bajo su forma-subjetividad.
+Con Guattari, diremos que desde esta heterogénesis de las mediaciones sociales surgen también paradigmas de singularización y nuevos territorios existenciales y espacios de fundación del yo, por medio de *elementos de referencia incorporal*. Pero esto supone implicarse en ciertas prácticas y mutaciones existenciales, es decir en campos de compromisos y de valores. O, para decirlo de otra manera, en cadenas maquínicas de conciencia bajo su forma-subjetividad.
 
 La era de los interfaces, la comunicación simultánea y la cotidianidad actualizada mediáticamente, generan las condiciones de posibilidad de una subjetividad subsumida, en términos de Toni Negri[^6], en los recortes mediáticos de realidad. Sobre este aspecto también llama la atención Lipovetsky, quien sostiene que, a diferencia de la era moralista, la era posmoralista no es disyuntiva, sino conjuntiva.
 
-La lógica de sentido que recorre estos nuevos espacios especulares recuperados por «la atmósfera ética del momento». Lipovetsky lo llama el momento de «la teatralización del bien; la emoción hiperrealista del público catódico ha sucedido al idealismo de la obligación categórica. Y agrega: «Por uno de esos contrasentidos sociológicos habituales en nuestra época, se complace subrayar la nueva autoridad de la moral de los medios, cuando lo más significativo es el incremento del poder de los media».[^7]
+La lógica de sentido que recorre estos nuevos espacios especulares recuperados por «la atmósfera ética del momento». Lipovetsky lo llama el momento de «la teatralización del bien; la emoción hiperrealista del público catódico ha sucedido al idealismo de la obligación categórica». Y agrega: «Por uno de esos contrasentidos sociológicos habituales en nuestra época, se complace subrayar la nueva autoridad de la moral de los medios, cuando lo más significativo es el incremento del poder de los media».[^7]
 
 Según este criterio, la actualidad es un «golpe mediático que orienta el sentido de lo prioritario». La red mediática sería entonces la institución total que cruza, ordena y penetra los demás espacios de lo social. Medios ordenadores, que en adelante, «tienen un interés estratégico en escenificar el sentido de responsabilidad social y moral»[^8].
 
@@ -76,7 +74,7 @@ Se trata de la materialización técnica de toda la metafísica del deseo por la
 
 Esta lógica borra fronteras entre pares binarios tradicionales tales como realidad-ficción, real-virtual, lejos-cerca, presente- pasado-futuro, público-privado. Todo unido simultáneamente. De este modo, la imagen deja de ser únicamente objeto óptico de la mirada, queda fuera de las lecturas y de las destrezas del ojo. Pasa a ser ahora prótesis, nuevo imaginario audiovisual, cadena y campo de relaciones complejas de la sensibilidad y de sus prácticas asociadas en campos de experiencias asociadas sensual y sensorialmente a universos de *habitus*.
 
-Estas reflexiones coinciden con las expuestas por Alain Renaud, quien habla del *videopensa*r, más allá del imaginar, confinado y abierto al campo sensorial alcance de la mirada, un espacio tiempo de un cierto saber-poder. Este autor otorga a la imagen toda la carga mítica de la mercancía con toda su mágica fantasmagoría. En Maffesoli, es el la sumisión a un súper yo social abstracto que liquida las competencias comunicativas reemplazándolas por las ideas del "contacto", encogimiento del individuo en un sí mismo mediatizado:
+Estas reflexiones coinciden con las expuestas por Alain Renaud, quien habla del *videopensar*, más allá del imaginar, confinado y abierto al campo sensorial alcance de la mirada, un espacio tiempo de un cierto saber-poder. Este autor otorga a la imagen toda la carga mítica de la mercancía con toda su mágica fantasmagoría. En Maffesoli, es el la sumisión a un súper yo social abstracto que liquida las competencias comunicativas reemplazándolas por las ideas del "contacto", encogimiento del individuo en un sí mismo mediatizado:
 
 > Pero esta uniformidad, y la vuelta de lo reprimido que ella prepara, ya no arraigan solamente en la explotación económica, sino también en la ampliación de ésta como dominación cotidiana, ampliación que cabe resumir de la siguiente manera: para sustraerse a la alienación del trabajo hay que interiorizarla y repetirla, adoptar su modelo durante las horas de ocio. Tal es la función, en particular, de las ‘comunicaciones’, que permiten un establecimiento de la uniformidad mediante el aislamiento...[^10]
 
@@ -114,6 +112,8 @@ Por otra parte, hay que destacar que la normalización intersubjetiva tiene en l
 
 De este modo, el sujeto de la civilización posmoderna no se demarca de los medios, establece con ellos una relación de interioridad. La percepción de lo real creada por los medios ha establecido una asimilación que sirve de vehículo conformador del sujeto, por lo cual, en el momento en que éste aborda al mundo a través de las mediaciones simbólicas de los media, la naturaleza cognitiva no tiene otra realidad que la del gusto público.
 
+Esa relación de interioridad con el medio se prolonga, en la condición digital, en una forma más radical de disolución del sujeto. Como advierte Éric Sadin al describir el proceso de desubjetivación en curso, las relaciones entre los individuos quedan «reducidas ante todo a apariciones fugitivas, sin alma, espectrales», formando una «sociedad fantasma»[^sadin]. El sujeto no sólo no se demarca del medio: tiende a disolverse en él, reducido a perfil, a huella, a aparición, habitando una subjetividad espectral que los mismos dispositivos que la producen no dejan de cuantificar. Lo que la massmediática iniciaba como modelación desde afuera, la máquina algorítmica lo consuma como abolición de sí.
+
 Otra dimensión de las mediaciones massmediáticas es la organización del tiempo y el espacio como simulacro, que «hace pasar al mundo entero por el filtro de la industria cultural», como ya lo anunciara Adorno. Esta industria, en efecto, incorpora las percepciones cotidianas al signo del medio, en el cual el mundo exterior se convierte en apéndice y simulación de la realidad simulada. De modo tal, que lo real es un signo equivalente: ya no existe realidad, pues ésta es una réplica. Así, la vida real se convierte en un *story board* que transcurre en el espacio-tiempo de los medios y su combinatoria, toda vez que ellos son la realidad del modo de vida de la posmodernidad.
 
 Ocupando a los sentidos, reconciliando al hombre con un modo de vida, generando espacios de evasión y asociándolos con la felicidad de sentirse confortablemente enganchados con lo existente, los medios ensamblan el sujeto al discurso de las necesidades del consumo. Por ello, puede decirse que los ellos dan al hombre una victoria ilusoria sobre la hiperrealidad que ahora él podrá conocer y dominar, en razón del tiempo de exposición a los mismos. La muerte pública, el escándalo y el espectáculo son el goce frío ante la violencia compulsiva -que no es otra cosa que la proyección sublimada del castigo propio- como parte de una realidad hecha apariencia pura.
@@ -134,15 +134,17 @@ Esta no es una camisa reversible, aquí no es admitida otra relación que no sea
 
 Somos ya, la red, el gran Otro lacaniano, escribe S. Žižek, en su libro *La suspensión política de la ética*.
 
+Ese gran Otro lacaniano que en 2006 era todavía la red como instancia simbólica se ha vuelto, dos décadas después, una instancia automatizada y ubicua: el *feed* que se reordena según nuestro deseo registrado, la métrica de validación que cuenta *likes* y vistas, la plataforma que perfila y anticipa. El gran Otro ya no es sólo el lugar desde donde somos mirados, sino la máquina que nos conoce mejor de lo que nos conocemos: registra, anticipa y devuelve al sujeto una imagen de sí que el sujeto no eligió. La subjetividad massmediática que este ensayo ha descrito alcanza aquí su consumación, pues el Otro que nos constituye deja de ser una alteridad que interpela para convertirse en un cálculo que nos precede.
+
 ---
 
 [^1]: Sobre la relación entre sistema, racionalidad comunicacional y mundo de vida, pueden verse los artículos reunidos en J. L. Labarrière y Otros, *Teoría política y comunicación,* Gedisa, Barcelona, 1992.
 
 [^2]: G. Lipovetsky, *El crepúsculo del deber,* Anagrama, Barcelona, 1994.
 
-[^3]: "Aunque ya no se asimila el altruismo con un deber obligatorio, somos testigos de una afluencia creativa y de ayuda sin precedentes orquestada por los media. Band Aird, Restaurantes del corazón, Téléthon, Reality Show: tras los objetos, el ocio, el sexo, los buenos sentimientos han hecho su entrada en la arena mediática... Cuanto más se debilita la religión del deber, más generosidad consumimos; cuanto más progresan los valores individualistas, más se multiplican las escenificaciones mediáticas de las buenas causas y más audiencia ganan". *Ibid.,* p. 182
+[^3]: "Aunque ya no se asimila el altruismo con un deber obligatorio, somos testigos de una afluencia creativa y de ayuda sin precedentes orquestada por los media. Band Aird, Restaurantes del corazón, Téléthon, Reality Show: tras los objetos, el ocio, el sexo, los buenos sentimientos han hecho su entrada en la arena mediática... Cuanto más se debilita la religión del deber, más generosidad consumimos; cuanto más progresan los valores individualistas, más se multiplican las escenificaciones mediáticas de las buenas causas y más audiencia ganan". *Ibíd.,* p. 182.
 
-[^4]: *Ibid.,* p. 181.
+[^4]: *Ibíd.,* p. 181.
 
 [^5]: Dice Guattari: "…cuando hablo de producción de subjetividad lo hago en el sentido más radical. Un niño aprende la semiótica de la ciudad, aprende sus relaciones sociales, sus relaciones de intercambio al nivel más inconsciente, al nivel perceptivo. Por ello, creo que es interesante repensar la arquitectura, el urbanismo, la construcción de la vida social, de los media; de los equipamientos colectivos, en primer lugar como instrumentos de producción de existencia y en segundo lugar, en su carácter funcional... en el que deben incluirse todos los demás instrumentos de medicación social que son en sí mismo el sistema de valorización regulada mediante relaciones de fuerzas...". F. Guattari, "La producción de subjetividad del CMI", *Op. cit.,* p. 6.
 
@@ -150,17 +152,17 @@ Somos ya, la red, el gran Otro lacaniano, escribe S. Žižek, en su libro *La su
 
 [^7]: G. Lipovetsky, *Op. cit.,* p. 137.
 
-[^8]: *Ibid.*, p. 261.
+[^8]: *Ibíd.*, p. 261.
 
 [^9]: P. Virilio, *Estética de la desaparición,* Anagrama, Barcelona, 1998, p. 49.
 
-[^10]: M. Maffesoli, *Lógica de la dominación,* Península, Barcelona, 1977, p. 151
+[^10]: M. Maffesoli, *Lógica de la dominación,* Península, Barcelona, 1977, p. 151.
 
-[^11]: P. Virilio, "Un cambio de civilización", en Suplemento de *El País,* Babelia, Madrid, noviembre, 1994, p. 32. Y esto lo observa particularmente refiriéndose a la TV: "La TV simula un deseo que ella misma se encarga de colmar. Y de esa forma crea muertos vivos. Un devenir sombi. La cuestión de la televisión está en el corazón mismo de la democracia. Vemos definirse la política a partir de su relación con las imágenes...Hablo de la hipnosis de la pantalla, de las imágenes sintéticas, que pueden seducir sin necesidad de ningún razonamiento coherente obtenido por un proceso de sideralización emocional que se apoya en la periferia de las sensaciones capaces de reemplazar a la opinión por un impacto publicitario convertido en espacio público... El problema estriba en que a una imagen no se le puede combatir con otra. Estas tienen su autonomía. De una imagen no podemos decir que sea blanca o negra. Una imagen es una imagen. Todo queda reducido a un poder ciego, vacío e irrepresentable". *Ibid.,* p. 33
+[^11]: P. Virilio, "Un cambio de civilización", en Suplemento de *El País,* Babelia, Madrid, noviembre, 1994, p. 32. Y esto lo observa particularmente refiriéndose a la TV: "La TV simula un deseo que ella misma se encarga de colmar. Y de esa forma crea muertos vivos. Un devenir sombi. La cuestión de la televisión está en el corazón mismo de la democracia. Vemos definirse la política a partir de su relación con las imágenes...Hablo de la hipnosis de la pantalla, de las imágenes sintéticas, que pueden seducir sin necesidad de ningún razonamiento coherente obtenido por un proceso de sideralización emocional que se apoya en la periferia de las sensaciones capaces de reemplazar a la opinión por un impacto publicitario convertido en espacio público... El problema estriba en que a una imagen no se le puede combatir con otra. Estas tienen su autonomía. De una imagen no podemos decir que sea blanca o negra. Una imagen es una imagen. Todo queda reducido a un poder ciego, vacío e irrepresentable". *Ibíd.,* p. 33.
 
 [^12]: R. Bendix, *Max Weber,* Amorrortu, Buenos Aires, 1966.
 
-[^13]: Sugerimos, al respecto, la lectura de P. Virilio, *Un paisaje de acontecimientos,* Paidós, Barcelona, 1998, p. 34. También L*a máquina de la visión,* Madrid, Cátedra, 1989, de este mismo autor, en donde establece con mucha más amplitud el concepto de Visiónica. Además, el texto de A. Renaud. *Video Culturas de fin de Siglo,* Cátedra, Madrid, 1990.
+[^13]: Sugerimos, al respecto, la lectura de P. Virilio, *Un paisaje de acontecimientos,* Paidós, Barcelona, 1998, p. 34. También *La máquina de la visión,* Madrid, Cátedra, 1989, de este mismo autor, en donde establece con mucha más amplitud el concepto de Visiónica. Además, el texto de A. Renaud. *Video Culturas de fin de Siglo,* Cátedra, Madrid, 1990.
 
 [^14]: I. Ramonet, *La golosina audiovisual,* Fácil, Caracas, 1993, p. 16.
 
@@ -174,4 +176,6 @@ Somos ya, la red, el gran Otro lacaniano, escribe S. Žižek, en su libro *La su
 
 [^19]: T. Adorno y M. Horkheimer, *La industria de la cultura,* Fondo de Cultura Económica, México, 1981, p. 421.
 
-[^20]: *Ibid.,* p. 422.
+[^20]: *Ibíd.,* p. 422.
+
+[^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 116 [PDF] [trad. propia].
