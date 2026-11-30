@@ -18,6 +18,21 @@
 6. **Respaldo inmutable de la 1.ª edición ([`respaldo_v1.0/`](../respaldo_v1.0/)):** Conserva congelados los 33 archivos originales de 2006 y su manifiesto estructural (`respaldo_v1.0/libro.yaml`) para tener siempre una referencia exacta y poder compilar la 1.ª edición (`v1.0.0`) aunque cambien los archivos de `libro/` o la estructura del índice.
 7. **Artefactos compilados fuera de Git (`dist/`):** Los PDFs y archivos Word (`.docx`) generados para lectura/revisión del autor se escriben en `dist/`, carpeta excluida en [`.gitignore`](../.gitignore) (que además excluye el archivo local `notas/estado_sesion.md`, ver §2.2).
 
+### 1.1. Clasificación de autoría (`autoria`) para lotes de revisión
+
+Cada capítulo de [`libro.yaml`](../libro.yaml) lleva un campo `autoria` que distingue la **revisión por autoría** del `estado` editorial (y que `manifiesto.py` expone como `CapituloRef.autoria`). Sus cuatro valores:
+
+| `autoria` | Significado | Revisión del autor |
+| :--- | :--- | :--- |
+| `propia` | Voz discursiva de Juan Barreto (preámbulo `07`, Partes I–VI `08`–`27`, epílogo `28` y parte Barreto del post-scriptum `29`) | **Lote principal** (revisar su autoría) |
+| `ajena` | Texto de autor invitado (prólogos `03` Maffesoli, `04` Lanz, `05` Guzmán, `06` Téllez) | Se conserva íntegro; sin revisión de autoría |
+| `aparato` | Materia de cierre (bibliografía `30`, glosario `31`, onomástico `32`, anexo editorial `A1`) | Diferido al cierre editorial |
+| `preliminares` | Front matter (créditos/portadilla `00`, índice `01`, agradecimientos `02`) | Diferido (material menor) |
+
+* El capítulo `29` es `autoria: propia` con `nota` de mixtura: las líneas 1–100 son revisables (Barreto); desde la línea 101 el ensayo de Javier Biardeau queda protegido.
+* Los agradecimientos (`02`), aunque son voz del autor, se clasifican `preliminares` porque se revisan con el cierre como material menor.
+* Esta clasificación permite empaquetar el **lote principal** (`autoria: propia`) para enviarlo al autor en bloque, dejando para luego `ajena`, `aparato` y `preliminares`.
+
 ---
 
 ## 2. Ciclo Principal: Edición Capítulo por Capítulo

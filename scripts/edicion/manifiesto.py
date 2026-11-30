@@ -41,6 +41,7 @@ class CapituloRef:
     ruta: Path
     estado: Optional[str] = None
     nota: Optional[str] = None
+    autoria: Optional[str] = None
 
 
 @dataclass(frozen=True)
@@ -127,6 +128,7 @@ def cargar_manifiesto(ruta: Optional[str] = None) -> LibroManifiesto:
                     ruta=cap_ruta,
                     estado=str(cap_raw["estado"]) if cap_raw.get("estado") is not None else None,
                     nota=str(cap_raw["nota"]) if cap_raw.get("nota") is not None else None,
+                    autoria=str(cap_raw["autoria"]) if cap_raw.get("autoria") is not None else None,
                 )
             )
         secciones.append(

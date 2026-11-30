@@ -5,6 +5,8 @@ Panorámica condensada de los **33 capítulos base** (más el futuro Prefacio) d
 
 > **Mantenimiento:** Cada vez que se apruebe un capítulo, actualizar su línea de **2.ª edición** y el registro final de autores/conceptos ya introducidos.
 
+> **Clasificación de autoría (`autoria` en `libro.yaml`):** `propia` = voz de Juan Barreto (lote principal de revisión) · `ajena` = texto invitado (🔒) · `aparato` = materia de cierre (bibliografía, glosario, onomástico, anexo `A1`) · `preliminares` = front matter. Detalle en `SSOT/flujo_editorial_segunda_edicion.md` §1.1.
+
 ---
 
 ## Preliminares, Índice y Agradecimientos (`preliminares`)

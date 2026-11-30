@@ -19,7 +19,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 1. **`AGENTS.md` (este archivo):** Reglas siempre activas, seguridad, mapa del repositorio y disparador de mantenimiento.
 2. **`SSOT/` (`guia_estilo_editorial.md`, `perfil_voz_autor.md`, `flujo_editorial_segunda_edicion.md`, `guia_maquetacion_segunda_edicion.md`):** Fuente única de verdad operativa para estilo, voz, citas, vocabulario, flujo y maquetación editorial.
 3. **`.agents/skills/` (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`):** Procedimientos paso a paso bajo demanda subordinados al `SSOT/`.
-4. **`libro.yaml`:** Manifiesto maestro del orden de partes/capítulos (`10` secciones, `34` entradas) y `estado` (`pendiente` | `en_revision` | `aprobado`).
+4. **`libro.yaml`:** Manifiesto maestro del orden de partes/capítulos (`10` secciones, `34` entradas), `estado` (`pendiente` | `en_revision` | `aprobado`) y `autoria` (`propia` | `ajena` | `aparato` | `preliminares`) para distinguir la revisión por autoría del estado editorial (detalle en `SSOT/flujo_editorial_segunda_edicion.md` §1.1).
 5. **`notas/` (`NOTAS.md`, `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/`, `fuentes/`, `estado_sesion.md`):** Pendientes, panorámica, bitácora de cambios al libro, observaciones del autor y fichas de `externos/`. `estado_sesion.md` es un archivo local (ignorado por Git, `<= 2 KB`, se sobrescribe) solo de seguimiento operativo: apunta a `notas/capitulos/` pero **no** los sustituye ni los contradice.
 6. **`CHANGELOG.md`:** Registro exclusivo de capítulos aprobados e hitos técnicos ya cerrados.
 
