@@ -121,7 +121,7 @@ secciones:
         titulo: "Ensayo II: ¿Una teoría lingüística del valor?"
         tipo: "cuerpo"
         folios_2006: "195–209"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "13"
         archivo: "13_parte2_ensayo_3.md"
         titulo: "Ensayo III: Una incursión en la estética"

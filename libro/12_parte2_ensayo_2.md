@@ -1,10 +1,8 @@
-# II ¿UNA
+# Ensayo II: ¿Una teoría lingüística del valor?
 
-## TEORÍA LINGÜÍSTICA
+> *Locke, en el siglo XVII, postuló (y reprobó) un idioma imposible en el que cada cosa individual, cada piedra, cada pájaro y cada rama tuviera un nombre propio; Funes proyectó alguna vez un idioma análogo, pero lo desechó por parecerle demasiado ambiguo. En efecto, Funes no sólo recordaba cada hoja de cada árbol, de cada monte, sino cada una de las veces que lo había percibido o imaginado. Resolvió reducir cada una de sus jornadas pretéritas, a unos setenta mil recuerdos, que definiría luego por cifras. Lo disuadieron dos consideraciones: la conciencia de que la tarea era interminable, la conciencia de que era inútil. Pensó que en la hora de la muerte no habría acabado de clasificar todos los recuerdos de la niñez.*
 
-# DEL VALOR?
-
-> *Locke, en el siglo XVII, postuló (y reprobó) un idioma imposible en el que cada cosa individual, cada piedra, cada pájaro y cada rama tuviera un nombre propio; Funes proyectó alguna vez un idioma análogo, pero lo desechó por parecerle demasiado ambiguo. En efecto, Funes no sólo recordaba cada hoja de cada árbol, de cada monte, sino cada una de las veces que lo había percibido o imaginado. Resolvió reducir cada una de sus jornadas pretéritas, a unos setenta mil recuerdos, que definiría luego por cifras. Lo disuadieron dos consideraciones: la conciencia de que la tarea era interminable, la conciencia de que era inútil. Pensó que en la hora de la muerte no habría acabado de clasificar todos los recuerdos de la niñez. J. L. Borges .*
+> — J. L. Borges.
 
 ### Las interacciones lingüísticas como soporte de relaciones de poder simbólico
 
@@ -12,7 +10,7 @@
 
 > — A. Gabilondo.
 
-En el camino de reinterpretación semiótica vinculada con la urdimbre de la teoría de los campos y de los mercados culturales, de Bourdieu y García- Canclini, encontramos que el concepto de mercado, entendido como lógica de sentido, puede ser extendido como modelo para la comprensión[^1], pues en lo social no circula la “lengua” como entelequia abstracta, sino discursos jerarquizados en función de capacidades de producción, apropiación y actualización de actores.
+En el camino de reinterpretación semiótica vinculada con la urdimbre de la teoría de los campos y de los mercados culturales, de Bourdieu y García-Canclini, encontramos que el concepto de mercado, entendido como lógica de sentido, puede ser extendido como modelo para la comprensión[^1], pues en lo social no circula la “lengua” como entelequia abstracta, sino discursos jerarquizados en función de capacidades de producción, apropiación y actualización de actores.
 
 Los actos de habla se efectúan en la conjunción de elementos al interior de una semiótica compleja. Por un lado, encontramos, desde luego, la propia capacidad lingüística del hombre, cultural y socialmente moldeada, y unas competencias comunicativas propias del acto de comunicación. Por otro lado, la estructura del mercado lingüístico va legitimando nuevos productos.
 
@@ -84,9 +82,11 @@ Hoy, investigadores de la talla de Martín-Barbero, plantean serias dudas sobre 
 
 Sucedió hace décadas, pero es ahora cuando las ciencias sociales comienzan tímidamente a admitir que las tecnologías comunicacionales y la reorganización industrial de la cultura, no sustituyen las tradiciones, los mitos y las creencias; que las penetran, incorporando nuevos atributos, resemantizando los contenidos verbales y actualizando los discursos, recuperando las tradiciones para los massmedia, pero no masifican homogéneamente ni democratizan, «sino que cambian las condiciones de obtención y renovación del saber y la sensibilidad [...] Reordenan las relaciones de dramatización y credibilidad con lo real»[^20]. Todo esto, explica García-Canclini, está relacionado con la remodelación de la cultura en términos de inversión comercial, aún cuando el peso de lo económico no explique en forma suficiente la profundidad y el alcance de los cambios simbólicos.
 
-Aunque los aportes de este autor esclarecen el papel de lo mediático y constituyen una buena refutación de la omnipotencia del Leviatán comunicacional de los medios de masas, no han con-ducido en último término a esclarecer la forma en que éstos se articulan con la recepción de demandas sociales, y con los demás sistemas complejos de los campos culturales -cultos, populares, tradicionales- de organización de sentido. Tal esclarecimiento reclama, a nuestro juicio, tener presente que las prácticas mediáticas son totalizadoras y que en su dinámica surgen propuestas retóricas mediatizables que no corresponderían exactamente con la discursividad dominante, pero sí inscritas en un registro de significación capaz de ser recuperado por el medio, es decir, asimilable a la misma lógica de sentido de lo mediático. Sería posible, entonces, construir espacios alternos efímeros, o más o menos permanentes, que luego son reterritorializados en correspondencia con lo establecido.
+Aunque los aportes de este autor esclarecen el papel de lo mediático y constituyen una buena refutación de la omnipotencia del Leviatán comunicacional de los medios de masas, no han conducido en último término a esclarecer la forma en que éstos se articulan con la recepción de demandas sociales, y con los demás sistemas complejos de los campos culturales -cultos, populares, tradicionales- de organización de sentido. Tal esclarecimiento reclama, a nuestro juicio, tener presente que las prácticas mediáticas son totalizadoras y que en su dinámica surgen propuestas retóricas mediatizables que no corresponderían exactamente con la discursividad dominante, pero sí inscritas en un registro de significación capaz de ser recuperado por el medio, es decir, asimilable a la misma lógica de sentido de lo mediático. Sería posible, entonces, construir espacios alternos efímeros, o más o menos permanentes, que luego son reterritorializados en correspondencia con lo establecido.
 
 Los medios serían, pues, un escenario de semantización de lo real, un catalizador semiótico del régimen de sentido. Los escenarios semánticos determinan las unidades de sentido de una cultura y construyen una estructuración (o visión) del mundo, un régimen de visibilidad y enunciabilidad, como ambiente cultural dominante gobernado por dispositivos como la noticia, la moda y la actualidad que disparan agenciamientos productores de distintas territorializaciones, desterritorializaciones y reterritorializaciones de sentido.
+
+A esos dispositivos —la noticia, la moda y la actualidad— se han añadido, en lo que va de siglo, otros que operan con la misma lógica de semantización pero a otra escala y velocidad: el hashtag, la tendencia y el encuadre viral. No son simples etiquetas técnicas; son las nuevas vías diagonales de un poder que, como advertía García-Canclini, se ejerce oblicuamente: sin pasar por la consagración de una institución, un enunciado se vuelve visible, se propaga y organiza la lectura de lo real. La resemantización que el autor cifraba en la hibridación de lo culto, lo popular y lo mediático se produce hoy en la circulación algorítmica misma; la tendencia no sustituye al campo, pero lo atraviesa y lo recompone a una velocidad que la vieja distinción entre lo consagrado y lo emergente apenas alcanza a registrar.
 
 Los medios se instalan como un producto cultural (relato o texto). Es decir, un discurso que en sí mismo es un imaginario social organizado en la dinámica interior de cada campo, como un virus que, a su vez, demanda la elección de nuevas redes simbólicas para nuevas prácticas y acelera o introduce mutaciones. Paul Virilio, alumno de Guattari, lo dice así:
 
@@ -122,6 +122,8 @@ Es decir, dada por un sujeto que se produce en el mundo como centro de indetermi
 
 Precisamente por ello es necesario insistir en la subversión de la forma comunicación de dicho dispositivo de corte y asegurar la emancipación de las caras de la imagen, así como su multiplicidad de tiempos y movimientos.
 
+La pregunta que da título a este ensayo encuentra, dos décadas después, una respuesta que Bourdieu no podía prever, pero que su *mercado lingüístico* ya anunciaba: el valor de cambio del discurso se ha vuelto literal. No es sólo que la palabra circule jerarquizada según el capital simbólico del locutor; es que la palabra misma, pronunciada o escrita en las plataformas, se convierte en materia prima de la acumulación. Somos, en la fórmula de Varoufakis, «siervos de la nube»: al navegar, publicar y valorar, alimentamos sin salario el capital que ordena la esfera digital[^varoufakis]. En el extremo de ese movimiento, la palabra deja de ser obra para volverse instrucción: Sadin describe un «promptismo generalizado» en el que «esta década y la siguiente serán las de los *prompts*»[^sadin], y nos vemos reducidos, en su diagnóstico, a seres que ya no hacen más que formular *prompts*. La lengua, soporte de las relaciones de poder simbólico, se reduce a comando; el locutor queda atrapado entre el capital-nube que cosecha su palabra y el sistema generativo que la sustituye.
+
 ---
 
 [^1]: Ver: P. Bourdieu, *Lo que hablar quiere decir,* Akal, Madrid, 1992.
@@ -134,9 +136,9 @@ Precisamente por ello es necesario insistir en la subversión de la forma comuni
 
 [^5]: N. García Canclini, *Culturas híbridas,* Grijalbo, México, 1990, p. 31. Es recomendable leerse también: *Las industrias culturales en la integración latinoamericana,* Grijalbo, México, 1999.
 
-[^6]: *Ibid.,* pp. 287-288.
+[^6]: *Ibíd.,* pp. 287-288.
 
-[^7]: *Ibid.*, p. 324.
+[^7]: *Ibíd.*, p. 324.
 
 [^8]: M. de Moragas Spá, *Sociología de la comunicación,* p. 85.
 
@@ -146,17 +148,17 @@ Precisamente por ello es necesario insistir en la subversión de la forma comuni
 
 [^11]: P. Bourdieu, *La distinción,* p. 232.
 
-[^12]: "La acción ideológica de la cultura se cumple entonces mediante la imposición de taxonomías políticas que se disfrazan, o se eufemizan, bajo el aspecto de axiomáticas propias de cada campo (religiosas, filosóficas, artísticas, etcétera). En el poder simbólico se transfiguran las relaciones básicas de poder para legitimarse". *Ibid,* p. 41.
+[^12]: "La acción ideológica de la cultura se cumple entonces mediante la imposición de taxonomías políticas que se disfrazan, o se eufemizan, bajo el aspecto de axiomáticas propias de cada campo (religiosas, filosóficas, artísticas, etcétera). En el poder simbólico se transfiguran las relaciones básicas de poder para legitimarse". *Ibíd.,* p. 41.
 
-[^13]: *Ibid.,* p. 42.
+[^13]: *Ibíd.,* p. 42.
 
-[^14]: *Ibid.,* p. 118.
+[^14]: *Ibíd.,* p. 118.
 
-[^15]: *Ibid.,* p. 47.
+[^15]: *Ibíd.,* p. 47.
 
-[^16]: N. García Canclini, *Culturas híbridas.*, p. 15.
+[^16]: N. García Canclini, *Culturas híbridas*, p. 15.
 
-[^17]: *Ibid.*
+[^17]: *Ibíd.*
 
 [^18]: N. García-Canclini, *Imaginarios urbanos*, Editorial Universitaria, Buenos Aires, 1997.
 
@@ -171,3 +173,7 @@ Precisamente por ello es necesario insistir en la subversión de la forma comuni
 [^23]: "¿Qué puedo? ¿Qué es el poder? Y aquí la respuesta nos invitará a atender a las relaciones de fuerza, a la capacidad de ser afectado o de afectar, entendidas respectivamente como materia de la fuerza (un cuerpo, una población cualquiera), y función no formalizada de la fuerza (la anotomopolítica, la bio-política); y siempre en enigmática relación con un Afuera: le Dehors. Y, entre ambas series, entre saber y poder, la institución el inevitable factor de integración, donde las relaciones de fuerzas se articulan en formas: formas de visibilidad, como aparatos institucionales, y formas de enunciabilidad como sus reglas. En tanto que figura intersticial, la institución será el lugar eminente donde el ejercicio del poder es condición de posibilidad de un saber, y donde el ejercicio del saber se convierte en instrumento del poder." M. Morey. "Prólogo" a Deleuze, *Foucault,* p. 18.
 
 [^24]: E. Girardin, *Signos para una política,* Cuadernos Anagrama, Barcelona, 1976, p. 22.
+
+[^varoufakis]: Y. Varoufakis, *Tecnofeudalismo. El sigiloso sucesor del capitalismo*, Ariel, Barcelona, 2024.
+
+[^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 93 [PDF] [trad. propia].
