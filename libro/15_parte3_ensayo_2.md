@@ -1,6 +1,4 @@
-# II LOS FANTASMAS DEL SENTIDO:
-
-## en el GIRO HERMENÉUTICO de la SEMIÓTICA
+# Ensayo II: Los fantasmas del sentido: en el giro hermenéutico de la semiótica
 
 > *Así pues, una semiótica es de suyo ejercicio hermenéutico, y no puede ser otra que un estudio de los Regímenes de Sentido, de sus deficiencias y de sus transformaciones.*
 
@@ -14,7 +12,7 @@
 
 Los conceptos del entendimiento dependen de la comprensión de lo que es sentido y valor. Ambos, como puede desprenderse de la propuesta nietzscheana, se pueden explicar en relación de correspondencia con una misma episteme crítica. En efecto, para Nietzsche, sólo una genealogía, es decir, la comprensión diferencial del valor de origen y del origen de los valores, de sus proximidades o distancias, puede dar nacimiento a cualquier interpretación como principio de la acción. Por ello, podemos decir que en Nietzsche hay una visión del entendimiento como crítica.
 
-En cambio, la materia nuclear del entendimiento es, con Pierce, *terceridad*, es decir, contemplación, acción, relación, pensamientos, interioridad, relación signo-signo como cadena de articulación tal, que no son ni cualidades ni hechos; es, a decir del autor, lo que ocurrió, lo que está ocurriendo y lo que está por ocurrir, sólo discernible por el pensamiento.[^1]
+En cambio, la materia nuclear del entendimiento es, con Peirce, *terceridad*, es decir, contemplación, acción, relación, pensamientos, interioridad, relación signo-signo como cadena de articulación tal, que no son ni cualidades ni hechos; es, a decir del autor, lo que ocurrió, lo que está ocurriendo y lo que está por ocurrir, sólo discernible por el pensamiento.[^1]
 
 El entendimiento como fenómeno, suscita intentos por discernir los “discursos simbólicos”. Pero lo más importante al respecto es tener presente que época, carácter y umbral del entendimiento constituyen los lugares desde donde se articulan las distintas entidades que concurren al vertiginoso cruce de los resortes de relación que hacen posible el entendimiento.[^2]
 
@@ -76,13 +74,9 @@ Una paradoja que recoge las figuras del sinsentido. Como ha escrito Deleuze, el 
 
 ### Hermes, el ladrón
 
-> — El litigio, la diferencia entre Dionisos y Apolo,
+> *El litigio, la diferencia entre Dionisos y Apolo, entre el impulso y la estructura, no se borra en la historia, pues no está en la historia.*
 
-> — entre el impulso y la estructura, no se borra en
-
-> — la historia, pues no está en la historia.
-
-> — J. Derrida
+> — J. Derrida.
 
 La hermenéutica comprende al sentido y viceversa. Por ejemplo, algunos *personajes conceptuales* (Guattari y Deleuze) permiten subjetivar el papel de la interpretación como modo de producción de significados. Hermes trasciende el sentido, plantea el o los metalenguajes. El significado connotado. En la mitología, es Hermes quien destaca por la intención que imprimía a sus recados, por la forma en que los exponía y por las guías y consejos. Negociar, conectar, dialogar y robar: verbos detrás del verbo y diversidad de predicados.
 
@@ -96,7 +90,7 @@ Este parentesco entre el ladrón y su víctima, tiene mucha importancia para el 
 
 Su figura mítica encierra una doble configuración: matriarcal y patriarcal. Por un lado, al borde de la Moira griega y con aspecto dionisíaco; por otro, hay también un Hermes masculino, al lado de las luces de Zeus, interpretando lo que el lenguaje nos dice. Los diálogos de Hermes con Zeus y con Apolo, evidencian el alma performativa del discurso. Es bien sabido que las cualidades olímpicas de los dioses les vienen de su significación característica y son arquetípicas. Hermes posee la libertad, el aliento y el brillo que lo emparentan con su progenitor y, entre los dioses, es el más amistoso con los hombres. Es por ello el mensajero por excelencia.
 
-Hermes es un ladrón que luego ofrenda a los demás dioses el sacrificio de animales del rebaño de Apolo. Es así como el hermeneuta se interesa en los saberes, se descubre a sí mismo en el texto y, en la interpretación múltiple e intertextual, busca persistente hasta desconocer con sorpresa, casi por completo, al objeto y la multisubjetividad que funda cada propuesta del sentido. Esta relación hermenéutica está cruzada por la ironía, pero, como dice Derrida, en sus conversaciones con Ortíz-Osés: «… en la ironía que da a entender lo contrario o diferente descubrimos un ir y venir peripatético, del sentido oculto de nuestra existencia»[^21]. Claro que esto podría confundirse con un dialogismo romántico, al que Foucault le sale al paso en *Las palabras y las* cosas, aunque también resulta de interés observar que Gadamer vincula el ejercicio hermenéutico con el acto de mentir:
+Hermes es un ladrón que luego ofrenda a los demás dioses el sacrificio de animales del rebaño de Apolo. Es así como el hermeneuta se interesa en los saberes, se descubre a sí mismo en el texto y, en la interpretación múltiple e intertextual, busca persistente hasta desconocer con sorpresa, casi por completo, al objeto y la multisubjetividad que funda cada propuesta del sentido. Esta relación hermenéutica está cruzada por la ironía, pero, como dice Derrida, en sus conversaciones con Ortíz-Osés: «… en la ironía que da a entender lo contrario o diferente descubrimos un ir y venir peripatético, del sentido oculto de nuestra existencia»[^21]. Claro que esto podría confundirse con un dialogismo romántico, al que Foucault le sale al paso en *Las palabras y las cosas*, aunque también resulta de interés observar que Gadamer vincula el ejercicio hermenéutico con el acto de mentir:
 
 > Pero en las condiciones hermenéuticas de nuestra conducta lingüística aparece aún, a nivel más profundo, otra forma de reflexión hermenéutica que no afecta sólo a lo no dicho, sino a lo encubierto por el lenguaje. Que el lenguaje puede encubrir con el acto mismo de su ejecución es obvio en el caso especial de la mentira.[^22]
 
@@ -150,6 +144,8 @@ Hay que liberar a los fantasmas para que jueguen con el pensamiento. La apreciac
 
 Por eso dice que «el alma nunca piensa sin fantasmas». Los fantasmas son *noemas* pioneros del pensamiento y nada puede el pensamiento sin ellos. Por ello, cuando alguien nos habla de amor o del color rojo nos asaltan los fantasmas asociados a cada uno de ellos. De ahí el lenguaje como mitología de lo cotidiano. Como dispositivo con que se narra al mundo, nos narramos a nosotros mismos y somos, también esos relatos. Desde este enfoque, se encuentra Prometeo como arquetipo del lenguaje que oscurece o enciende.
 
+Los fantasmas que Castoriadis convoca como soporte del pensamiento han cambiado de signo en la cultura contemporánea. Ya no son sólo los *noemas* que nos asaltan al nombrar el amor o el color rojo, sino los espectros de un futuro que no llegó: como advierte M. Fisher, «la anulación del largo plazo se extiende tanto hacia atrás, como hacia delante en el tiempo»[^fisher], de modo que el presente queda sitiado por pasados que no pasan y por porvenires que ya no se esperan. Si el fantasma era, para Castoriadis, el residuo y la reminiscencia que hace posible el pensamiento, el fantasma de Fisher es el de los futuros perdidos que siguen asediando el lenguaje, el residuo de una promesa que ya no se enuncia. La hermenéutica que este libro reivindica se encuentra así ante una doble tarea: liberar a los fantasmas para que jueguen con el pensamiento y, a la vez, despejar el camino para que esos fantasmas no se vuelvan un duelo interminable por lo que no fue.
+
 Prometeo es el titán que robó el fuego “por el bien de la humanidad”, decía Esquilo. Hermes lo enciende y Dionisos juega con él mientras Apolo lo mira. Recordemos que ambos héroes, Prometeo y Hermes, están vinculados a la naturaleza humana en términos arquetipales, aunque provienen de distintas estirpes. Prometeo es titánico y Hermes es olímpico. Los primeros son los viejos dioses derrotados, cuyo delito, cuenta Hesíodo, fue *superar la medida humana de la estatura olímpica*, es decir, su falta de ley y emprendedora rebeldía.
 
 Lo más titánico de Prometeo es que, aún atado a la roca, se mantiene más fuerte y paciente que la roca y el buitre, siempre puesta la fe en el hombre. Prometeo es conocido por prever, y éste apunta a que los hombres serán los próximos dioses.
@@ -170,15 +166,17 @@ Esta cuestión atraviesa sustancialmente las discusiones entre la semiótica y l
 
 Se trata, para decirlo con Foucault, que el signo aspira a deificarse mientras la hermenéutica no ceñida a la semiótica, le recuerda su destino[^35]. De modo que si no se comprende el papel dinámico del juego de sentido de la tarea interpretativa y la capacidad resignificadora de la interpretación, sólo haremos metafísica a la hora de estudiar los sucesos de la comunicación y sus lenguajes.
 
+Esa opacidad que la hermenéutica reivindica frente a la pretensión de transparencia del sentido se ha duplicado, dos décadas después, en otra opacidad que ya no juega a favor de la interpretación: la de la caja negra algorítmica. Los sistemas que ordenan hoy la circulación de los signos —motores de búsqueda, recomendadores, modelos de lenguaje— funcionan mediante entramados de parámetros tan extensos que ni sus propios creadores alcanzan a explicar cabalmente qué ocurre en su interior; producen sentido, o su apariencia, sin que el sentido sea ya el resultado de una interpretación que alguien pueda rehacer. La opacidad, que en Derrida era el fondo de ilegibilidad que resiste al poder de la palabra legítima, se convierte aquí en un poder que se ejerce desde lo inescrutable. La hermenéutica se encuentra, pues, ante un doble frente: reivindicar la opacidad del sentido frente a la transparencia, y denunciar la opacidad del cálculo frente a la interpretación.
+
 Al respecto, hay que tener presente la reflexión de J. Derrida[^36] sobre los bordes del lenguaje, sus irrupciones volcánicas o sus líneas de inmersión, pues hay momentos sociales, por ejemplo, en que los lenguajes actúan como emergencias, como aporías en búsqueda de un cauce alternativo al lenguaje captura, que funciona en el poder de censura. Me refiero al poder de enunciación presente en el poder de la potencia constituyente, es decir, a la traducción, búsqueda de otra técnica, o infiltración de cualquier forma de lenguaje-acontecimiento.
 
 ---
 
-[^1]: Es oportuno, al respecto, sugerir la lectura de C. González Ochoa, *Imagen y sentido,* UNAM, México, 1986
+[^1]: Es oportuno, al respecto, sugerir la lectura de C. González Ochoa, *Imagen y sentido,* UNAM, México, 1986.
 
 [^2]: A tal efecto recomendamos decididamente el libro de F. Capra, *Las conexiones ocultas,* Anagrama, Barcelona, 2003.
 
-[^3]: G. Deleuze, *Nietszche y la Filosofía,* Anagrama, Barcelona, 1974.
+[^3]: G. Deleuze, *Nietzsche y la filosofía,* Anagrama, Barcelona, 1974.
 
 [^4]: J. López, *La música de la posmodernidad,* Anthropos, Barcelona, 1988, p. 61. "Dentro de ese intento por fundamentar metodológicamente el modo de conocimiento sociohistórico, surge el método hermenéutico. Un método cuyos orígenes históricos arrancan precisamente de los intentos de Kant, Hegel, Dilthey, Husserl, Heidegger, por romper la distinción cartesiana sujeto-objeto, con el fin de poder penetrar en el mundo de 'lo otro', y en su posible interpretación". *Ibíd.,* p. 59.
 
@@ -192,21 +190,21 @@ Al respecto, hay que tener presente la reflexión de J. Derrida[^36] sobre los b
 
 [^9]: "Heidegger encara estos problemas intentando definir el pensamiento no-fundacional; pensar es re-memorar-retomar-aceptar-distorsionar". G. Vattimo, *Ética de la interpretación,* p. 29.
 
-[^10]: *Ibid.*, p. 45.
+[^10]: *Ibíd.*, p. 45.
 
-[^11]: M. Foucault. *Historia de la sexualidad, 1. La voluntad de saber,* Siglo XXI, 1987, p. 19
+[^11]: M. Foucault, *Historia de la sexualidad, 1. La voluntad de saber,* Siglo XXI, 1987, p. 19.
 
-[^12]: G. Deleuze, *Diálogos,* Pre-textos, Valencia, 1997, p. 27-28
+[^12]: G. Deleuze, *Diálogos,* Pre-textos, Valencia, 1997, pp. 27-28.
 
-[^13]: *Ibid.,* p. 130.
+[^13]: *Ibíd.,* p. 130.
 
 [^14]: M. Heidegger, *Ser y tiempo,* Fondo de Cultura Económica, México, 1951.
 
-[^15]: G. Deleuze. *Lógica del Sentido.* Paidós, Barcelona, 1969, p. 90
+[^15]: G. Deleuze, *Lógica del sentido,* Paidós, Barcelona, 1969, p. 90.
 
-[^16]: *Ibid*
+[^16]: *Ibíd.*
 
-[^17]: *Ibid.*, p. 28
+[^17]: *Ibíd.*, p. 28.
 
 [^18]: G. Vattimo, *Ética de la interpretación,* p. 123.
 
@@ -214,19 +212,19 @@ Al respecto, hay que tener presente la reflexión de J. Derrida[^36] sobre los b
 
 [^20]: A. Ortíz-Osés, *Antropología hermenéutica,* Ricardo Aguilera, Madrid, 1973, p. 67.
 
-[^21]: J. Derrida, "Drama e identidad [Debate]"*,* en revista *Anthropos,* Nº 123, Barcelona, 1991.
+[^21]: J. Derrida, "Drama e identidad [Debate]", en revista *Anthropos,* Nº 123, Barcelona, 1991.
 
 [^22]: H. G. Gadamer, *Verdad y método*, p. 176.
 
-[^23]: R. López Pedraza, *Op. cit,* p. 75.
+[^23]: R. López Pedraza, *Op. cit.,* p. 75.
 
 [^24]: M. Heidegger, *Ser y tiempo,* p 146.
 
-[^25]: H. G. Gadamer, *Op. cit,* p. 389.
+[^25]: H. G. Gadamer, *Op. cit.,* p. 389.
 
 [^26]: G. Vattimo, *Ética de la interpretación,* p. 224.
 
-[^27]: *Ibid.,* p. 372.
+[^27]: *Ibíd.,* p. 372.
 
 [^28]: G. Durand, *La imaginación simbólica,* Anthropos, Barcelona, 1990, p. 152.
 
@@ -238,10 +236,12 @@ Al respecto, hay que tener presente la reflexión de J. Derrida[^36] sobre los b
 
 [^32]: M. Foucault, *Sobre Nietzsche, Freud, Marx,* Anagrama, Barcelona, 1970, pp. 38-39.
 
-[^33]: *Ibid.,* pp. 35-36.
+[^33]: *Ibíd.,* pp. 35-36.
 
 [^34]: A decir de Jesús María Aguirre, "no puede haber comprensión de la realidad y menos explicación o pretensión de verdad, sin la autoafirmación de un sujeto que se determina y se compromete en su acto expresivo; ni tampoco intervención social y consiguientemente praxis social, donde no son explícitos el deseo de ser y el esfuerzo por existir que nos caracteriza. El sujeto instaurado en su 'agencia', es el que articula la posibilidad de auto designarse en la instancia del discurso y de posicionarse con referencia práctica al mundo, correlacionando experiencias y expresiones en el intercambio con otros sujetos… La identidad de la historia…, es la que la hace la identidad del personaje, y por ello sostenemos que el carácter durable de los personajes y la representación de los sujetos sociales, se sostiene simbólicamente por la identidad narrativa de unos actores, cuya comprensión le es posible por la referencia a unos agentes esforzados en construir una realidad significativa". J. M. Aguirre, "Interpretar la comunicación", en revista *Comunicación,* Nº 82. Caracas, 1994, pp. 65-67.
 
 [^35]: M. Foucault, *Nietzsche, Freud, Marx*, ya citado.
 
 [^36]: En: *El lenguaje y las instituciones filosóficas,* Paidós, Barcelona, 1990.
+
+[^fisher]: M. Fisher, *Realismo capitalista. ¿No hay alternativa?*, Caja Negra, Buenos Aires, 2018, pp. 94-95.

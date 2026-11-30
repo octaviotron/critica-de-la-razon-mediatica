@@ -144,7 +144,7 @@ secciones:
         titulo: "Ensayo II: Los fantasmas del sentido: en el giro hermenéutico de la semiótica"
         tipo: "cuerpo"
         folios_2006: "259–278"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "16"
         archivo: "16_parte3_ensayo_3.md"
         titulo: "Ensayo III: El mito: pasaje narrativo del significante-signo al símbolo"
