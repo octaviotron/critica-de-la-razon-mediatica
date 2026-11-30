@@ -127,7 +127,7 @@ secciones:
         titulo: "Ensayo III: Una incursión en la estética"
         tipo: "cuerpo"
         folios_2006: "211–229"
-        estado: "pendiente"
+        estado: "en_revision"
 
   - id: "parte_3"
     titulo: "Tercera Parte: Una visión del significante-signo y del lenguaje"
