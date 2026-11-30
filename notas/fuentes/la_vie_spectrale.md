@@ -3,7 +3,7 @@
 **Archivo original:** `externos/La vie spectrale.pdf` (`189` págs. PDF · `fr`)  
 **Postura de diálogo:** `afin`  
 **Estado:** `fichado`  
-**Cita europea:** É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023 `[VERIFICAR EDITORIAL/AÑO — PDF sin hoja de créditos]`.
+**Cita europea:** É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023 (ISBN `978-2-246-83135-8`).
 
 > **Nota de idioma:** El archivo en `externos/` está en **francés**. Al insertar citas textuales en español, indicar `[trad. propia]` o contrastar con edición publicada en castellano.
 
