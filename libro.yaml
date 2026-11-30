@@ -225,7 +225,7 @@ secciones:
         titulo: "Ensayo II: De la revuelta a la reinvención del pueblo"
         tipo: "cuerpo"
         folios_2006: "497–526"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "27"
         archivo: "27_parte6_ensayo_3.md"
         titulo: "Ensayo III: El final de la mosca: la tela arácnida al hilo del cuerpo-potencia"

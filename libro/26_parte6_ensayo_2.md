@@ -1,6 +1,4 @@
-# II DE LA REVUELTA A
-
-## LA REINVENCIÓN DEL PUEBLO
+# Ensayo II: De la revuelta a la reinvención del pueblo
 
 > *Para que la comunidad política sea más que un contrato entre personas que intercambian bienes o servicios, es preciso que la igualdad que reina en ella sea radicalmente diferente a aquella según la cual se intercambian las mercancías y se reparan los perjuicios.*
 
@@ -60,7 +58,9 @@ Ahora bien, esta postura debe tomar en cuenta los cambios en la naturaleza de la
 
 En efecto, para Deleuze, al hablar del control hay que remitirse a las nuevas subjetividades contenidas en estos procesos y a las colectividades de sentido que se configuran, asegurándose nuevos espacios, aún no imaginados, más allá de la red institucional existente, desplazando la agonía de la cárcel, la escuela, la familia, etc., y recreando lo social desde la trilogía pensar-crear-resistir. Hoy, «solamente se pretende gestionar su agonía», dice Deleuze, al referirse a las actuales esferas de dominio en donde no será posible seguir afirmando la democracia como un juego de representación de mayorías y minorías.[^7]
 
-Y, como admite Martín Hopenhayn[^8], ni el desencanto ni la perplejidad son el final de la historia, son en todo caso el fin de un pensamiento utópico que apostó su suerte a la mediación y a la filosofía del diálogo. Numerosos relatos se mueven en el terreno de las nuevas utopías, otras apuestas en desarrollo comienzan a abrirse paso más allá del discurso político, múltiples estrategias de bajo perfil estallan por todas partes y la idea mitificada de las masas ya no cuenta con el mismo peso en los análisis, el pueblo como multitud autoconciente protagoniza este momento.
+Y, como admite Martín Hopenhayn[^8], ni el desencanto ni la perplejidad son el final de la historia, son en todo caso el fin de un pensamiento utópico que apostó su suerte a la mediación y a la filosofía del diálogo. Numerosos relatos se mueven en el terreno de las nuevas utopías, otras apuestas en desarrollo comienzan a abrirse paso más allá del discurso político, múltiples estrategias de bajo perfil estallan por todas partes y la idea mitificada de las masas ya no cuenta con el mismo peso en los análisis, el pueblo como multitud autoconsciente protagoniza este momento.
+
+Esa intuición, formulada al filo de 2006, habría de confirmarse en las dos décadas siguientes: de las plazas del 15M y los indignados a los estallidos latinoamericanos, la irrupción de los sin parte volvió a tomar la calle, ahora atravesada por redes sociales que amplifican la protesta a la vez que la someten a la gramática de la plataforma. Veinte años después, la pregunta que este capítulo deja abierta se ha vuelto práctica: no si la revuelta estalla, sino qué queda de ella cuando el territorio real se disuelve en el pulso de las redes corporativas. La advertencia que resuena en la geopolítica híbrida contemporánea es precisa: «Cuando se apague el ruido de las campañas, volverá a ser el pulso de las calles —y no el de las redes sociales— el que marque el rumbo del país»[^minotti]. La reinvención del pueblo se juega allí donde la multitud vuelve a ser cuerpo y territorio, y no sólo tendencia.
 
 En este sentido, resulta pertinente la pregunta que se hace Hopenhayn: «¿Qué le queda a nuestras realidades precarias y tensas si no podemos recortarlas sobre el horizonte de sentido capaz de trascender esa misma precariedad y tensión?»[^9]. La respuesta, vuelve a ser utópica, pero ahora apuntando hacia la heterogeneidad de nuestro continente como necesidad de contestación cultural y resistencia creadora, en tanto que nueva voluntad ético-política que compromete al cuerpo, a todos los cuerpos[^10].
 
@@ -72,7 +72,7 @@ En la indecibilidad, la decisión es crucial, dice Laclau, apelando a Derrida. L
 
 La identificación con este campo de decisiones genera el sujeto de una subjetividad históricamente integrada. La visibilidad de los actos de institución originarios es la dimensión central de la política como vínculo, ya que dichos actos son los articuladores contingentes de tal hegemonía y sus relaciones, creando redes multimoleculares, puntos de agenciamiento, conexiones que instalan circuitos. Rasgos mínimamente identitarios, relaciones colectivas, pues donde hay paralelaje se establece un agenciamiento.
 
-La política así pensada se arroja fuera de toda metafísica de la reconciliación y se coloca al interior de la vida, pasando a ser su condición generativa. Este es el sentido de la política como articulación de la equivalencia en una voluntad colectiva. De esta esfera de sentido surgen las representaciones de «el cemento orgánico unificador de un bloque histórico» (Gramsci). A este interior, todo objeto se constituye en objeto de discurso. Quede claro que no estamos hablando de la materialidad de un solo antagonismo o de un puñado de contradicciones surgida de un solo punto. Diferencia, inestabiidad y negación pueden producir distintos devenires antagónicos y las cadenas de equivalencias también pueden ser radicalmente distintas unas de otras, afectando las identidades, creando derivas y perturbando la producción de la política como espacio unificador.
+La política así pensada se arroja fuera de toda metafísica de la reconciliación y se coloca al interior de la vida, pasando a ser su condición generativa. Este es el sentido de la política como articulación de la equivalencia en una voluntad colectiva. De esta esfera de sentido surgen las representaciones de «el cemento orgánico unificador de un bloque histórico» (Gramsci). A este interior, todo objeto se constituye en objeto de discurso. Quede claro que no estamos hablando de la materialidad de un solo antagonismo o de un puñado de contradicciones surgida de un solo punto. Diferencia, inestabilidad y negación pueden producir distintos devenires antagónicos y las cadenas de equivalencias también pueden ser radicalmente distintas unas de otras, afectando las identidades, creando derivas y perturbando la producción de la política como espacio unificador.
 
 Cuando una cadena de eventos rompe la cohesión hegemónica, Gramsci habla de crisis[^13] orgánica, que no es lo mismo a decir una nueva hegemonía. Pero, las condiciones de posibilidad para la emergencia de nuevas formaciones discursivas surgidas de un campo surcado de antagonismos, pueden o no cristalizar hegemónicas.
 
@@ -168,7 +168,7 @@ Recordemos a C. Schmitt en El concepto de lo político, y en Legalidad y legitim
 
 Salir del estado de postración seductora de la postpolítica y su característica «interpasividad acelerada extrema del individuo, en cambios que nada cambian» (Žižek), nos obliga a romper el oportunismo del historicismo evolutivo tanto en la práctica política como en el mundo de la teoría y, por torsión o ejercicio de la voluntad, crear los momentos de quiebre y de ruptura. Nada de esperar. Nada llega o viene dado. Hay que hacer estallar al capital y sus lógicas desde la explosión increíble del poder de la potencia constituyente de la democracia de base. Dicho así, el poder constituyente de la multitud corporeizado en el pueblo como su límite político.
 
-Lenin lo sabía: «La revolución sólo puede ser autorizada sino por si misma». Nada es prematuro ni tiene hora adecuada para una cita con la historia, el acontecimiento se crea en la contingencia del cuerpo múltiple de la multitud y su condición de devenir límite de sí misma, su devenir pueblo. Es decir, las condiciones del pueblo en tanto decisión y construcción son creación de sí mismo. De ahí que, siguiendo a Žižek, sea vital «una nueva forma de recuperación y politización socializada de la política».
+Lenin lo sabía: «La revolución sólo puede ser autorizada sino por sí misma». Nada es prematuro ni tiene hora adecuada para una cita con la historia, el acontecimiento se crea en la contingencia del cuerpo múltiple de la multitud y su condición de devenir límite de sí misma, su devenir pueblo. Es decir, las condiciones del pueblo en tanto decisión y construcción son creación de sí mismo. De ahí que, siguiendo a Žižek, sea vital «una nueva forma de recuperación y politización socializada de la política».
 
 Esto es una necesidad del pensamiento político para lograr un lenguaje común entre las multitudes y al interior de él mismo, pues la política no es tal sin un sistema de traducción y un régimen de interpretación y enunciación, y además, para poder comprender lo que se ha vuelto o no obsoleto en las prácticas y en los conceptos. Más aún cuando se trata de una constitución deconstructiva desde lo político que actúa como articulación contingente de la diferencia y la equivalencia, operando como virus descompensador de distintos campos y sus lógicas, desmontando allí, dentro del movimiento expansivo del capitalismo globalizado, relaciones como las que instaura el dinero.
 
@@ -180,27 +180,29 @@ Si, por el contrario, se asume la diferencia como base de la constitución del p
 
 Este es el desafío intelectual actual más importante a la luz de los acontecimientos vividos y por venir al interior de la subjetividad política, es el reto de cualquier saber impugnador, a la hora de pensar la democracia de las multitudes, el pueblo y los sujetos. Porque se trata del momento compartido de realización de la potencia, en que el poder pasa a ser pura apariencia y no ejercicio de la fuerza, ahora igualmente distribuida en otro despliegue del poder, lo que implica la eliminación de toda opacidad por efecto del poder libremente asumido y emancipado de todo monopolio de la fuerza, por la intervención hegemónica del pueblo y su voluntad política colectiva contenida en la libre solidaridad con las prácticas significativas (Laclau) que van surgiendo. A esto llama Laclau, convocando a Marx y a Gramsci, realización del proyecto emancipatorio.
 
+La realización de ese proyecto emancipatorio tropieza, sin embargo, con un obstáculo que no es sólo político sino libidinal. Mark Fisher lo precisó al insistir en que la búsqueda de posibilidades reales para la acción política exige aceptar de entrada «nuestra inserción en el nivel del deseo en la picadora de carne del capital»[^fisher]: el deseo mismo es el terreno donde el capital opera, y no hay reinvención del pueblo que no pase por reapropiarse de esa potencia deseante. La Comuna y los Consejos Comunales valen, precisamente, como máquinas de ese deseo colectivo: instituciones que no administran lo existente sino que producen la confianza y el vínculo necesarios para sostener la ruptura. Por eso la pregunta final de este capítulo no es retórica: nombrar «Amistad» a un lugar de poder es apostar a que el afecto político puede ser tan duradero como la más sólida de las instituciones.
+
 Si esto se lograra, podríamos gritar con los comuneros de París, del 18 de marzo de 1871: «Viva la Comuna, viva la República Social». ¿Podrán estos nuevos lugares, como en las antiguas Comunas de Francia, o en los Consejos Comunales surgidos a lo largo de decenas de luchas en todo el mundo, llamarse también, como fueron originalmente designados: Amistad?[^27].
 
 ---
 
-[^1]: "Desde ya, políticamente es imprescindible distinguir entre lo público estatal y lo público como lo común. Justamente una de las características de una diversidad de accionares políticos de los últimos tiempos es que suelen no girar al interior de los marcos públicos-estatales. De allí la dificultad que muchos políticos e intelectuales presentan para entender las lógicas colectivas que se ponen en acción en estos movimientos". A. M. Fernández, *Op. cit,* p. 18
+[^1]: "Desde ya, políticamente es imprescindible distinguir entre lo público estatal y lo público como lo común. Justamente una de las características de una diversidad de accionares políticos de los últimos tiempos es que suelen no girar al interior de los marcos públicos-estatales. De allí la dificultad que muchos políticos e intelectuales presentan para entender las lógicas colectivas que se ponen en acción en estos movimientos". A. M. Fernández, *Op. cit.,* p. 18.
 
-[^2]: "La figura del ciudadano moderno hereda, en realidad, la doble naturaleza del monarca medieval, sintetizada en la antífrasis de Pater et filus Iustitiae. Esto se resuelve, en el derecho político tradicional, en la figura de los dos cuerpos del rey (uno que muere y otro, su investidura, que no muere). En el caso del ciudadano, esta contradicción se expresa en su doble condición de subjectum y subjetus (sujeto y objeto) de la Ley. La pregunta que entonces surge es: ¿Cómo se puede ser soberano y súbdito a la vez? Este interrogante deriva directamente de la quiebra de la idea de la trascendencia del poder; es lo que ninguna teoría política podrá responder. En definitiva, la doble condición encarnada en la figura del ciudadano abre ese impase que hace manifiesta la radical indecidibilidad de los fundamentos de todo orden legal (su naturaliza en última instancia mítica, según Laclau). En tanto que encarnación de la soberanía, el ciudadano es, en fin, lo que hace agujero en el ámbito reglado de lo político-jurídico". E. J. Palti, *Verdades y saberes del Marxismo,* Fondo de Cultura, Económica, Buneos Aires, 2005, p. 13
+[^2]: "La figura del ciudadano moderno hereda, en realidad, la doble naturaleza del monarca medieval, sintetizada en la antífrasis de Pater et filus Iustitiae. Esto se resuelve, en el derecho político tradicional, en la figura de los dos cuerpos del rey (uno que muere y otro, su investidura, que no muere). En el caso del ciudadano, esta contradicción se expresa en su doble condición de subjectum y subjetus (sujeto y objeto) de la Ley. La pregunta que entonces surge es: ¿Cómo se puede ser soberano y súbdito a la vez? Este interrogante deriva directamente de la quiebra de la idea de la trascendencia del poder; es lo que ninguna teoría política podrá responder. En definitiva, la doble condición encarnada en la figura del ciudadano abre ese impase que hace manifiesta la radical indecidibilidad de los fundamentos de todo orden legal (su naturaliza en última instancia mítica, según Laclau). En tanto que encarnación de la soberanía, el ciudadano es, en fin, lo que hace agujero en el ámbito reglado de lo político-jurídico". E. J. Palti, *Verdades y saberes del Marxismo,* Fondo de Cultura Económica, Buenos Aires, 2005, p. 13.
 
 [^3]: Véase al respecto, R. Rorty, *Contingencia, ironía y solidaridad,* Paidós, Barcelona, 1996.
 
 [^4]: Pero: «es imprescindible 'compatibilizar' y este es el verdadero problema, el principio moderno que define el poder a través de procedimientos discursivo-racionales, por un lado, con el necesario 'grado relativo de violencia' que deriva de su institucionalización, por otro lado». A. Maestre, *El poder en vilo,* Tecnos, Barcelona, 1995, p. 294.
 
-[^5]: *Ibid.,* p. 285.
+[^5]: *Ibíd.,* p. 285.
 
 [^6]: G. Deleuze, *Conversaciones,* Pre-textos, Valencia, 1995, pp. 284-285.
 
-[^7]: Pues, "las minorías no se distinguen de las mayorías numéricamente. Una minoría puede ser más numerosa que una mayoría. Lo que define a la mayoría es el modelo de lo que hay que conformar. Un ejemplo europeo es el que postula la dominante del hombre medio, adulto, masculino, urbano... En cambio las minorías carecen de modelo, son un devenir, un proceso". *Ibid.,* p. 271.
+[^7]: Pues, "las minorías no se distinguen de las mayorías numéricamente. Una minoría puede ser más numerosa que una mayoría. Lo que define a la mayoría es el modelo de lo que hay que conformar. Un ejemplo europeo es el que postula la dominante del hombre medio, adulto, masculino, urbano... En cambio las minorías carecen de modelo, son un devenir, un proceso". *Ibíd.,* p. 271.
 
 [^8]: M. Hopenhayn, *Ni apocalípticos ni integrados,* Fondo de Cultura Económica, Buenos Aires, 1995.
 
-[^9]: *Ibid.,* p. 280.
+[^9]: *Ibíd.,* p. 280.
 
 [^10]: "Los tiempos de desbordes, de intensa creatividad colectiva -durante los cuales los grupos sociales liberan gigantescas energías- actúan como relámpagos capaces de iluminar las sociabilidades subterráneas, moleculares, sumergidas, ocultas por el velo de las inercias cotidianas en las que se imponen los tiempos y los espacios de la dominación y la subordinación. Tomar los relámpagos insurreccionales como momentos epistemológicos es tanto como privilegiar la fugacidad del movimiento, pero sobre todo su intensidad, para poder conocer aquello que se esconde detrás y debajo de las formas establecidas". X. R. Zibechi: *Dispersar el poder,* Buenos Aires, Tinta y Limón, 2006. p. 33.
 
@@ -220,9 +222,9 @@ Si esto se lograra, podríamos gritar con los comuneros de París, del 18 de mar
 
 [^18]: J. Rancière. *El desacuerdo. Política y filosofía,* Nueva Visión, Buenos Aires, 1996.
 
-[^19]: *Ibíd,* pp. 18 y 25-26
+[^19]: *Ibíd.,* pp. 18 y 25-26.
 
-[^20]: *Ibid.,* p. 45.
+[^20]: *Ibíd.,* p. 45.
 
 [^21]: "Badiou anuncia así el tema de una nueva obra, Ser, aparecer, verdades (…). De todos modos, lo que Badiou señala aquí es una aporía inherente a su modelo que ninguna reelaboración subsiguiente podría resolver: el Ultra-Uno, lo que media entre sí y el vacío y hace advenir al Ser al acontecimiento, no es algo definible dentro de dicho modelo, tornando así indecible la distinción entre acontecimiento y seudoacontecimiento (como señala Laclau, "la distinción entre Verdad y simulacro no puede, en definitiva, formularse porque no tiene lugar de enunciación dentro del sistema de Badiou"). El Ultra-Uno es, en última instancia, sólo el nombre puesto a un problema, un índice dirigido a aquello que el sistema de Badiou presupone pero no puede pensarse desde el interior de sus marcos (en sus palabras, se trata de una "inversión", es decir, "una paradoja convertida en un concepto"). Y es en él también que dicho sistema revela su sentido último. Esto se expresa en la presencia implícita, pero nunca articulada, de una segunda torsión en su modelo. En efecto, tras las fisuras del concepto de Ultra-Uno, es decir, tras lo que llama "la segunda de las paradoja de la acción" (la de un acontecimiento a sí mismo), que genera la primera torsión, subyace una segunda torsión que indica la autorreferencialidad acontecimiento que se engendra a sí mismo), que genera la primera torsión, subyace una segunda torsión que indica la autorreferencialidad acontecimiento desplegada del sujeto. "Por una suerte de inversión de las categorías de las categorías, yo ubicaría al sujeto del lado del Ultra-Uno -pese que él mismo sea el trayecto de múltiples (las indagaciones-), el vacío del lado del ser, y la verdad del lado de lo indiscernible". E. J. Palti, *Op. cit.*, p. 190. La obra de Badiou a la cual refiere Palti es *Breve tratado de ontología transitoria,* Gedisa, Barcelona, 2002.
 
@@ -230,10 +232,14 @@ Si esto se lograra, podríamos gritar con los comuneros de París, del 18 de mar
 
 [^23]: J. Rancière, *Op. cit.,* p. 128.
 
-[^24]: *Ibid.,* p.153.
+[^24]: *Ibíd.,* p. 153.
 
-[^25]: *Ibid.,* pp.170-171
+[^25]: *Ibíd.,* pp. 170-171.
 
 [^26]: J. Larrosa. "Inventar un pueblo que falta", en su libro *Entre las Lenguas. Lenguaje y educación después de Babel,* Laertes, Barcelona, 2003, pp. 274-275.
 
 [^27]: Véase Jules Michelet: *El Pueblo,* Fondo de Cultura Económica, México, 2005.
+
+[^fisher]: N. Arroyo, «Reseña de *Realismo Capitalista. ¿No hay alternativa?* de Mark Fisher», *Teknokultura. Revista de Cultura Digital y Movimientos Sociales*, Vol. 17, N.º 2, Madrid, 2020, pp. 255-257 (la cita corresponde a M. Fisher, *Realismo Capitalista. ¿No hay alternativa?*, Caja Negra, Buenos Aires, 2018, p. 38).
+
+[^minotti]: M. Magul, «El pulso de las calles y el Brasil real», en H. Minotti (comp.), *Geopolítica híbrida: territorio, poder, tecnología, información*, BAE Internacional, Buenos Aires, 2026, p. 224 [PDF].
