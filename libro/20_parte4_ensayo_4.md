@@ -1,4 +1,4 @@
-# IV. Entonces lo mediático: Manual para ver TV
+# Ensayo IV: Entonces lo mediático: Manual para ver TV
 
 > *La meta, la de poder repetir en una imagen suficiente, captable por todos los órganos, la totalidad del mundo sensible, este sueño insomne, se ha aproximado mediante la televisión y permite, de consumo, introducir en este duplicado del mundo, y sin que se le advierta, lo que se considere adecuado para reemplazar al real.*
 
@@ -46,7 +46,7 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 
 20. No hacen historia, la disuelven. Median entre el pasado y el futuro, porque son tiempo difuso y comentario de lo social, reducido a unidad de información. Estratificación y territorialización.
 
-21. En los massmedia ellos la extensión del presente no es una cuestión puramente física, sino simbólica (Altheide).
+21. En los massmedia la extensión del presente no es una cuestión puramente física, sino simbólica (Altheide).
 
 22. El hecho es reducción del tiempo, aislamiento del fenómeno fuera de sus cadenas multicausales. Es un fragmento, un período siempre actual. El medio define el presente a través del hecho, mediáticamente construido.
 
@@ -64,7 +64,7 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 
 29. Los massmedia no cuentan historias; son la historia escogida aislada y separada, procesada y empacada en su envase, el presente mediático.
 
-30. El hecho mediático es versión simplificada, en clave, cifrado y verdadero por definición. Necesidad técnica de lo actual y marco previsto. Se consume en su presentación, pues es no perecedero (Lippman). Cada hecho es presentado como momento bisagra, capaz de abrir una cadena causal.
+30. El hecho mediático es versión simplificada, en clave, cifrado y verdadero por definición. Necesidad técnica de lo actual y marco previsto. Se consume en su presentación, pues es no perecedero (Lippmann). Cada hecho es presentado como momento bisagra, capaz de abrir una cadena causal.
 
 31. Los massmedia producen los hechos cuando seleccionan, recortan, jerarquizan, reciclan desperdicios de realidad, empacan, distribuyen en la red de sentido. Son el gran hecho social.
 
@@ -74,7 +74,7 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 
 34. La voz de los medios es ubicua. «Está dentro y fuera de la imagen, entra y sale de ella».[^3]
 
-35. Los massmedia integran culturalmente un sistema complejo, masificando, asimilando la diferencia y reabsorbiendo las anomias (Durkeim, Parsons).
+35. Los massmedia integran culturalmente un sistema complejo, masificando, asimilando la diferencia y reabsorbiendo las anomias (Durkheim, Parsons).
 
 36. Los massmedia son ordenadores que actúan en el tiempo, marcando el destino y el ritmo de las singularidades que ocurren en lo real.
 
@@ -86,9 +86,40 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 
 40. La mediática es siempre asimétrica con relación a la sociedad y los sujetos. Esta asimetría sólo se compensa con la producción de una subjetividad múltiple.
 
+### Manual mínimo para habitar pantallas, redes y algoritmos
+
+41. El televisor doméstico ha devenido pantalla de bolsillo: el «medio de los medios» es hoy la plataforma que cabe en la mano y no se apaga jamás.
+
+42. Las plataformas no sólo transmiten; registran, perfilan y anticipan. El espectador se ha vuelto dato antes de haber elegido nada[^olmedo].
+
+43. El supermercado de autoservicio de la TV se ha vuelto anaquel personalizado: la oferta ya no se escoge, se sirve preventivamente según el rastro que dejamos al consumir.
+
+44. El zapping televisivo ha cedido al scroll infinito: la interrupción voluntaria deviene flujo continuo sin corte ni cierre.
+
+45. La actualidad ya no es un recorte montado por el medio, sino una corriente calculada por el algoritmo, que se recompone a cada gesto.
+
+46. La voz de los medios, ubicua dentro y fuera de la imagen, se ha vuelto voz sin cuerpo que recomienda, corrige y modera.
+
+47. Las plataformas no hacen historia: la disuelven en un presente difuso donde todo es al mismo tiempo archivo y estreno.
+
+48. El hecho massmediático deviene contenido: unidad que no reclama lectura sino permanencia, medida en minutos de retención.
+
+49. La servidumbre técnica del montaje se ha vuelto servidumbre del enganche: la arquitectura está calculada para que no soltemos el dispositivo, fijando los cuerpos ante la pantalla[^sadin].
+
+50. La atención es la materia prima que se cosecha sin salario: cada mirada alimenta un capital que nos devuelve la mirada convertida en valor.
+
+51. La asimetría mediática se vuelve asimetría algorítmica: el que mira no conoce el cálculo que lo mira.
+
+52. La subjetividad múltiple no se produce consumiendo, sino interrumpiendo el flujo: toda práctica que desenganche es una línea de fuga.
+
 ---
 
-[^1]: L. Gumis, *Teoría del periodismo,* Paidós, Barcelona, 1992, p. 16.
+[^1]: L. Gomis, *Teoría del periodismo,* Paidós, Barcelona, 1992, p. 16.
 [^2]: *Ibíd.,* p. 17.
-[^4]: L. Gumis, *Teoría del periodismo,* p. 187.
-[^5]: R. Foweler y otros, *Lenguaje y control,* Fondo de Cultura Económica, México, 1977, p. 226.
+[^3]: [Referencia bibliográfica omitida en la 1.ª edición (2006); pendiente de completar con el autor].
+[^4]: L. Gomis, *Teoría del periodismo,* p. 187.
+[^5]: R. Fowler y otros, *Lenguaje y control,* Fondo de Cultura Económica, México, 1977, p. 226.
+
+[^olmedo]: R. A. Olmedo Neri, «La plataformización como objeto de estudio comunicacional: premisas, quimeras y líneas emergentes desde el contexto latinoamericano», *Cuadernos del Pensamiento Crítico Latinoamericano*, N.º 108, CLACSO, Buenos Aires, 2026, p. 1.
+
+[^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 58 [PDF] [trad. propia].

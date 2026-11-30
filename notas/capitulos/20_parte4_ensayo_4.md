@@ -15,6 +15,21 @@
 * **Puntos 33–39:** lógica espectacular, voz ubicua, asimilación de anomias, agenda (*no qué pensar, sino sobre qué*) y codificación ideológica del registro (Durkheim, Fowler).
 * **Punto 40 (cierre):** tesis final sobre la **asimetría estructural de la mediática**, compensada únicamente por la producción de una **subjetividad múltiple**.
 
+## Plan de intervención editorial (edición híbrida — aplicado en borrador `en_revision`)
+
+### Fase A — Encabezados y limpieza
+1. **Encabezado:** `# IV. Entonces lo mediático: Manual para ver TV` → `# Ensayo IV: Entonces lo mediático: Manual para ver TV`.
+2. **Nota `[^3]`** (punto 34): añadir marcador de referencia omitida en 2006 (`[VERIFICAR REFERENCIA]`).
+3. **Punto 21:** `ellos la extensión` → `la extensión`.
+4. **Punto 30:** `Lippman` → `Lippmann`; **punto 35:** `Durkeim` → `Durkheim`.
+5. **Notas `[^1]`/`[^4]`:** `Gumis` → `Gomis`; **nota `[^5]`:** `Foweler` → `Fowler`.
+
+### Fase B — Adenda espejo (decisión pendiente del autor)
+6. **Añadir sección espejo** tras el punto 40: `### Manual mínimo para habitar pantallas, redes y algoritmos` con ~12 tesis (41–52) que trasladan el manual a las plataformas/feed/scroll. Con 2 notas sobrias: `[^olmedo]` (plataformización) y `[^sadin]` (*La vie spectrale*, fijación de los cuerpos). *(Enfoque (a) «adenda espejo», a confirmar por Juan Barreto — se documenta en `notas/NOTAS.md` §5.)*
+
+### Fase C — Validación y entrega
+7. `validar_libro.py --capitulo 20` → `0` errores, PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
+
 ## Sugerencias de actualización y ampliación
 - [ ] **Criterio estratégico (ensayo más breve del libro y cierre de la Cuarta Parte):**
   * Con `1,080` palabras (`40` tesis numeradas), es una intervención ágil y de altísimo impacto que permite tender el puente directo desde el televisor doméstico hacia las pantallas móviles, redes y sistemas de recomendación, despejando además una de las `5` advertencias heredadas restantes del validador (la llamada sin definición `[^3]` del punto 34).
@@ -26,16 +41,20 @@
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Reconstruir el formato de los 40 puntos numerados, corregir el corte `desplaza-mientos` del punto 1, unificar el encabezado y trasladar las notas `[^1]`, `[^2]`, `[^4]` y `[^5]` desde bloques `>` a definiciones Markdown al pie.
-- [ ] Verificar con el autor la referencia bibliográfica faltante de la nota **`[^3]`** (punto 34: *«Está dentro y fuera de la imagen, entra y sale de ella»*), ya que fue omitida al pie del folio 377 en el impreso original de 2006.
-- [ ] Revisar y confirmar con el autor las erratas menores heredadas de 2006:
-  * Punto 21: `En los massmedia ellos la extensión…` (posible palabra sobrante `ellos`).
-  * Punto 30: `(Lippman)` → `(Lippmann)`.
-  * Punto 35: `(Durkeim, Parsons)` → `(Durkheim, Parsons)`.
-  * Notas `[^1]` y `[^4]`: `L. Gumis` → verificar si corresponde a `L. Gomis` (Lorenzo Gomis, *Teoría del periodismo*, Paidós).
-  * Nota `[^5]`: `R. Foweler` → `R. Fowler` (Roger Fowler y otros, *Lenguaje y control*, FCE).
+- [ ] Verificar con el autor la referencia bibliográfica faltante de la nota **`[^3]`** (punto 34): se añadió un marcador de referencia omitida en 2006 (`[^3]: [Referencia bibliográfica omitida…]`); **por completar con el autor**.
+- [x] Revisar y confirmar erratas menores: Punto 21 `ellos la extensión` → `la extensión`; Punto 30 `Lippman` → `Lippmann`; Punto 35 `Durkeim` → `Durkheim`; Notas `[^1]`/`[^4]` `Gumis` → `Gomis`; Nota `[^5]` `Foweler` → `Fowler`.
+- [x] **Encabezado unificado:** `# Ensayo IV: Entonces lo mediático: Manual para ver TV`.
 
 ## Autores, citas o frases adicionales por incluir
-- [ ] *(Añade aquí citas, argumentos o ideas propias para este capítulo.)*
+- [x] **R. A. Olmedo Neri** — `[^olmedo]`: *La plataformización como objeto de estudio comunicacional*, CLACSO, 2026, p. 1 (tesis 42).
+- [x] **É. Sadin** — `[^sadin]`: *La vie spectrale*, «capitalismo de la fijación de los cuerpos» (p. 58 [PDF], `[trad. propia]`; tesis 49).
+
+## Pendientes de verificación (resolver antes de `estado: aprobado`)
+- [ ] **IDs temporales por renumerar al cierre:** `[^olmedo]`, `[^sadin]`.
+- [ ] **Nota `[^3]` (punto 34):** referencia bibliográfica omitida en 2006 — por completar con el autor (se dejó marcador).
+- [ ] **Decisión editorial (adenda espejo vs intercalar):** documentada en `notas/NOTAS.md` §5 para confirmación de Juan Barreto.
+- [ ] **Sadin:** cita `p. 58 [PDF]` — confirmar folio impreso.
 
 ## Observaciones del autor (rondas de revisión)
-- [ ] *(Registra aquí las orientaciones del autor antes de aplicarlas al archivo en `libro/`.)*
+- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; marcador de nota `[^3]`; erratas (punto 21, `Lippmann`, `Durkheim`, `Gomis`, `Fowler`); adenda espejo «Manual mínimo para habitar pantallas, redes y algoritmos» (tesis 41–52, notas `[^olmedo]` y `[^sadin]`). Validación `0` errores, PDF `dist/cap_20_parte4_ensayo_4.pdf` y reporte `dist/cambios_cap_20_parte4_ensayo_4.md`.
+- [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_20_parte4_ensayo_4.pdf` antes de la Fase 4.
