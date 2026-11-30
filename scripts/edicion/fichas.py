@@ -1,0 +1,212 @@
+# -*- coding: utf-8 -*-
+"""Módulo compartido para el empaquetado de revisión al autor (Segunda Edición).
+
+Agrupa utilidades usadas por `sumario_modificaciones.py` y `resumen_cambios_autor.py`:
+
+* Parseo de fichas espejo (`notas/capitulos/*.md`) → contexto, pendientes, erratas y fuentes.
+* Clasificación de diferencias (inserciones / correcciones / eliminaciones) legible.
+* Conversión de Markdown a PDF vía `pandoc` + `xelatex`.
+
+Robustez frente a cambios de estructura: lee `autoria`/`estado` desde `manifiesto.py` y
+deriva los pendientes de la convención `- [ ]`/`- [x]` de las fichas; no hardcodea IDs
+ni títulos de capítulos. Si cambia el formato de las fichas, solo se ajusta este módulo.
+"""
+
+from __future__ import annotations
+
+import difflib
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Dict, List, Optional, Tuple
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from manifiesto import REPO_ROOT, CapituloRef  # noqa: E402
+
+DEFAULT_DIST = REPO_ROOT / "dist"
+
+_PATRON_CHECK = re.compile(r"^\s*-\s*\[\s*([ xX])\s*\]\s+(.*)$")
+_PATRON_HEAD = re.compile(r"^##\s+(.*)$")
+_PATRON_PLACEHOLDER = re.compile(
+    r"\(Añade aquí|\(Registra aquí|\(Pendiente de las primeras", re.IGNORECASE
+)
+# Ítems sin marcar pero resueltos/descartados por anotación en el texto.
+_PATRON_DESCARTADO = re.compile(r"Descartad[oa]|→\s*\*?Hecho\*?|→\s*Resuelt[oa]", re.IGNORECASE)
+
+
+@dataclass
+class FichaDatos:
+    """Contenido estructurado de una ficha espejo."""
+
+    archivo: str
+    secciones: Dict[str, List[str]]
+    contexto: str
+    erratas: List[str]
+    fuentes: List[str]
+    pendientes: List[str]
+
+
+def _ruta_ficha(cap: CapituloRef) -> Path:
+    return REPO_ROOT / "notas" / "capitulos" / cap.archivo
+
+
+def _seccion(secciones: Dict[str, List[str]], *claves: str) -> List[str]:
+    """Devuelve las líneas de la primera sección cuyo título contiene alguna clave."""
+    for heading, lines in secciones.items():
+        hl = heading.lower()
+        if any(k.lower() in hl for k in claves):
+            return lines
+    return []
+
+
+def _items_marcados(lines: List[str], hecho: bool) -> List[str]:
+    """Devuelve el texto de los ítems de checklist `- [x]` (hecho) o `- [ ]` (pendiente)."""
+    out: List[str] = []
+    for ln in lines:
+        m = _PATRON_CHECK.match(ln)
+        if not m:
+            continue
+        es_hecho = m.group(1).lower() == "x"
+        if es_hecho != hecho:
+            continue
+        texto = m.group(2).strip()
+        if texto:
+            out.append(texto)
+    return out
+
+
+def cargar_ficha(cap: CapituloRef) -> Optional[FichaDatos]:
+    """Lee y estructura la ficha espejo de un capítulo, o `None` si no existe."""
+    p = _ruta_ficha(cap)
+    if not p.exists():
+        return None
+    texto = p.read_text(encoding="utf-8")
+
+    secciones: Dict[str, List[str]] = {}
+    actual: Optional[str] = None
+    for ln in texto.splitlines():
+        m = _PATRON_HEAD.match(ln)
+        if m:
+            actual = m.group(1).strip()
+            secciones[actual] = []
+        elif actual is not None:
+            secciones[actual].append(ln)
+
+    obs = _seccion(secciones, "observaciones del autor", "observaciones")
+    contexto = " ".join(_items_marcados(obs, hecho=True)).strip()
+
+    err = _seccion(secciones, "erratas", "omisiones heredadas")
+    erratas = _items_marcados(err, hecho=True)
+
+    aut = _seccion(secciones, "autores, citas", "autores de diálogo", "banco verificado", "banco aplicado")
+    fuentes = _items_marcados(aut, hecho=True)
+
+    pendientes: List[str] = []
+    for _heading, lines in secciones.items():
+        for it in _items_marcados(lines, hecho=False):
+            if _PATRON_PLACEHOLDER.search(it) or _PATRON_DESCARTADO.search(it):
+                continue
+            pendientes.append(it)
+
+    return FichaDatos(
+        archivo=cap.archivo,
+        secciones=secciones,
+        contexto=contexto,
+        erratas=erratas,
+        fuentes=fuentes,
+        pendientes=pendientes,
+    )
+
+
+# --- Formato y presentación --------------------------------------------------
+
+def a_plano(texto: str) -> str:
+    """Elimina el formato inline de Markdown para una presentación legible."""
+    t = re.sub(r"\[\^[^\]]+\]", "", texto)            # llamadas a nota al pie
+    t = re.sub(r"`+", "", t)                           # comillas de código (incluidas las vacías)
+    t = re.sub(r"\*\*\*([^*]+)\*\*\*", r"\1", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", t)
+    t = re.sub(r"\*([^*]+)\*", r"\1", t)
+    t = re.sub(r"^#+\s*", "", t)                       # encabezados
+    return t.strip()
+
+
+def bloques_diff(txt_base: str, txt_act: str) -> Tuple[List[List[str]], List[List[str]]]:
+    """Devuelve `(bloques_añadidos, bloques_eliminados)` como listas de bloques de líneas.
+
+    Todo el texto nuevo (inserciones y el lado nuevo de las sustituciones) va a
+    `bloques_añadidos`; todo el texto quitado, a `bloques_eliminados`.
+    """
+    base = txt_base.splitlines()
+    act = txt_act.splitlines()
+    sm = difflib.SequenceMatcher(None, base, act)
+    ins: List[List[str]] = []
+    dele: List[List[str]] = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            continue
+        if tag == "insert":
+            ins.append(act[j1:j2])
+        elif tag == "delete":
+            dele.append(base[i1:i2])
+        else:  # replace
+            dele.append(base[i1:i2])
+            ins.append(act[j1:j2])
+    return ins, dele
+
+
+def lineas_cambiadas(txt_base: str, txt_act: str) -> Tuple[int, int]:
+    """Devuelve `(líneas añadidas, líneas eliminadas)` entre base y actual."""
+    base = txt_base.splitlines()
+    act = txt_act.splitlines()
+    sm = difflib.SequenceMatcher(None, base, act)
+    add = dele = 0
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "replace":
+            dele += i2 - i1
+            add += j2 - j1
+        elif tag == "delete":
+            dele += i2 - i1
+        elif tag == "insert":
+            add += j2 - j1
+    return add, dele
+
+
+# --- Conversión a PDF --------------------------------------------------------
+
+def md_a_pdf(texto_md: str, ruta_pdf: Path) -> Path:
+    """Convierte un Markdown a PDF vía `pandoc` + `xelatex` (o `pdflatex`)."""
+    pandoc = shutil.which("pandoc")
+    if not pandoc:
+        raise RuntimeError("No se encontró 'pandoc'; no se puede generar el PDF.")
+    engine = "xelatex" if shutil.which("xelatex") else "pdflatex"
+
+    ruta_pdf = ruta_pdf.resolve()
+    ruta_pdf.parent.mkdir(parents=True, exist_ok=True)
+
+    with tempfile.NamedTemporaryFile("w", suffix=".md", encoding="utf-8", delete=False) as f:
+        f.write(texto_md)
+        tmp = Path(f.name)
+    try:
+        cmd = [
+            pandoc,
+            str(tmp),
+            "-o",
+            str(ruta_pdf),
+            "--pdf-engine",
+            engine,
+            "-V",
+            "geometry:margin=2cm",
+            "-V",
+            "fontsize=11pt",
+            "-V",
+            "lang=es",
+        ]
+        subprocess.run(cmd, check=True, capture_output=True, text=True)
+    finally:
+        tmp.unlink(missing_ok=True)
+    return ruta_pdf

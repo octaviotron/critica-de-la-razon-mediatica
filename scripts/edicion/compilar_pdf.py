@@ -321,7 +321,7 @@ class BookPDFBuilder:
 
         self.y += space_after
 
-    def draw_cover(self) -> None:
+    def draw_cover(self, n_capitulos: Optional[int] = None) -> None:
         self.start_new_page(is_cover=True)
         self.y = 140.0
 
@@ -372,10 +372,11 @@ class BookPDFBuilder:
         fecha_actual = datetime.now().strftime("%Y-%m-%d %H:%M")
         manifiesto_rel = self.manifiesto.ruta_manifiesto.relative_to(REPO_ROOT)
         modo_txt = "Lectura con etiquetas [ID.PPP]" if self.etiquetar else "Lectura editorial limpia"
+        n_caps = n_capitulos if n_capitulos is not None else len(self.manifiesto.capitulos)
         self.render_layout_block(
             f'<span foreground="#555555">Compilado el {fecha_actual}\n'
             f"Manifiesto: <b>{escape_pango(str(manifiesto_rel))}</b>  |  "
-            f"Capítulos: <b>{len(self.manifiesto.capitulos)}</b>  |  Modo: <b>{modo_txt}</b></span>",
+            f"Capítulos: <b>{n_caps}</b>  |  Modo: <b>{modo_txt}</b></span>",
             font_str="Sans 8.5",
             justify=False,
             align=Pango.Alignment.CENTER,
@@ -654,6 +655,7 @@ def compilar_documento(
     salida_dir: Optional[str] = None,
     etiquetar_parrafos: bool = False,
     capitulo_selector: Optional[str] = None,
+    autoria: Optional[str] = None,
     formato: str = "pdf",
 ) -> Path:
     manifiesto = cargar_manifiesto(ruta_manifiesto)
@@ -675,7 +677,11 @@ def compilar_documento(
         base_name = f"cap_{Path(cap_unico.archivo).stem}"
     else:
         capitulos = manifiesto.capitulos
-        base_name = f"Critica_de_la_Razon_Mediatica_{clean_ver}"
+        if autoria:
+            capitulos = [c for c in capitulos if c.autoria == autoria]
+            base_name = f"Critica_de_la_Razon_Mediatica_{clean_ver}-{autoria}"
+        else:
+            base_name = f"Critica_de_la_Razon_Mediatica_{clean_ver}"
 
     sufijo = "_revision" if (etiquetar_parrafos and formato == "pdf") else ""
     out_path = out_dir / f"{base_name}{sufijo}.{formato}"
@@ -697,7 +703,7 @@ def compilar_documento(
     if capitulo_selector:
         builder.draw_chapter_cover(capitulos[0])
     else:
-        builder.draw_cover()
+        builder.draw_cover(len(capitulos))
 
     for cap in capitulos:
         if not cap.ruta.exists():
@@ -735,6 +741,11 @@ def main() -> int:
         help="Compila únicamente un capítulo por id o nombre de archivo para revisión del autor (ej. 19 o 19_parte4_ensayo_3.md)",
     )
     parser.add_argument(
+        "--autoria",
+        default=None,
+        help="Filtra los capítulos por valor de `autoria` (propia|ajena|aparato|preliminares) al compilar el libro sin --capitulo. Ej. 'propia' para el lote de revisión del autor.",
+    )
+    parser.add_argument(
         "--formato",
         choices=("pdf", "docx"),
         default="pdf",
@@ -763,6 +774,7 @@ def main() -> int:
         salida_dir=args.salida,
         etiquetar_parrafos=args.etiquetar_parrafos,
         capitulo_selector=args.capitulo,
+        autoria=args.autoria,
         formato=args.formato,
     )
     return 0

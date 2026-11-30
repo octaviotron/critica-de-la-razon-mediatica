@@ -1,0 +1,191 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Genera el resumen unificado de cambios y pendientes por capítulo (Markdown + PDF).
+
+Para cada capítulo de autoría propia con `estado: en_revision` (es decir, con cambios
+pendientes de revisión del autor), emite en un **único** documento:
+
+* Contexto de la edición híbrida (de la ficha espejo).
+* Erratas y correcciones documentadas.
+* Texto nuevo incorporado (lectura legible, sin sintaxis de diff).
+* Fuentes incorporadas en diálogo.
+* Pendientes por aprobar.
+
+Antes de procesar cada capítulo se asegura de que exista su reporte de diff en
+`dist/cambios_cap_<archivo>.md`; si falta, lo regenera invocando la lógica de
+`reporte_cambios.py`.
+
+Salida: `dist/cambios_y_pendientes_autor.md` (fuente) y `.pdf`.
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from datetime import datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from manifiesto import (  # noqa: E402
+    DEFAULT_DIST_DIR,
+    DEFAULT_MANIFIESTO,
+    REPO_ROOT,
+    RESPALDO_MANIFIESTO,
+    CapituloRef,
+    cargar_manifiesto,
+)
+from reporte_cambios import comparar_capitulo_unico  # noqa: E402
+import fichas as F  # noqa: E402
+
+
+def _asegurar_diff(cap: CapituloRef, out_dir: Path) -> Path:
+    """Garantiza que exista `dist/cambios_cap_<archivo>.md`; si no, lo regenera."""
+    stem = Path(cap.archivo).stem
+    destino = out_dir / f"cambios_cap_{stem}.md"
+    if not destino.exists():
+        contenido = comparar_capitulo_unico(
+            str(RESPALDO_MANIFIESTO), str(DEFAULT_MANIFIESTO), cap.id, incluir_diffs=True
+        )
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(contenido, encoding="utf-8")
+    return destino
+
+
+def _bloque_a_cita(bloque) -> str:
+    """Convierte un bloque de líneas nuevas en cita Markdown legible."""
+    out = []
+    for ln in bloque:
+        t = F.a_plano(ln)
+        t = re.sub(r"^:\s*", "", t).strip()
+        if t and t != "---":
+            out.append("> " + t)
+    return "\n".join(out)
+
+
+def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str) -> str:
+    bloques_ins, _ = F.bloques_diff(txt_base, txt_act)
+    ficha = F.cargar_ficha(cap)
+
+    pa, pb = len(txt_act.split()), len(txt_base.split())
+    na = len(re.findall(r"^\[\^[^\]]+\]:", txt_act, re.M))
+    nb = len(re.findall(r"^\[\^[^\]]+\]:", txt_base, re.M))
+    add, dele = F.lineas_cambiadas(txt_base, txt_act)
+
+    lineas = [f"## {cap.id} · {cap.titulo}", ""]
+    lineas.append(
+        f"**Palabras:** {pb:,} → {pa:,} (+{pa - pb:,}) · **Notas:** {nb:,} → {na:,} "
+        f"(+{na - nb:,}) · **Líneas:** +{add:,} / −{dele:,}"
+    )
+    lineas.append("")
+
+    if ficha and ficha.contexto:
+        lineas.append("**Contexto:** " + F.a_plano(ficha.contexto))
+        lineas.append("")
+
+    if ficha and ficha.erratas:
+        lineas.append("### Erratas y correcciones")
+        for e in ficha.erratas:
+            lineas.append("- " + F.a_plano(e))
+        lineas.append("")
+
+    if bloques_ins:
+        lineas.append("### Texto nuevo y modificado")
+        for blk in bloques_ins:
+            cita = _bloque_a_cita(blk)
+            if cita:
+                lineas.append(cita)
+                lineas.append("")
+
+    if ficha and ficha.fuentes:
+        lineas.append("### Fuentes incorporadas en diálogo")
+        for f in ficha.fuentes:
+            lineas.append("- " + F.a_plano(f))
+        lineas.append("")
+
+    if ficha and ficha.pendientes:
+        lineas.append("### Pendientes por aprobar")
+        for p in ficha.pendientes:
+            lineas.append("- [ ] " + F.a_plano(p))
+        lineas.append("")
+
+    return "\n".join(lineas)
+
+
+def _construir_markdown(out_dir: Path) -> str:
+    m_act = cargar_manifiesto(str(DEFAULT_MANIFIESTO))
+    m_base = cargar_manifiesto(str(RESPALDO_MANIFIESTO))
+    base_por_archivo = {c.archivo: c for c in m_base.capitulos}
+
+    objetivos = [c for c in m_act.capitulos if c.autoria == "propia" and c.estado == "en_revision"]
+
+    cuerpo = []
+    for cap in objetivos:
+        txt_act = cap.ruta.read_text(encoding="utf-8") if cap.ruta.exists() else ""
+        cb = base_por_archivo.get(cap.archivo)
+        txt_base = cb.ruta.read_text(encoding="utf-8") if cb else ""
+        _asegurar_diff(cap, out_dir)
+        cuerpo.append(_seccion_capitulo(cap, txt_base, txt_act))
+
+    fecha = datetime.now().strftime("%Y-%m-%d")
+    n = len(objetivos)
+
+    return f"""---
+title: "Cambios y Pendientes para el Autor"
+subtitle: "Crítica de la Razón Mediática — Segunda Edición"
+date: "{fecha}"
+lang: es
+---
+
+# Cambios y Pendientes para el Autor
+
+**Generado:** {fecha} · **Capítulos con cambios pendientes de revisión:** {n}
+
+Este documento reúne, en un único archivo, qué se modificó en cada capítulo y qué queda
+pendiente de tu aprobación. No necesitas releer el documento de lectura completo: aquí se
+destaca el **texto nuevo incorporado** y se listan las **erratas corregidas**, las **fuentes
+en diálogo** y los **pendientes por aprobar**. El detalle técnico línea por línea de cada
+capítulo queda en `dist/cambios_cap_*.md`.
+
+---
+
+{chr(10).join(("\n---\n\n" + s) for s in cuerpo)}
+
+---
+
+*Documento de trabajo. Los totales globales se encuentran en `dist/sumario_modificaciones.pdf`.*
+"""
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(
+        description="Genera el resumen unificado de cambios y pendientes (Markdown + PDF) en dist/."
+    )
+    parser.add_argument(
+        "--salida",
+        default=None,
+        help="Directorio de salida (por defecto: dist/)",
+    )
+    args = parser.parse_args()
+
+    out_dir = Path(args.salida) if args.salida else DEFAULT_DIST_DIR
+    if not out_dir.is_absolute():
+        out_dir = (REPO_ROOT / out_dir).resolve()
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    md = _construir_markdown(out_dir)
+    md_path = out_dir / "cambios_y_pendientes_autor.md"
+    pdf_path = out_dir / "cambios_y_pendientes_autor.pdf"
+    md_path.write_text(md, encoding="utf-8")
+    F.md_a_pdf(md, pdf_path)
+
+    try:
+        rel = pdf_path.relative_to(REPO_ROOT)
+    except ValueError:
+        rel = pdf_path
+    print(f"[OK] Resumen de cambios y pendientes generado: {rel} (fuente: {md_path.name})")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
