@@ -138,7 +138,7 @@ secciones:
         titulo: "Ensayo I: Caminos de la semiótica"
         tipo: "cuerpo"
         folios_2006: "233–258"
-        estado: "pendiente"
+        estado: "en_revision"
       - id: "15"
         archivo: "15_parte3_ensayo_2.md"
         titulo: "Ensayo II: Los fantasmas del sentido: en el giro hermenéutico de la semiótica"
