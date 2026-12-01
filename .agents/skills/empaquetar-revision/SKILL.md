@@ -41,10 +41,23 @@ python3 -B scripts/edicion/resumen_cambios_autor.py
 - Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo, **contexto** de la edición híbrida, **erratas corregidas**, **texto nuevo y modificado** (lectura legible, sin sintaxis de diff), **fuentes en diálogo** y **pendientes por aprobar**.
 - El script se asegura de que exista el reporte de diff `dist/cambios_cap_<archivo>.md` de cada capítulo; **si falta, lo regenera** con la lógica de `reporte_cambios.py`.
 
-## 4. Cierre del turno
+## 4. Guardado adicional bajo pedido (`revision/`)
 
-1. Reportar al usuario las rutas de los tres PDF en `dist/` y un conteo breve (cuántos capítulos incluyó el lote y cuántos pendientes por aprobar detectó).
-2. No ejecutar `git commit` ni `git push` sin instrucción expresa (regla `AGENTS.md` §5.5–§5.7). Los entregables viven en `dist/`, ignorado por Git.
+Tras generar los tres entregables, **preguntar al usuario** si desea guardar una copia en un
+directorio adicional —por defecto [`revision/`](../../../revision/), ignorado por Git— de:
+
+- los **tres entregables del lote** (`dist/…` → `revision/…`), y/o
+- los **PDFs de consulta por capítulo** (`cap_*.pdf` + `cambios_cap_*.md`).
+
+Si lo pide:
+1. Crear el directorio si no existe (`mkdir -p revision/`).
+2. Copiar allí los archivos solicitados.
+3. Recordar que `revision/` está ignorado por Git (no se versiona; no entra en `commit` ni `push`).
+
+## 5. Cierre del turno
+
+1. Reportar al usuario las rutas de los tres PDF en `dist/` (y en `revision/`, si aplicó) y un conteo breve (cuántos capítulos incluyó el lote y cuántos pendientes por aprobar detectó).
+2. No ejecutar `git commit` ni `git push` sin instrucción expresa (regla `AGENTS.md` §5.5–§5.7). Los entregables viven en `dist/` (y `revision/`), ignorados por Git.
 3. Si el usuario pidió "actualizar repo", seguir `AGENTS.md` §5.7 (commits separados por tarea).
 
 ---
