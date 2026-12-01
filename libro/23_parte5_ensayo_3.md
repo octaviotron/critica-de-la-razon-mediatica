@@ -204,7 +204,7 @@ Por ello, más allá de toda mudanza de formato dentro de la máquina, es en otr
 
 [^1]: G. Balandier, *Poder y representación*, Gali, París, 1989.
 
-[^1b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Barcelona, 2022, pp. 19-20 [PDF].
+[^1b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022, pp. 19-20 [PDF].
 
 [^1c]: J. Orovitz Sanmartino, «Tecnología digital y fantasías de un mundo administrado», *Jacobin América Latina*, 8 de marzo de 2026, disponible en https://jacobinlat.com/2026/03/la-tecnologia-digital-y-la-fantasia-de-un-mundo-administrado/.
 

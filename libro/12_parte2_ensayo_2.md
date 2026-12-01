@@ -30,7 +30,7 @@ La jerarquía de cada locutor depende de su «*capital simbólico*» y de su pos
 
 > — N. García-Canclini.
 
-García Canclini dice que es necesario:
+García-Canclini dice que es necesario:
 
 > … reformular la concepción de Bourdieu, en muchos sentidos útil para entender el mercado de bienes simbólicos, a fin de incluir los productos culturales nacidos de los sectores populares, las representaciones independientes de sus condiciones de vida y la resemantización que hacen de la cultura dominante de acuerdo con sus intereses.[^5]
 
@@ -74,7 +74,7 @@ García-Canclini participa de esta concepción “hojaldrada” del mundo de la 
 
 Según la perspectiva de culturas híbridas, la modernización ha disminuido el papel y la brecha entre lo culto y lo popular tradicional, sujetándolo a un conjunto organizador de todo el sentido que es el mercado simbólico, pero esto no significa que los haya suprimido. Sólo ha reubicado el arte y el folklore, el saber académico y la cultura industrializada, bajo condiciones más o menos semejantes.
 
-Por esto, García Canclini se pregunta: «¿Acaso no se asemejan el artista culto y el artesano popular en el momento en que su obra se ve mediada por la lógica del mercado que redefine sus particulares órdenes simbólicos de referencia y les resta autonomía?»[^17]. En otro texto[^18], este autor ratifica su enfoque utilizando categorías democratizadoras del mundo cultural en los tejidos de intercambios que se aceleran a partir de la interacción de los campos con los escenarios mediáticos.
+Por esto, García-Canclini se pregunta: «¿Acaso no se asemejan el artista culto y el artesano popular en el momento en que su obra se ve mediada por la lógica del mercado que redefine sus particulares órdenes simbólicos de referencia y les resta autonomía?»[^17]. En otro texto[^18], este autor ratifica su enfoque utilizando categorías democratizadoras del mundo cultural en los tejidos de intercambios que se aceleran a partir de la interacción de los campos con los escenarios mediáticos.
 
 Hoy, investigadores de la talla de Martín-Barbero, plantean serias dudas sobre el papel de algunas definiciones de cultura que aparecen como limitadas, al definir el campo heterogéneo de la producción de sentido:
 
@@ -134,7 +134,7 @@ La pregunta que da título a este ensayo encuentra, dos décadas después, una r
 
 [^4]: E. Morin, *Introducción al pensamiento complejo*, Gedisa, Barcelona, 1994.
 
-[^5]: N. García Canclini, *Culturas híbridas,* Grijalbo, México, 1990, p. 31. Es recomendable leerse también: *Las industrias culturales en la integración latinoamericana,* Grijalbo, México, 1999.
+[^5]: N. García-Canclini, *Culturas híbridas,* Grijalbo, México, 1990, p. 31. Es recomendable leerse también: *Las industrias culturales en la integración latinoamericana,* Grijalbo, México, 1999.
 
 [^6]: *Ibíd.,* pp. 287-288.
 
@@ -156,7 +156,7 @@ La pregunta que da título a este ensayo encuentra, dos décadas después, una r
 
 [^15]: *Ibíd.,* p. 47.
 
-[^16]: N. García Canclini, *Culturas híbridas*, p. 15.
+[^16]: N. García-Canclini, *Culturas híbridas*, p. 15.
 
 [^17]: *Ibíd.*
 
@@ -164,7 +164,7 @@ La pregunta que da título a este ensayo encuentra, dos décadas después, una r
 
 [^19]: J. Martín-Barbero, "Comunicación y ciudad, entre medios y miedos", en revista *Comunicación,* Nº 82. Caracas, 1993, p. 74.
 
-[^20]: N. García Canclini, *Culturas híbridas,* p. 244.
+[^20]: N. García-Canclini, *Culturas híbridas,* p. 244.
 
 [^21]: P. Virilio, *La máquina de visión,* Cátedra, Madrid, 1989.
 

@@ -144,7 +144,7 @@ La sobreactualidad es hegemonía, base institucional del príncipe sobre la real
 
 [^7]: *Ibíd.*, p. 145.
 
-[^7b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Barcelona, 2022, pp. 40 y 43 [PDF]. Sobre la auditoría institucional ante la proliferación de imágenes *deepfake* y contenidos falaces producidos por sistemas generativos, véase asimismo UNESCO, *Guía para el uso de IA generativa en educación e investigación*, UNESCO, París, 2024, p. 25.
+[^7b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022, pp. 40 y 43 [PDF]. Sobre la auditoría institucional ante la proliferación de imágenes *deepfake* y contenidos falaces producidos por sistemas generativos, véase asimismo UNESCO, *Guía para el uso de IA generativa en educación e investigación*, UNESCO, París, 2024, p. 25.
 
 [^8]: J. Baudrillard, *El sistema de los objetos*, *Op. cit.*, p. 176.
 

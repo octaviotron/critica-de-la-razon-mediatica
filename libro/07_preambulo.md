@@ -414,7 +414,7 @@ Ahora bien, si con esto no es suficiente, junto al asesinato moral del autor, ta
 
 [^11b]: Y. N. Harari, *Nexus. Una breve historia de las redes de información desde la Edad de Piedra hasta la IA*, *Op. cit.*, Cap. 6, pp. 235-236 [PDF].
 
-[^20b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, 2022, pp. 6-7 [PDF].
+[^20b]: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022, pp. 6-7 [PDF].
 
 [^20c]: É. Sadin, *La vie spectrale*, *Op. cit.*, p. 153 [PDF], [trad. propia].
 
