@@ -78,6 +78,8 @@ Las sugerencias específicas de cada archivo `.md` viven en [`notas/capitulos/`]
 - [ ] *Realismo capitalista / Hauntología* (Fisher)
 - [ ] *Razón mediática* (término-título a definir; hoy ausente del [`31_glosario.md`](capitulos/31_glosario.md))
 
+> **Definiciones redactadas (2026-12-01):** los 9 términos operativos quedaron redactados en voz del autor en [`notas/capitulos/31_glosario.md`](capitulos/31_glosario.md), listos para consolidar en `libro/31_glosario.md` al cierre editorial (previo visto bueno). Queda pendiente solo la *Razón mediática* (consulta al autor).
+
 ---
 
 ## 5. Propuestas sobre Nuevos Capítulos o Cambios de Índice (`libro.yaml`)
