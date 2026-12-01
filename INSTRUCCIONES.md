@@ -114,7 +114,7 @@ Abre una conversación nueva (véase el apartado 4) y repite el ciclo.
 | Ver qué dice una fuente | *«Busca en las fuentes qué dice Harari sobre la vigilancia y verifica las páginas exactas.»* |
 | Buscar algo en el propio libro | *«¿En qué capítulos aparece el concepto de biopolítica?»* / *«Busca la definición del término "habitus" en el Glosario.»* |
 | Comparar con 2006 | *«Muéstrame los cambios del capítulo 19 respecto a la Primera Edición.»* |
-| Preparar el lote de revisión para el autor | *«Empaqueta el lote de revisión para el autor»* (o *«genera y exporta el compendio para revisión»*): genera en `dist/` el **documento de lectura** (texto completo de autoría propia), el **sumario de modificaciones** y la **guía de cambios y pendientes**. Si solo quieres el texto completo, pide *«genera el compendio»*. |
+| Preparar el lote de revisión para el autor | *«Empaqueta el lote de revisión para el autor»* genera en `dist/` el **documento de lectura** (texto completo de autoría propia), el **sumario de modificaciones** y la **guía de cambios y pendientes**. *«revisión»* (o *«genera y exporta el compendio para revisión»*) hace lo mismo **y además copia los tres PDFs a `revision/`**. Si solo quieres el texto completo, pide *«genera el compendio»*. |
 | Ver la maqueta tipográfica | *«Genera la maqueta de prueba del capítulo 08.»* |
 | Revisar la salud del proyecto | *«Valida todo el proyecto y dime si hay errores.»* |
 | Hacer un análisis sin tocar nada | *«Analiza esto y dame recomendaciones, pero no modifiques ningún archivo.»* |

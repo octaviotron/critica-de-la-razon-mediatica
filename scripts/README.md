@@ -24,6 +24,7 @@ Documentación técnica de las herramientas internas de validación, compilació
 | [`fichas.py`](edicion/fichas.py) | Módulo compartido del empaquetado de revisión: parsea las fichas espejo (`notas/capitulos/*.md`) en contexto/erratas/fuentes/pendientes (`- [ ]`/`- [x]`), calcula diferencias de texto legibles y convierte Markdown a PDF (`pandoc` + `xelatex`). |
 | [`sumario_modificaciones.py`](edicion/sumario_modificaciones.py) | Genera `dist/sumario_modificaciones.pdf` (+ fuente `.md`): totales de palabras, notas al pie y líneas contra `respaldo_v1.0/`, erratas y correcciones tipográficas (aproximadas, `~`) y fuentes fichadas/diálogos. |
 | [`resumen_cambios_autor.py`](edicion/resumen_cambios_autor.py) | Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): **guía** por capítulo de autoría propia en `en_revision` con historial de cambios, erratas, remisión al documento de lectura (sin repetir el texto), fuentes y pendientes por aprobar. Asegura que existan los diffs internos `dist/cambios_cap_*.md` (los regenera si faltan). |
+| [`empaquetar_revision.py`](edicion/empaquetar_revision.py) | Comando «revisión»: genera los tres entregables del lote (documento de lectura de autoría propia, sumario de modificaciones y guía de cambios y pendientes) y **copia sus PDFs a `revision/`**. |
 
 ---
 
@@ -54,7 +55,10 @@ python3 -B scripts/edicion/reporte_cambios.py
 python3 -B scripts/edicion/compilar_pdf.py
 python3 -B scripts/edicion/generar_indice.py --escribir
 
-# Empaquetar el lote de revisión para el autor (lectura de autoría propia + sumario + cambios/pendientes)
+# Comando «revisión»: genera los 3 PDFs del lote y los copia a revision/
+python3 -B scripts/edicion/empaquetar_revision.py
+
+# … o los tres entregables por separado (solo en dist/, sin copiar a revision/)
 python3 -B scripts/edicion/compilar_pdf.py --autoria propia
 python3 -B scripts/edicion/sumario_modificaciones.py
 python3 -B scripts/edicion/resumen_cambios_autor.py

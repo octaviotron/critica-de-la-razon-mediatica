@@ -38,7 +38,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 | `notas/` | Editable | `NOTAS.md`, `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/` (fichas espejo + futuro `prefacio_segunda_edicion.md`), `fuentes/` (`catalogo.yaml` + fichas `<slug>.md`) y `estado_sesion.md` (local, ignorado por Git). |
 | `externos/` | **Solo lectura (en Git)** | Biblioteca de bibliografía externa (PDF, HTML, TXT, MD, DOCX, EPUB). Nunca editar ni renombrar. |
 | `CHANGELOG.md` | Editable (hechos cerrados) | Exclusivo para capítulos aprobados e hitos ya completados. |
-| `scripts/edicion/` | Editable (herramientas internas) | 14 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |
+| `scripts/edicion/` | Editable (herramientas internas) | 15 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |
 | `maquetacion/` | Editable (diseño editorial) | Configuración YAML (`diseno_2ed.yaml`), plantillas `LuaLaTeX` (`plantilla/`), activos nuevos (`activos/`) y especificaciones de cubierta/lomo (`cubierta/`). |
 | `SSOT/` | Editable (documentación rectora) | Activos: `README.md`, `flujo_editorial_segunda_edicion.md`, `guia_estilo_editorial.md`, `perfil_voz_autor.md`, `guia_maquetacion_segunda_edicion.md`. Históricos (NO cargar en sesiones normales; se conservan en `SSOT/` por compatibilidad con `respaldo_v1.0/README.md` y `scripts/extraccion_v1/` congelados): `proceso_conversion_pdf_a_md.md` y `detalle_ejecucion_y_auditoria_conversion.md`. |
 | `fuente/` | **INTOCABLE (solo lectura)** | PDF maestro de 2006, QuarkXPress (`.qxp`), `FUENTES/`, `PORTADA/`, `RAZON/images/`. |

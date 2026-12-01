@@ -3,17 +3,27 @@ name: empaquetar-revision
 description: >-
   Usar cuando el usuario pida preparar, empaquetar o exportar el lote de revisión
   para el autor de la Segunda Edición (documento de lectura con los capítulos de
-  autoría propia, sumario numérico de modificaciones y resumen unificado de cambios
-  y pendientes por capítulo), al cierre de cada ronda de revisión.
+  autoría propia, sumario numérico de modificaciones y guía de cambios y pendientes
+  por capítulo), o pida el comando «revisión» (lote completo + copia a `revision/`),
+  al cierre de cada ronda de revisión.
 ---
 
 # Procedimiento: Empaquetar el Lote de Revisión para el Autor
 
 Genera, en `dist/`, los **tres entregables** que acompañan cada ronda de revisión de Juan Barreto. Es un proceso de **solo lectura** sobre `libro/` y `notas/`: no modifica capítulos ni fichas; solo regenera entregables.
 
-> **Criterio dinámico (sin listas fijas):** todo se deriva de `libro.yaml` — el documento de lectura usa `autoria: propia`; el resumen de cambios usa `autoria: propia` **y** `estado: en_revision` (capítulos con cambios aún no aprobados). Al aprobar un capítulo, sale solo del resumen; al re-editarlo, vuelve a entrar. Si el cierre/maquetado cambia la clasificación, se ajusta en `SSOT/flujo_editorial_segunda_edicion.md` §1.1 y en `scripts/edicion/manifiesto.py`, sin tocar este procedimiento.
+> **Criterio dinámico (sin listas fijas):** todo se deriva de `libro.yaml` — el documento de lectura usa `autoria: propia`; la guía de cambios usa `autoria: propia` **y** `estado: en_revision` (capítulos con cambios aún no aprobados). Al aprobar un capítulo, sale solo de la guía; al re-editarlo, vuelve a entrar. Si el cierre/maquetado cambia la clasificación, se ajusta en `SSOT/flujo_editorial_segunda_edicion.md` §1.1 y en `scripts/edicion/manifiesto.py`, sin tocar este procedimiento.
 
 ---
+
+## 0. Comando «revisión» (lote completo + copia a `revision/`)
+
+```bash
+python3 -B scripts/edicion/empaquetar_revision.py
+```
+
+- Ejecuta los pasos 1–3 **y copia automáticamente sus tres PDFs a `revision/`** (ignorado por Git salvo su `README.md`).
+- Es el comando que activa el usuario con la palabra *«revisión»*. Los pasos 1–3 quedan como referencia para generar los entregables **por separado** (solo en `dist/`, sin copiar).
 
 ## 1. Documento de lectura (capítulos de autoría propia)
 
@@ -43,11 +53,12 @@ python3 -B scripts/edicion/resumen_cambios_autor.py
 
 ## 4. Guardado adicional bajo pedido (`revision/`)
 
-Tras generar los tres entregables, **preguntar al usuario** si desea guardar una copia en un
-directorio adicional —por defecto [`revision/`](../../../revision/), ignorado por Git— de:
+El comando *«revisión»* (paso 0) ya copia automáticamente los tres PDFs del lote a `revision/`.
+Para archivos **adicionales**, **preguntar al usuario** si desea guardar también una copia en
+[`revision/`](../../../revision/) (ignorado por Git) de:
 
-- los **tres entregables del lote** (`dist/…` → `revision/…`), y/o
-- los **PDFs de consulta por capítulo** (`cap_*.pdf` + `cambios_cap_*.md`).
+- los **PDFs de consulta por capítulo** (`cap_*.pdf`), y/o
+- los **reportes de diff internos** (`cambios_cap_*.md`).
 
 Si lo pide:
 1. Crear el directorio si no existe (`mkdir -p revision/`).

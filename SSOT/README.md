@@ -60,7 +60,7 @@ critica-de-la-razon-mediatica/
 ├── respaldo_v1.0/             # [Inmutable] README.md, libro.yaml v1.0, manifiesto_v1.0.md (SHA-256) y md/ (33 archivos)
 ├── dist/                      # [Ignorado por Git] Entregas PDF/DOCX, maquetas (maqueta/), reportes diff e índice local de externos/
 ├── revision/                  # [Ignorado por Git, salvo README.md] Copias adicionales de entregas de revisión bajo pedido
-├── scripts/                   # README.md + edicion/ (14 scripts activos) + extraccion_v1/ (3 scripts congelados)
+├── scripts/                   # README.md + edicion/ (15 scripts activos) + extraccion_v1/ (3 scripts congelados)
 └── SSOT/                      # Documentación rectora (este índice + 6 documentos normativos/históricos)
 ```
 

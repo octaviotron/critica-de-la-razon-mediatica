@@ -141,7 +141,7 @@ respaldo_v1.0/
 
 ### 6.1. Herramientas Activas de Edición (`scripts/edicion/`)
 
-El catálogo oficial completo de los 14 scripts activos (`manifiesto.py`, `contexto_capitulo.py`, `validar_libro.py`, `compilar_pdf.py`, `compilar_maqueta.py`, `recalcular_onomastico.py`, `reporte_cambios.py`, `generar_indice.py`, `indexar_externos.py`, `buscar_externos.py`, `buscar_libro.py`, `fichas.py`, `sumario_modificaciones.py` y `resumen_cambios_autor.py`), sus opciones CLI y requisitos del entorno se mantiene en un **único sitio** para evitar duplicaciones: **[`scripts/README.md`](../scripts/README.md)**.
+El catálogo oficial completo de los 15 scripts activos (`manifiesto.py`, `contexto_capitulo.py`, `validar_libro.py`, `compilar_pdf.py`, `compilar_maqueta.py`, `recalcular_onomastico.py`, `reporte_cambios.py`, `generar_indice.py`, `indexar_externos.py`, `buscar_externos.py`, `buscar_libro.py`, `fichas.py`, `sumario_modificaciones.py`, `resumen_cambios_autor.py` y `empaquetar_revision.py`), sus opciones CLI y requisitos del entorno se mantiene en un **único sitio** para evitar duplicaciones: **[`scripts/README.md`](../scripts/README.md)**.
 
 > **Sincronización ante cambios del proyecto:** Siempre que se añada o modifique un script, directorio, función, Skill o paso del flujo editorial, activar la Skill [`.agents/skills/mantenimiento-proyecto/SKILL.md`](../.agents/skills/mantenimiento-proyecto/SKILL.md) para mantener alineados `AGENTS.md`, las 5 Skills, `SSOT/` y los 6 `README.md` sin contradicciones.
 
