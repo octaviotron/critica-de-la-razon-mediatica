@@ -21,6 +21,10 @@ Thumbs.db
 # Artefactos compilados localmente (PDF, EPUB, reportes diff, extracciones de prueba)
 dist/
 
+# Entregas de consulta adicionales para el autor (guardadas bajo pedido; solo se versiona su README)
+revision/*
+!revision/README.md
+
 # Editores / IDEs
 .vscode/
 .idea/
