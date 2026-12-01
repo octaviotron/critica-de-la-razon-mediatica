@@ -136,8 +136,24 @@ La editorial verificada en `notas/fuentes/catalogo.yaml` es **Taurus, Madrid, 20
 
 ---
 
-## 5. Estado y siguiente paso
+## 5. Estado de la Capa 1 (cerrada)
 
-- **Capa 1 terminada.** Hallazgos accionables **sin autor**: A2 (`García-Canclini`, 8) y N-01 (ciudad Han, 3). Hallazgos diferidos al cierre: A1, B2, C3.
-- **Pendiente de validar con el autor** antes de aplicar sobre `libro/`: A2 y N-01 (correcciones de contenido en capítulos `en_revision`).
-- **Capas 2–3** (Bloques E y F: coherencia argumental, densidad metafórica, legibilidad) requieren el mapa + lectura dirigida; se ejecutan como segunda fase.
+- ✅ **Capa 1 aplicada** (2026-12-01): A2 (`García-Canclini`, 8) y N-01 (ciudad Han, 3) corregidos en `libro/` (caps. `07`, `10`–`12`, `22`, `23`, `27`).
+- ⏳ Diferidos al cierre: A1 (`Masmediática` en `01`), B2 (`Gumis`/`Foweler` en `30`/`32`) y C3 (IDs temporales de notas).
+- ✅ Registrado en la bitácora `notas/registro_cambios_edicion.md` §4 como `[A-02]`–`[A-04]`.
+
+## 6. Fase 2 — Pendientes de las Capas 2–3 (próxima sesión)
+
+### Bloque E — Coherencia argumental *(instrumento: `notas/mapa_obra.md` + lectura dirigida)*
+
+- [ ] **E1 · Solapamiento `08`/`09`** — verificar que `09` no re-presente el «dispositivo información-comunicación» ya definido en `08` (tabla «quién hace qué» ya disponible; aplicarla al re-verificar).
+- [ ] **E2 · Parte V (`21`–`24`)** — confirmar que cada ensayo sostiene su tesis única sin reintroducir las de sus vecinos (tabla «quién hace qué»).
+- [ ] **E3 · Reintroducciones de autores/conceptos** — repoblar el **Registro Vivo** de `notas/mapa_obra.md` (hoy vacío) con los autores/conceptos ya introducidos y sus capítulos de retoma (p. ej. Sadin, Han, Harari, Fisher, Varoufakis, Olmedo Neri, «dataísmo», «infocracia»).
+- [ ] **E4 · Desbalance de extensión** — evaluar `07` (~12.800 pal.) frente a `09` (~3.500) y `10` (~17.000); decidir si seccionar/podar `07`.
+
+### Bloque F — Voz y estilo *(instrumento: `SSOT/perfil_voz_autor.md` + lectura dirigida)*
+
+- [ ] **F1 · Densidad metafórica** — `09` y `23` ya podados (Bloque B previo); re-auditar `27` y `28` (evaluados sin cambios por densidad intencional) y confirmar que cada metáfora «hace trabajo analítico».
+- [ ] **F2 · Legibilidad / signposting** — localizar párrafos de 400–600 palabras y añadir transiciones y enunciados de tesis en los giros.
+
+> **Modo de ejecución:** cruzar `mapa_obra.md` + lecturas dirigidas con `buscar_libro.py --capitulo <id>` (sin recargar el libro completo). Los hallazgos se anotan aquí y, de aplicar sobre `libro/`, se registran en `notas/registro_cambios_edicion.md`.
