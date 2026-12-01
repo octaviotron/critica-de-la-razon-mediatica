@@ -76,6 +76,30 @@ Panorámica condensada de los **33 capítulos base** (más el futuro Prefacio) d
 
 ---
 
+## Tabla «quién hace qué» (diferenciación y anti-reintroducción)
+
+*Herramienta de edición para evitar reintroducir tesis o conceptos ya aportados por un ensayo vecino. Se actualiza junto con el «Registro Vivo» al aprobar cada capítulo.*
+
+### Quinta Parte — «De la opinión pública a las democracias mass-mediáticas» (21–24)
+
+Los cuatro ensayos comparten el objeto *opinión pública / política mediática*; cada uno aporta una tesis distinta:
+
+| Ensayo | Tesis específica (aporte único) | Concepto-eje |
+| :--- | :--- | :--- |
+| `21` · *La mediática en la hegemonía de la producción inmaterial* | La opinión pública como **régimen de enunciación** y la **sobredeterminación mediática de la producción inmaterial** («Aún Marx»). | producción inmaterial, opinión pública como régimen |
+| `22` · *La sociedad mediática* | El **predominio del significante** y la **«sobreactualidad»**; colonización de la democracia por la lógica del signo. | significante, sobreactualidad |
+| `23` · *La massmediatización de la política* | La **banalización de la política como tecnología del biopoder**, sus **problemas de legitimación** y el **desplazamiento del aura** (no desaparece). | banalización, biopoder, legitimación, aura |
+| `24` · *La mediática en su ocurrencia política* | El **dispositivo de captura** de lo político y las **líneas de fuga** frente a la máquina total del sentido hegemónico. | captura, líneas de fuga |
+
+### Primera Parte — solapamiento `08` / `09`
+
+| Ensayo | Enfoque | No re-introducir |
+| :--- | :--- | :--- |
+| `08` · *Crisis de la teoría del valor…* | **Económico-marxista**: crisis del valor-trabajo, trabajo inmaterial y **nuevo dispositivo información-comunicación**. | *(introduce el «dispositivo información-comunicación»)* |
+| `09` · *…materia oscura y agujeros negros, virus y ADN* | **Metafórico-científico**: modela opacidad, contagio y reproducción del *mismo* dispositivo por analogía astrofísica y bioquímica. | No re-presentar el «dispositivo información-comunicación» (ya en `08`); `09` es su **ejercicio analógico**. |
+
+---
+
 ## Registro Vivo de Autores y Conceptos ya Introducidos en la 2.ª Edición
 
 *(Actualizar al aprobar cada capítulo para evitar re-explicar un mismo autor o concepto como si fuera nuevo en capítulos posteriores.)*
