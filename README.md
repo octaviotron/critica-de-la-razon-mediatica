@@ -18,6 +18,7 @@ Este repositorio cumple dos propósitos complementarios:
 2. **Preparación abierta y trazable de la Segunda Edición:** Sobre la copia viva en [`libro/`](libro/), se trabaja capítulo por capítulo para actualizar el diálogo teórico y político desde el ecosistema mediático de 2006 hacia el horizonte contemporáneo (plataformas digitales, algoritmos, hiperconectividad y nuevas disputas biopolíticas), manteniendo la voz del autor y la memoria íntegra de los textos invitados de 2006.
 
 * **Cómo leer la obra directamente aquí (sin instalar nada):** abre el catálogo navegable de la edición en curso en [`libro/README.md`](libro/README.md) o consulta el texto congelado de 2006 en [`respaldo_v1.0/README.md`](respaldo_v1.0/README.md).
+* **Cómo dirigir la edición en lenguaje natural:** la guía práctica [`INSTRUCCIONES.md`](INSTRUCCIONES.md) reúne las frases para pedir cada tarea (editar, validar, empaquetar el lote de revisión, cierre editorial).
 
 ---
 
@@ -81,6 +82,7 @@ La obra se organiza en **10 secciones editoriales** (`33` capítulos base de 200
 | [`maquetacion/`](maquetacion/) | Configuración declarativa y plantillas `LuaLaTeX` para compilar la maqueta editorial fiel al diseño de 2006 (digital y de imprenta). | [`maquetacion/README.md`](maquetacion/README.md) |
 | [`SSOT/`](SSOT/) | Documentación rectora del proyecto: flujo editorial, guía de estilo, perfil de voz del autor, guía de maquetación y auditoría histórica. | [`SSOT/README.md`](SSOT/README.md) |
 | [`AGENTS.md`](AGENTS.md) y [`.agents/skills/`](.agents/skills/) | Reglas universales del workspace y 5 guías modulares bajo demanda (`editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto` y `empaquetar-revision`) para la edición asistida. | [`AGENTS.md`](AGENTS.md) |
+| [`INSTRUCCIONES.md`](INSTRUCCIONES.md) | Guía práctica para dirigir la edición en lenguaje natural: frases y disparadores para pedir cada tarea al agente. | [`INSTRUCCIONES.md`](INSTRUCCIONES.md) |
 
 ---
 
