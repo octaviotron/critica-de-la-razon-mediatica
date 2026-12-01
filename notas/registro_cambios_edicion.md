@@ -56,3 +56,27 @@ Registro exclusivo de **cambios sustantivos sobre la obra** (estructura, conteni
 * **Alcance:** [`libro/09_parte1_ensayo_2.md`](../libro/09_parte1_ensayo_2.md) — retirada de la cita y la nota `[^matute]`.
 * **Motivo:** El texto de Óscar Reyes Matute («Contrarreloj en Berkeley…», `externos/matute.txt`) era un comentario inédito enviado por mensajería, no una publicación formal. Juan Barreto confirmó (2026-12-01) que fue «solo una sugerencia, por si te parecía válido e interesante», por lo que citarlo como fuente bibliográfica era un error.
 * **Cambio realizado:** se eliminó la cita directa y la nota `[^matute]`; la idea de opacidad algorítmica se conserva como prosa propia sin atribución (con ajuste numérico «trillones» → «miles de millones de parámetros»). La fuente queda marcada `descartado` en `notas/fuentes/catalogo.yaml` y `notas/fuentes/matute.md`.
+
+### [A-02] Erratas tipográficas de la Primera Edición (2006), saneadas
+
+* **Alcance:** Corrección sistemática de erratas de grafía y tipografía aplicada capítulo por capítulo durante la edición de `07`–`29` (detalle del barrido en [`notas/auditoria_transversal.md`](auditoria_transversal.md)).
+* **Erratas corregidas:**
+  * `S. i ek` → `S. Žižek` (glifos rotos por la codificación 8-bit de QuarkXPress): caps. `10`, `13`.
+  * `Lippman` → `Lippmann`: caps. `10`, `20`.
+  * `Gumis` → `Gomis`: cap. `20`.
+  * `Foweler` → `Fowler`: cap. `20`.
+  * `Masmediática` → `Massmediática`: caps. `17`, `23`, `28`.
+  * `García Canclini` → `García-Canclini`: caps. `10`, `11`, `12`, `27`.
+  * Comillas angulares simples `‹›` → `«»` (citas) / `""` (énfasis): caps. `11`, `14`, `16`, `17`, `21`, `27`, `28`.
+  * Unificación de encabezados partidos en 2–3 líneas y guiones sueltos `## -`/`### -` heredados de QuarkXPress: caps. `07`–`19`, `21`–`27`, `29`.
+* **Pendiente de cierre:** `Gumis`/`Foweler` en `30_bibliografia.md` y `32_indice_onomastico.md`; `Masmediática` en `01_indice.md`; y, en los textos invitados `03`–`06`, la unificación de encabezados queda supeditada a la confirmación del autor.
+
+### [A-03] Verificación de aparato crítico: edición de Byung-Chul Han (*Infocracia*)
+
+* **Alcance:** [`notas/fuentes/catalogo.yaml`](../fuentes/catalogo.yaml) y notas al pie de los caps. `07`, `22`, `23`.
+* **Corrección:** verificada la edición *Infocracia. La digitalización y la crisis de la democracia* como **Taurus, Madrid, 2022**. Se uniformaron a «Madrid» las citas que decían «Taurus, Barcelona» (caps. `22`, `23`) y se completó la nota `[^20b]` del cap. `07`, que omitía editorial y ciudad, dejándolas coherentes con los caps. `10` y `25`.
+
+### [A-04] Ampliación bibliográfica de la Segunda Edición
+
+* **Alcance:** [`notas/fuentes/catalogo.yaml`](../fuentes/catalogo.yaml) y fichas de [`notas/fuentes/`](../fuentes/).
+* **Nuevas fuentes incorporadas al repertorio de la obra** (detalle y ficha individual en `notas/fuentes/`): É. Sadin (*La inteligencia artificial o el desafío del siglo*; *La vie spectrale*), B.-C. Han (*Infocracia*, *Psicopolítica*), Y. N. Harari (*Homo Deus*, *21 lecciones para el siglo XXI*, *Nexus*), M. Fisher (*Realismo capitalista*), Y. Varoufakis (*Tecnofeudalismo*), A. Cortina (*¿Ética o ideología de la inteligencia artificial?*), N. Bostrom (*Superinteligencia*), R. A. Olmedo Neri (CLACSO), J. Orovitz Sanmartino (*Jacobin América Latina*), R. Abuchaibe (BBC), H. Minotti (comp., *Geopolítica híbrida*), UNESCO (*Guía para el uso de IA generativa*), C. Reyes (*Inteligencia artificial y acumulación de capital*), entre otras.
