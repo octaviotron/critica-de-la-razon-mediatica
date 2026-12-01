@@ -56,7 +56,7 @@
 
 ## 4. Erratas, uniformidad y omisiones heredadas de 2006 por resolver al editar
 
-- [ ] **Encabezado partido de apertura (`L1–L5`):** Unificar `# IV` / `## LA MEDIÁTICA` / `# EN SU OCURRENCIA POLÍTICA` → `# Ensayo IV: La mediática en su ocurrencia política` (homogéneo con `23_parte5_ensayo_3.md`).
+- [x] **Encabezado partido de apertura (`L1–L5`):** Unificado en `# Ensayo IV: La mediática en su ocurrencia política` (homogéneo con `23_parte5_ensayo_3.md`).
 - [ ] **Omisión heredada 1 — Definición `[^2]:` sin llamada (`L41` y `L109`):**
   * **Hallazgo exacto en el texto:** En `L41` figura impreso en texto plano `con la construcción del discurso dominante2.` (justo entre `[^1]` en `L35` y `[^3]` en `L43`), donde el superíndice `2` perdió formato en QuarkXPress. Su temática (voces y figuras que irrumpen frente al discurso dominante) enlaza directamente con `[^2]` (A. M. Fernández, *Política y Subjetividad*, Paidós, Buenos Aires, 2006, p. 249, sobre el «cuerpo que habla» / devenir palabra). **Acción confirmada:** restituir `dominante[^2].` y reportarlo en la entrega al autor para su validación.
 - [ ] **Omisión heredada 2 — Llamada `[^4]` sin definición al pie (`L95`, folio 467 de 2006):**
