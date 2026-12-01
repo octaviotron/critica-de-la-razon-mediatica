@@ -27,6 +27,7 @@
 * **[`maquetacion/`](../maquetacion/):** Configuración declarativa (`diseno_2ed.yaml`), plantillas modulares `LuaLaTeX` (`plantilla/`), activos nuevos de 2.ª edición (`activos/`) y especificaciones de cubierta/lomo (`cubierta/`).
 * **[`respaldo_v1.0/`](../respaldo_v1.0/):** Respaldo inmutable de la 1.ª edición (2006) para comparaciones y compilación garantizada de `v1.0.0` ([`respaldo_v1.0/README.md`](../respaldo_v1.0/README.md)).
 * **`dist/`:** Carpeta local ignorada por Git para entregas temporales (PDF/Word `.docx`), maquetas compiladas (`dist/maqueta/`), reportes comparativos y el índice reconstruible `dist/indice_externos/`; es desechable y puede limpiarse libremente.
+* **`revision/`:** Copias adicionales de entregas de revisión guardadas bajo pedido del usuario; ignorada por Git salvo su `README.md` (ver `.gitignore`).
 
 ---
 
@@ -44,7 +45,7 @@ critica-de-la-razon-mediatica/
 │   └── empaquetar-revision/   #   Lote de revisión para el autor (lectura de autoría propia, sumario y cambios/pendientes)
 ├── CHANGELOG.md               # Bitácora editorial de capítulos aprobados e hitos completados
 ├── libro.yaml                 # Manifiesto maestro: orden del índice y estado por capítulo (Opción A)
-├── .gitignore                 # Excluye dist/ (PDFs/DOCX/reportes/índice local), notas/estado_sesion.md (local) y temporales
+├── .gitignore                 # Excluye dist/, revision/ (salvo su README.md), notas/estado_sesion.md (local) y temporales
 ├── externos/                  # [Solo lectura] Biblioteca bibliográfica de apoyo (PDF, HTML, TXT…)
 ├── fuente/                    # [Inmutable] Material original de la 1.ª edición (2006)
 │   ├── Libro Crítica de La Razon Mediatica.pdf  # PDF maestro (21.08 MB, 666 págs. físicas / folios 2–699)
@@ -58,7 +59,8 @@ critica-de-la-razon-mediatica/
 ├── notas/                     # NOTAS.md, mapa_obra.md, registro_cambios_edicion.md, capitulos/, fuentes/, README.md y estado_sesion.md (local, ignorado por Git)
 ├── respaldo_v1.0/             # [Inmutable] README.md, libro.yaml v1.0, manifiesto_v1.0.md (SHA-256) y md/ (33 archivos)
 ├── dist/                      # [Ignorado por Git] Entregas PDF/DOCX, maquetas (maqueta/), reportes diff e índice local de externos/
-├── scripts/                   # README.md + edicion/ (11 scripts activos) + extraccion_v1/ (3 scripts congelados)
+├── revision/                  # [Ignorado por Git, salvo README.md] Copias adicionales de entregas de revisión bajo pedido
+├── scripts/                   # README.md + edicion/ (14 scripts activos) + extraccion_v1/ (3 scripts congelados)
 └── SSOT/                      # Documentación rectora (este índice + 6 documentos normativos/históricos)
 ```
 

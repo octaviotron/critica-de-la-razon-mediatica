@@ -45,6 +45,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 | `respaldo_v1.0/` | **INTOCABLE (solo lectura)** | Copia congelada de los 33 `.md` de 2006, `libro.yaml` v1.0 y SHA-256 (`manifiesto_v1.0.md`). |
 | `scripts/extraccion_v1/` | **CONGELADO (solo lectura)** | Pipeline histórico de 2006. Nunca modificar ni re-ejecutar sobre `libro/`. |
 | `dist/` | **Temporal (ignorado por Git)** | Entregas PDF/DOCX, maquetas `LuaLaTeX` (`dist/maqueta/`), reportes diff e índice local `dist/indice_externos/corpus.db` (SQLite FTS5) + `txt/`. |
+| `revision/` | **Temporal (ignorado por Git, salvo su `README.md`)** | Copias adicionales de entregas de revisión guardadas bajo pedido del usuario (ver skill `empaquetar-revision`). |
 
 ---
 
