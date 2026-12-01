@@ -23,16 +23,16 @@
 
 ## 2. Propuesta de extensión e integración híbrida por tramos (`~4,714` → `~5,900–6,200` palabras)
 
-- [ ] **Intervención 1 — Del «dato estadístico» al *poder-kairós* y la captura algorítmico-militar (`### La mediática como dispositivo de captura`, tras `L39–L40` y en puente con `L51`):**
+- [x] **Intervención 1 — Del «dato estadístico» al *poder-kairós* y la captura algorítmico-militar (`### La mediática como dispositivo de captura`, tras `L39–L40` y en puente con `L51`):**
   * *Punto de anclaje:* En `L13` Deleuze advierte sobre la informática como «máquina binaria» y «formalización de consignas», y en `L37–L40` Barreto señala cómo el dispositivo reduce al pueblo a «dato estadístico y referencia fría», ocultándolo bajo el mito del «pluralismo liberal».
   * *Tejido híbrido (2–3 párrafos):* Mostrar cómo dos décadas después esa reducción estadística salta de la demoscopia televisiva a la trazabilidad conductual continua: lo que **É. Sadin** denomina el **«poder-kairós»** (omnisciencia algorítmica + omnipresencia adherida a los cuerpos para «la conquista de lo comportamental», pp. 238–239). Articular de inmediato el caso paradigmático de **Palantir Technologies** (**R. Abuchaibe**, *BBC News Mundo*, 2026): nacida al amparo financiero de la CIA (`In-Q-Tel`), metaboliza los centenares de millones de terabytes del rastro cotidiano tanto para el rastreo y deportación de migrantes (`ICE`) como para la fijación automatizada de objetivos militares (`Maven`), mientras sus propios arquitectos ideológicos (Peter Thiel y Alex Karp en *La república tecnológica*) abandonan incluso la coartada del «pluralismo liberal» —descartado ahora por Karp como «pluralismo vacío y hueco»— para reivindicar sin ambages una república tecnocrático-militar de Occidente que se jacta de sus operaciones desde Medio Oriente hasta Venezuela.
-- [ ] **Intervención 2 — Anclaje temporal de abril de 2002, *agujero negro* de saturación y alucinación algorítmica (`### La mediática como dispositivo de captura`, en `L51` y `L65–L73`):**
+- [x] **Intervención 2 — Anclaje temporal de abril de 2002, *agujero negro* de saturación y alucinación algorítmica (`### La mediática como dispositivo de captura`, en `L51` y `L65–L73`):**
   * *Punto de anclaje:* Las referencias a abril de 2002 en Venezuela (`L51` y `L65`), el colapso del aparato en *agujero negro* (`L63–L65`) y la intuición final del apartado sobre la *alucinación negativa* freudiana-lacaniana (`L73`).
   * *Tejido híbrido (1–2 párrafos):* Anclar temporalmente los sucesos de abril de 2002 («a comienzos de siglo, en el laboratorio insurreccional mediático de abril de 2002 en Venezuela…») y tender el puente hacia los cercos informacionales contemporáneos: hoy el recorte de visibilidad opera por *shadowbanning*, asfixia algorítmica e inundación sintética, pero conserva la misma vulnerabilidad ontológica señalada en 2006 —cuando la saturación viral y la clausura del sentido exceden el umbral de la experiencia corporal vivida, la cámara de resonancia implosiona en *agujero negro* y profundiza esa **alucinación negativa** (negar perceptivamente lo real-popular que irrumpe fuera del encuadre algorítmico).
-- [ ] **Intervención 3 — De las *guerras asimétricas* a la geopolítica híbrida y el nomadismo capturado (`### Líneas de fuga a la máquina total del sentido hegemónico`, en `L87–L100`):**
+- [x] **Intervención 3 — De las *guerras asimétricas* a la geopolítica híbrida y el nomadismo capturado (`### Líneas de fuga a la máquina total del sentido hegemónico`, en `L87–L100`):**
   * *Punto de anclaje:* La mención explícita a las *guerras asimétricas* (`L87`) y la crítica a la inocencia del *nomadismo* tribal y las *libertades intersticiales* de Maffesoli (`L89–L100`).
   * *Tejido híbrido (1–2 párrafos):* Prolongar el diagnóstico de las *guerras asimétricas* hacia la **geopolítica y guerra híbrida** contemporánea (**H. Minotti**, «Prefacio», en *Geopolítica híbrida*, 2026, pp. 3–4), donde el frente bélico, el bloqueo económico y las operaciones comunicacionales a gran escala en redes se funden en un mismo teatro cognitivo (de Europa oriental y Medio Oriente al asedio sobre Venezuela y Nuestra América). Reforzar, asimismo, cuán certera resultó la reserva de 2006 frente al candor celebratorio del *nomadismo* maffesoliano: el callejeo errante y la «doble vida» digital fueron rápidamente reabsorbidos como materia prima extractiva del perfilamiento comercial y psicopolítico.
-- [ ] **Intervención 4 — Nuevo subapartado de cierre: `### Conflicto de racionalidades, soberanía tecnológica y líneas de fuga del común` (tras `L103`, como bisagra hacia la Sexta Parte):**
+- [x] **Intervención 4 — Nuevo subapartado de cierre: `### Conflicto de racionalidades, soberanía tecnológica y líneas de fuga del común` (tras `L103`, como bisagra hacia la Sexta Parte):**
   * *Propósito estructural:* Cerrar no solo el capítulo `24` sino toda la **Quinta Parte** (*De la opinión pública a las democracias mass-mediáticas*), preparando la entrada en la **Sexta Parte** (*La apuesta por la distopía de las multitudes: hacia una refundación de la política*).
   * *Desarrollo argumental (3–4 párrafos):* Retomar la tesis de T. Negri (`L101–L103`) sobre la reapropiación subversiva de los cerebros articulados a las máquinas y someterla a la prueba material del presente:
     1. Dialogar con **Alejandro Tullio** («Soberanía en la era digital», en H. Minotti (comp.), *Geopolítica híbrida*, 2026, pp. 57–60) sobre la asimetría entre **«soberanía digital defensiva»** (regulaciones domésticas vulnerables al «botón de apagado» extrajurisdiccional sobre nubes, chips y modelos) y **«soberanía digital ofensiva»** sobre los flujos globales («quien controla el nodo dicta las reglas de acceso», p. 58), mostrando por qué desde el Sur global la emancipación comunicacional exige disputar infraestructuras materiales, tecnologías libres y soberanía de datos.
@@ -57,15 +57,15 @@
 ## 4. Erratas, uniformidad y omisiones heredadas de 2006 por resolver al editar
 
 - [x] **Encabezado partido de apertura (`L1–L5`):** Unificado en `# Ensayo IV: La mediática en su ocurrencia política` (homogéneo con `23_parte5_ensayo_3.md`).
-- [ ] **Omisión heredada 1 — Definición `[^2]:` sin llamada (`L41` y `L109`):**
+- [x] **Omisión heredada 1 — Definición `[^2]:` sin llamada (`L41` y `L109`):**
   * **Hallazgo exacto en el texto:** En `L41` figura impreso en texto plano `con la construcción del discurso dominante2.` (justo entre `[^1]` en `L35` y `[^3]` en `L43`), donde el superíndice `2` perdió formato en QuarkXPress. Su temática (voces y figuras que irrumpen frente al discurso dominante) enlaza directamente con `[^2]` (A. M. Fernández, *Política y Subjetividad*, Paidós, Buenos Aires, 2006, p. 249, sobre el «cuerpo que habla» / devenir palabra). **Acción confirmada:** restituir `dominante[^2].` y reportarlo en la entrega al autor para su validación.
-- [ ] **Omisión heredada 2 — Llamada `[^4]` sin definición al pie (`L95`, folio 467 de 2006):**
+- [x] **Omisión heredada 2 — Llamada `[^4]` sin definición al pie (`L95`, folio 467 de 2006):**
   * En `L95`: `No creemos, como Maffesoli[^4], que sea «la irrupción del bárbaro que inyecta sangre nueva a la sociedad contemporánea», decadente.` El pasaje viene discutiendo desde `L89` el *nomadismo* y los *vagabundeos iniciáticos*, obra registrada en `libro/30_bibliografia.md:L250` (*El nomadismo, vagabundeos iniciáticos*, Fondo de Cultura Económica, México, 2004). **Acción confirmada (Opción A):** añadir `[^4]: Cfr. M. Maffesoli, *El nomadismo. Vagabundeos iniciáticos*, Fondo de Cultura Económica, México, 2004.` (sin inventar página) y señalarlo en la entrega para que Juan Barreto confirme o precise el folio exacto.
-- [ ] **Cortes silábicos de QuarkXPress infiltrados en el cuerpo:**
+- [x] **Cortes silábicos de QuarkXPress infiltrados en el cuerpo:**
   * `L45`: `con-flictividad` → `conflictividad`.
   * `L87`: `super-ficiales` → `superficiales`.
   * `L103`: `sub-versiva` → `subversiva` (en `L101` ya aparece `subversivas` sin guion).
-- [ ] **Erratas léxicas, tildes y cursivas en cuerpo, epígrafes y notas:**
+- [x] **Erratas léxicas, tildes y cursivas en cuerpo, epígrafes y notas:**
   * `L13` (epígrafe de Deleuze): `unidades lingüísticos` → `unidades lingüísticas`.
   * `L19`: `-para el capital-` → `—para el capital—`.
   * `L31`: `puestas en escenas` → `puestas en escena`.
@@ -75,9 +75,10 @@
   * `L99`: `*La astucia, la doble vida, la ironía, la* burla y lo que Maffesoli llama *libertades instersticiales,*` → `*La astucia, la doble vida, la ironía, la burla* y lo que Maffesoli llama *libertades intersticiales*,`.
   * `L107` (nota `[^1]`, cita de Derrida): corregir erratas de transcripción (`del El Capital` → `de *El Capital*`, `Si, pero será` → `Sí, pero será`, `*(ein sehr vertracktes Dign)*` → `*(ein sehr vertracktes Ding)*`, `auf den resten Blick` → `auf den ersten Blick`, `valor uso` → `valor de uso`, comillas latinas `«»` y puntuación europea `J. Derrida, *Espectros de Marx*, Trotta, Barcelona, 2004, p. 136.`).
   * `L115` (nota `[^6]`): `tiemposmovimientos` → `tiempos-movimientos` y uniformar puntuación.
-- [ ] **Uniformidad general de comillas (Decisión 6):** `«»` en citas textuales (`«¡Por ahora!»` en `L67`, citas al pie) y `""` rectas para términos enfatizados o entrecomillados conceptuales.
+- [x] **Uniformidad general de comillas (Decisión 6):** `«»` en citas textuales (`«¡Por ahora!»` en `L67`, citas al pie) y `""` rectas para términos enfatizados o entrecomillados conceptuales.
 
 ---
 
 ## 5. Observaciones del autor (rondas de revisión)
-- [ ] *(Registra aquí las orientaciones del autor antes de aplicarlas al archivo en `libro/`.)*
+- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan completo —las 4 intervenciones de tejido híbrido (Sadin *poder-kairós* + Abuchaibe/Palantir; anclaje temporal de abril de 2002 / *agujero negro* / *alucinación negativa*; geopolítica híbrida de Minotti; cierre «conflicto de racionalidades» de Sadin y soberanía digital de Tullio), las 2 omisiones heredadas restituidas (`dominante[^2]` y `[^4]` Maffesoli), los cortes silábicos y erratas léxicas de 2006 y la uniformidad de comillas (Decisión 6)—. Validación `0` errores, PDF `dist/cap_24_parte5_ensayo_4.pdf` (17 págs., 4.714 → 6.231 pal., 5 → 11 notas) y reporte `dist/cambios_cap_24_parte5_ensayo_4.md`.
+- [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_24_parte5_ensayo_4.pdf` antes de la Fase 4 (renumerar IDs temporales `[^1b]`, `[^1c]`, `[^3b]`, `[^6b]`, `[^6c]` al cierre).
