@@ -23,7 +23,7 @@ Documentación técnica de las herramientas internas de validación, compilació
 | [`buscar_libro.py`](edicion/buscar_libro.py) | Búsqueda interna insensible a tildes sobre [`libro/`](../libro/), el Glosario (`--glosario`) y la Bibliografía (`--bibliografia`) con distribución de ocurrencias por capítulo. |
 | [`fichas.py`](edicion/fichas.py) | Módulo compartido del empaquetado de revisión: parsea las fichas espejo (`notas/capitulos/*.md`) en contexto/erratas/fuentes/pendientes (`- [ ]`/`- [x]`), calcula diferencias de texto legibles y convierte Markdown a PDF (`pandoc` + `xelatex`). |
 | [`sumario_modificaciones.py`](edicion/sumario_modificaciones.py) | Genera `dist/sumario_modificaciones.pdf` (+ fuente `.md`): totales de palabras, notas al pie y líneas contra `respaldo_v1.0/`, erratas y correcciones tipográficas (aproximadas, `~`) y fuentes fichadas/diálogos. |
-| [`resumen_cambios_autor.py`](edicion/resumen_cambios_autor.py) | Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo de autoría propia en `en_revision`, el contexto de la edición híbrida, erratas, texto nuevo y modificado (legible), fuentes y pendientes por aprobar. Asegura que existan los diffs `dist/cambios_cap_*.md` (los regenera si faltan). |
+| [`resumen_cambios_autor.py`](edicion/resumen_cambios_autor.py) | Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): **guía** por capítulo de autoría propia en `en_revision` con historial de cambios, erratas, remisión al documento de lectura (sin repetir el texto), fuentes y pendientes por aprobar. Asegura que existan los diffs internos `dist/cambios_cap_*.md` (los regenera si faltan). |
 
 ---
 

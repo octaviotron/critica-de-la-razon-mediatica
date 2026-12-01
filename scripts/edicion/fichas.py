@@ -3,7 +3,7 @@
 
 Agrupa utilidades usadas por `sumario_modificaciones.py` y `resumen_cambios_autor.py`:
 
-* Parseo de fichas espejo (`notas/capitulos/*.md`) → contexto, pendientes, erratas y fuentes.
+* Parseo de fichas espejo (`notas/capitulos/*.md`) → historial, pendientes, erratas y fuentes.
 * Clasificación de diferencias (inserciones / correcciones / eliminaciones) legible.
 * Conversión de Markdown a PDF vía `pandoc` + `xelatex`.
 
@@ -44,7 +44,7 @@ class FichaDatos:
 
     archivo: str
     secciones: Dict[str, List[str]]
-    contexto: str
+    historial: List[str]
     erratas: List[str]
     fuentes: List[str]
     pendientes: List[str]
@@ -97,7 +97,7 @@ def cargar_ficha(cap: CapituloRef) -> Optional[FichaDatos]:
             secciones[actual].append(ln)
 
     obs = _seccion(secciones, "observaciones del autor", "observaciones")
-    contexto = " ".join(_items_marcados(obs, hecho=True)).strip()
+    historial = _items_marcados(obs, hecho=True)
 
     err = _seccion(secciones, "erratas", "omisiones heredadas")
     erratas = _items_marcados(err, hecho=True)
@@ -115,7 +115,7 @@ def cargar_ficha(cap: CapituloRef) -> Optional[FichaDatos]:
     return FichaDatos(
         archivo=cap.archivo,
         secciones=secciones,
-        contexto=contexto,
+        historial=historial,
         erratas=erratas,
         fuentes=fuentes,
         pendientes=pendientes,
@@ -133,6 +133,21 @@ def a_plano(texto: str) -> str:
     t = re.sub(r"\*([^*]+)\*", r"\1", t)
     t = re.sub(r"^#+\s*", "", t)                       # encabezados
     return t.strip()
+
+
+# Referencia interna al reporte de diff (`dist/cambios_cap_*.md`), de uso exclusivo del
+# agente: se elimina de los entregables para el autor, que ya recibe el texto íntegro en
+# el documento de lectura (compendio).
+_PATRON_DIFF_INTERNO = re.compile(
+    r"\s+y\s+(?:reporte(?:\s+comparativo)?(?:\s+en)?|generado)\s+dist/cambios_cap_[A-Za-z0-9_-]+\.md"
+)
+
+
+def a_autor(texto: str) -> str:
+    """Limpia un texto para el autor: formato inline + sin referencias internas (diffs)."""
+    t = a_plano(texto)
+    t = _PATRON_DIFF_INTERNO.sub("", t)
+    return re.sub(r"\s{2,}", " ", t).strip()
 
 
 def bloques_diff(txt_base: str, txt_act: str) -> Tuple[List[List[str]], List[List[str]]]:

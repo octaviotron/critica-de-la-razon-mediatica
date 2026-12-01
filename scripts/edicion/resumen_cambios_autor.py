@@ -3,17 +3,18 @@
 """Genera el resumen unificado de cambios y pendientes por capítulo (Markdown + PDF).
 
 Para cada capítulo de autoría propia con `estado: en_revision` (es decir, con cambios
-pendientes de revisión del autor), emite en un **único** documento:
+pendientes de revisión del autor), emite en un **único** documento una **guía** —sin
+repetir el texto del libro, que ya viaja íntegro en el documento de lectura—:
 
-* Contexto de la edición híbrida (de la ficha espejo).
+* Historial de cambios (entradas fechadas de la ficha espejo).
 * Erratas y correcciones documentadas.
-* Texto nuevo incorporado (lectura legible, sin sintaxis de diff).
+* Remisión al documento de lectura (compendio) para el texto nuevo/modificado.
 * Fuentes incorporadas en diálogo.
 * Pendientes por aprobar.
 
 Antes de procesar cada capítulo se asegura de que exista su reporte de diff en
-`dist/cambios_cap_<archivo>.md`; si falta, lo regenera invocando la lógica de
-`reporte_cambios.py`.
+`dist/cambios_cap_<archivo>.md` (registro técnico interno del agente); si falta, lo
+regenera invocando la lógica de `reporte_cambios.py`.
 
 Salida: `dist/cambios_y_pendientes_autor.md` (fuente) y `.pdf`.
 """
@@ -52,18 +53,14 @@ def _asegurar_diff(cap: CapituloRef, out_dir: Path) -> Path:
     return destino
 
 
-def _bloque_a_cita(bloque) -> str:
-    """Convierte un bloque de líneas nuevas en cita Markdown legible."""
-    out = []
-    for ln in bloque:
-        t = F.a_plano(ln)
-        t = re.sub(r"^:\s*", "", t).strip()
-        if t and t != "---":
-            out.append("> " + t)
-    return "\n".join(out)
+def _nombre_compendio(manifiesto) -> str:
+    """Nombre del documento de lectura (compendio) de autoría propia, derivado de la versión."""
+    raw = manifiesto.obra.version
+    clean = raw if raw.startswith("v") else f"v{raw}"
+    return f"Critica_de_la_Razon_Mediatica_{clean}-propia.pdf"
 
 
-def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str) -> str:
+def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str, compendio: str) -> str:
     bloques_ins, _ = F.bloques_diff(txt_base, txt_act)
     ficha = F.cargar_ficha(cap)
 
@@ -79,34 +76,35 @@ def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str) -> str:
     )
     lineas.append("")
 
-    if ficha and ficha.contexto:
-        lineas.append("**Contexto:** " + F.a_plano(ficha.contexto))
+    if ficha and ficha.historial:
+        lineas.append("### Historial de cambios")
+        for h in ficha.historial:
+            lineas.append("- " + F.a_autor(h))
         lineas.append("")
 
     if ficha and ficha.erratas:
         lineas.append("### Erratas y correcciones")
         for e in ficha.erratas:
-            lineas.append("- " + F.a_plano(e))
+            lineas.append("- " + F.a_autor(e))
         lineas.append("")
 
-    if bloques_ins:
-        lineas.append("### Texto nuevo y modificado")
-        for blk in bloques_ins:
-            cita = _bloque_a_cita(blk)
-            if cita:
-                lineas.append(cita)
-                lineas.append("")
+    lineas.append("### Texto nuevo y modificado")
+    lineas.append(
+        f"Texto completo actualizado en el documento de lectura ({compendio}, cap. {cap.id}) "
+        f"· {len(bloques_ins)} bloque(s) nuevos/modificados."
+    )
+    lineas.append("")
 
     if ficha and ficha.fuentes:
         lineas.append("### Fuentes incorporadas en diálogo")
         for f in ficha.fuentes:
-            lineas.append("- " + F.a_plano(f))
+            lineas.append("- " + F.a_autor(f))
         lineas.append("")
 
     if ficha and ficha.pendientes:
         lineas.append("### Pendientes por aprobar")
         for p in ficha.pendientes:
-            lineas.append("- [ ] " + F.a_plano(p))
+            lineas.append("- [ ] " + F.a_autor(p))
         lineas.append("")
 
     return "\n".join(lineas)
@@ -118,6 +116,7 @@ def _construir_markdown(out_dir: Path) -> str:
     base_por_archivo = {c.archivo: c for c in m_base.capitulos}
 
     objetivos = [c for c in m_act.capitulos if c.autoria == "propia" and c.estado == "en_revision"]
+    compendio = _nombre_compendio(m_act)
 
     cuerpo = []
     for cap in objetivos:
@@ -125,7 +124,7 @@ def _construir_markdown(out_dir: Path) -> str:
         cb = base_por_archivo.get(cap.archivo)
         txt_base = cb.ruta.read_text(encoding="utf-8") if cb else ""
         _asegurar_diff(cap, out_dir)
-        cuerpo.append(_seccion_capitulo(cap, txt_base, txt_act))
+        cuerpo.append(_seccion_capitulo(cap, txt_base, txt_act, compendio))
 
     fecha = datetime.now().strftime("%Y-%m-%d")
     n = len(objetivos)
@@ -141,11 +140,10 @@ lang: es
 
 **Generado:** {fecha} · **Capítulos con cambios pendientes de revisión:** {n}
 
-Este documento reúne, en un único archivo, qué se modificó en cada capítulo y qué queda
-pendiente de tu aprobación. No necesitas releer el documento de lectura completo: aquí se
-destaca el **texto nuevo incorporado** y se listan las **erratas corregidas**, las **fuentes
-en diálogo** y los **pendientes por aprobar**. El detalle técnico línea por línea de cada
-capítulo queda en `dist/cambios_cap_*.md`.
+Este documento es una **guía** que no repite el texto del libro: reúne, por capítulo, el
+**historial de cambios**, las **erratas corregidas**, las **fuentes en diálogo** y los
+**pendientes por aprobar**. El texto completo y actualizado se lee en el documento de
+lectura ({compendio}), aquí referido en cada capítulo.
 
 ---
 

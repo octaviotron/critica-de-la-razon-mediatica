@@ -32,14 +32,14 @@ python3 -B scripts/edicion/sumario_modificaciones.py
 
 - Genera `dist/sumario_modificaciones.pdf` (+ fuente `.md`): palabras, notas al pie y líneas (contra `respaldo_v1.0/`), erratas y correcciones tipográficas (aproximadas, `~`), fuentes fichadas e incorporaciones en diálogo.
 
-## 3. Resumen unificado de cambios y pendientes
+## 3. Resumen unificado de cambios y pendientes (guía)
 
 ```bash
 python3 -B scripts/edicion/resumen_cambios_autor.py
 ```
 
-- Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo, **contexto** de la edición híbrida, **erratas corregidas**, **texto nuevo y modificado** (lectura legible, sin sintaxis de diff), **fuentes en diálogo** y **pendientes por aprobar**.
-- El script se asegura de que exista el reporte de diff `dist/cambios_cap_<archivo>.md` de cada capítulo; **si falta, lo regenera** con la lógica de `reporte_cambios.py`.
+- Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo, **historial de cambios** (entradas fechadas), **erratas corregidas**, **remisión al documento de lectura** para el texto nuevo/modificado (sin repetir el texto, que ya viaja íntegro en el compendio), **fuentes en diálogo** y **pendientes por aprobar**.
+- El script se asegura de que exista el reporte de diff interno `dist/cambios_cap_<archivo>.md` de cada capítulo (registro técnico del agente); **si falta, lo regenera** con la lógica de `reporte_cambios.py`.
 
 ## 4. Guardado adicional bajo pedido (`revision/`)
 
