@@ -46,7 +46,7 @@ Esto garantiza la estabilidad inestable, “el equilibrio” gravitacional del c
 
 Esta es la materia prima del dispositivo información-comunicación, en la era en la que la producción inmaterial desborda a la llamada producción material, la subsume y la contiene, sin liquidarla, manteniéndola como referente simbólico opaco, estimulándola de manera que siga siendo el referente imaginario del simulacro.
 
-Dos décadas después, aquella «materia oscura» que en los albores del siglo apenas podíamos nombrar por analogía ha encontrado una concreción técnica inesperada: la opacidad de los modelos algorítmicos que gobiernan la mediación contemporánea. Ya no hablamos en sentido figurado de un campo de fuerza invisible, sino de un espesor material —el de los trillones de parámetros numéricos que ordenan la información y la actualidad— cuya lógica interna ni siquiera sus propios creadores alcanzan a desentrañar: «Los modelos actuales de inteligencia artificial funcionan mediante trillones de parámetros numéricos cuya interacción exacta ni siquiera sus propios creadores comprenden del todo»[^matute]. Esta materia oscura algorítmica curva el campo de visibilidad social sin mostrarse a sí misma: succiona los rastros de la actividad humana y devuelve, a cambio, actualidad.
+Dos décadas después, aquella «materia oscura» que en los albores del siglo apenas podíamos nombrar por analogía ha encontrado una concreción técnica inesperada: la opacidad de los modelos algorítmicos que gobiernan la mediación contemporánea. Ya no hablamos en sentido figurado de un campo de fuerza invisible, sino de un espesor material —el de los miles de millones de parámetros numéricos que ordenan la información y la actualidad— cuya lógica interna ni siquiera sus propios creadores alcanzan a desentrañar. Esta materia oscura algorítmica curva el campo de visibilidad social sin mostrarse a sí misma: succiona los rastros de la actividad humana y devuelve, a cambio, actualidad.
 
 Conviene, sin embargo, no confundir la dirección de la amenaza. Buena parte de la reflexión contemporánea —la que Bostrom resume al advertir que «una catástrofe existencial» podría amenazarnos «como el resultado predeterminado de una explosión de inteligencia»[^bostrom]— desplaza el peligro hacia una superinteligencia por venir; pero la lógica que aquí describimos opera ya, en el presente, como producción de opacidad sobre los cuerpos. No hace falta aguardar a ningún dios algorítmico para padecer el gobierno de una gramática que nadie lee del todo.
 
@@ -103,8 +103,6 @@ Sin detenernos demasiado, todo ello reactualiza a lo político mediatizado, como
 [^5]: A. Gorelik, Adrián, *Miradas sobre Buenos Aires*, Siglo XXI, México, 2004.
 
 [^6]: M. Bisbal, *Pensar la cultura de los medios*, UCAB, Caracas, 1999. Este concepto captura sin pretenderlo, la idea de J. L. Borges, quien habla de la realidad como la última y más temida ficción.
-
-[^matute]: Ó. Reyes Matute, «Contrarreloj en Berkeley: en busca de la fórmula matemática para salvar a la humanidad de la IA», comentario inédito enviado por mensajería a Juan Barreto [VERIFICAR MATERIAL PUBLICADO CITABLE].
 
 [^bostrom]: N. Bostrom, *Superinteligencia. Caminos, peligros, estrategias*, Teell Editorial, Zaragoza, 2016, p. 127.
 
