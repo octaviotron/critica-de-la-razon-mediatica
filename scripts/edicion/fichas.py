@@ -143,11 +143,28 @@ _PATRON_DIFF_INTERNO = re.compile(
 )
 
 
+def _limpiar_puntuacion(t: str) -> str:
+    """Elimina los artefactos de puntuación que dejan las llamadas a nota retiradas.
+
+    Al quitar `[^id]` de las descripciones de las fichas quedan restos como ` :`,
+    `( )`, cadenas de comas vacías o `— :`. Estas reglas los sanean sin tocar
+    la puntuación legítima del texto.
+    """
+    t = re.sub(r"\s*—\s*:\s*", " — ", t)              # "— :" huérfano tras raya
+    t = re.sub(r"(?:,\s*)+,", ",", t)                 # ", , ," → ","
+    t = re.sub(r",\s*y(?=\s*[,.;:)])", "", t)         # ", y" huérfano (lista vaciada)
+    t = re.sub(r"[:;,]\s*([.;:)])", r"\1", t)         # ":"/";"/"," antes de puntuación
+    t = re.sub(r"\(\s*[y,;:]*\s*\)", "", t)           # paréntesis vaciados ( ), (y), (,)
+    t = re.sub(r"\(\s+", "(", t)                      # espacio tras apertura de paréntesis
+    t = re.sub(r"\s+([,.;:!?)])", r"\1", t)           # espacio antes de puntuación
+    return re.sub(r"\s{2,}", " ", t).strip()
+
+
 def a_autor(texto: str) -> str:
     """Limpia un texto para el autor: formato inline + sin referencias internas (diffs)."""
     t = a_plano(texto)
     t = _PATRON_DIFF_INTERNO.sub("", t)
-    return re.sub(r"\s{2,}", " ", t).strip()
+    return _limpiar_puntuacion(t)
 
 
 def bloques_diff(txt_base: str, txt_act: str) -> Tuple[List[List[str]], List[List[str]]]:
