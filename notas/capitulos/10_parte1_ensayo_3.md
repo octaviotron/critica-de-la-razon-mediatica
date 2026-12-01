@@ -47,7 +47,7 @@ Recorrido teórico extenso (~17,000 palabras, 75 notas) por las tradiciones de l
 ## Pendientes de verificación y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales por renumerar al cierre:** `[^olmedo]`, `[^han]`, `[^varoufakis]`, `[^reyes]`.
 - [ ] **Nombres dudosos de 2006 (tarea para el autor — ver sección «Pendientes de nombres»):** `Gurvitch`, `Murdok`, `Félix Paul Lazarsfeld`.
-- [ ] **Han (*Infocracia*):** editorial/ciudad ya verificada (**Taurus, Madrid, 2022**); queda actualizar la ficha `han_unlp_infocracia.md` que aún porta `[VERIFICAR EDITORIAL/CIUDAD]`.
+- [x] **Han (*Infocracia*):** editorial/ciudad verificada (**Taurus, Madrid, 2022**). Actualizados `catalogo.yaml` (editorial, ciudad y cita europea) y la cita en `07_preambulo.md`; la ficha `han_unlp_infocracia.md` ya portaba la cita correcta.
 - [ ] **Varoufakis:** nota `[^varoufakis]` sin página (tesis de libro, no cita literal verificada); si el autor lo pide, añadir página de la edición Ariel 2024.
 
 ## Observaciones del autor (rondas de revisión)
