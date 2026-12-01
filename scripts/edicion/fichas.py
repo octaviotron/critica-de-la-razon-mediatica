@@ -210,6 +210,36 @@ def lineas_cambiadas(txt_base: str, txt_act: str) -> Tuple[int, int]:
 
 # --- Conversión a PDF --------------------------------------------------------
 
+# Fuentes preferidas para los entregables de lectura del autor, en orden de preferencia:
+# se elige la primera que esté instalada (vía fontconfig). Son tipografías de trazo firme
+# y legible, frente a la delgadez de Latin Modern que cansa la vista.
+_FUENTES_LECTURA = (
+    "Charis SIL",        # serif diseñada para legibilidad (similar a Charter)
+    "Bitstream Charter", # serif robusta, legible a cuerpo pequeño
+    "Liberation Serif",  # serif (Times), trazos más firmes que Latin Modern
+    "Caladea",           # serif (Cambria)
+    "Carlito",           # sans (Calibri)
+    "DejaVu Serif",
+    "Lato",
+    "DejaVu Sans",
+)
+
+
+def _fuente_lectura() -> Optional[str]:
+    """Devuelve la primera fuente legible disponible, o `None` si no hay ninguna."""
+    try:
+        out = subprocess.run(
+            ["fc-list", ":", "family"], capture_output=True, text=True, check=True
+        ).stdout
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        return None
+    familias = {ln.strip() for ln in out.splitlines()}
+    for nombre in _FUENTES_LECTURA:
+        if nombre in familias:
+            return nombre
+    return None
+
+
 def md_a_pdf(texto_md: str, ruta_pdf: Path) -> Path:
     """Convierte un Markdown a PDF vía `pandoc` + `xelatex` (o `pdflatex`)."""
     pandoc = shutil.which("pandoc")
@@ -238,6 +268,10 @@ def md_a_pdf(texto_md: str, ruta_pdf: Path) -> Path:
             "-V",
             "lang=es",
         ]
+        if engine == "xelatex":
+            fuente = _fuente_lectura()
+            if fuente:
+                cmd += ["-V", f"mainfont:{fuente}"]
         subprocess.run(cmd, check=True, capture_output=True, text=True)
     finally:
         tmp.unlink(missing_ok=True)
