@@ -23,14 +23,14 @@
 
 ### Fase B — Diálogos de actualización (2)
 8. **«Los fantasmas del sentido» → hauntología** (tras L151, Castoriadis): los fantasmas como *noemas* se vuelven hoy los «futuros cancelados» que rondan el presente. Con **M. Fisher** (*Realismo capitalista*, vía reseña Arroyo): «la anulación del largo plazo se extiende tanto hacia atrás, como hacia delante en el tiempo» (pp. 94-95), nota `[^fisher]`.
-9. **«Una aproximación a la opacidad» → caja negra algorítmica** (tras L171): la opacidad que la hermenéutica reivindica se duplica hoy en la opacidad de la «caja negra» algorítmica, cuyo funcionamiento interno ni sus creadores comprenden. Descriptivo (voz del autor), sin cita fabricada — pendiente decidir si se cita a **Reyes Matute** (fuente bloqueada por validar).
+9. **«Una aproximación a la opacidad» → caja negra algorítmica** (tras L171): la opacidad que la hermenéutica reivindica se duplica hoy en la opacidad de la «caja negra» algorítmica, cuyo funcionamiento interno ni sus creadores comprenden. Descriptivo (voz del autor), sin cita fabricada.
 
 ### Fase C — Validación y entrega
 10. Auto-revisión de voz, `validar_libro.py --capitulo 15` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
 - [x] El motivo central de «los fantasmas del sentido» y la referencia a Derrida abren un puente natural con la *hauntología* de **Mark Fisher**: los futuros cancelados que siguen rondando el lenguaje. → **Hecho:** diálogo con **M. Fisher** (*Realismo capitalista*, «anulación del largo plazo», pp. 94-95, vía reseña Arroyo), nota `[^fisher]` (se usó *Realismo capitalista*, no *Los fantasmas de mi vida*, por no estar en `externos/`).
-- [x] En *Una aproximación a la opacidad*: contrastar la opacidad del sentido con la opacidad de la «caja negra» algorítmica. → **Hecho (descriptivo, sin cita):** diálogo en voz del autor sobre la caja negra algorítmica (pendiente decidir cita a **Reyes Matute**, fuente bloqueada por validar).
+- [x] En *Una aproximación a la opacidad*: contrastar la opacidad del sentido con la opacidad de la «caja negra» algorítmica. → **Hecho (descriptivo, sin cita):** diálogo en voz del autor sobre la caja negra algorítmica.
 - [ ] Evaluar un apunte breve con **Slavoj Žižek** sobre la brecha irreductible entre signo y Real. → **Descartado** por densidad (Žižek ya usado en `14`); se priorizaron Fisher + opacidad algorítmica.
 
 ## Erratas y detalles técnicos heredados de 2006
@@ -42,11 +42,11 @@
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **M. Fisher** — `[^fisher]`: *Realismo capitalista*, «la anulación del largo plazo se extiende tanto hacia atrás, como hacia delante en el tiempo» (pp. 94-95, vía reseña N. Arroyo, *Teknokultura*).
-- [ ] *(Segundo diálogo — «caja negra algorítmica» — redactado en voz del autor sin cita; pendiente decidir si se cita a **Reyes Matute** una vez validado su material publicable.)*
+- [ ] *(Segundo diálogo — «caja negra algorítmica» — redactado en voz del autor sin cita; fuente Matute → **Descartada** por indicación del autor, 2026-12-01.)*
 
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
 - [ ] **ID temporal por renumerar al cierre:** `[^fisher]`.
-- [ ] **Reyes Matute (`[^matute]`):** fuente bloqueada (comentario por mensajería, sin publicación citable confirmada — igual que en `09`). Decidir si el diálogo «caja negra algorítmica» se cita a Matute o queda en voz del autor.
+- [ ] **Reyes Matute (`[^matute]`):** → **Descartada** por indicación de Juan Barreto (2026-12-01): el texto fue «solo una sugerencia, por si te parecía válido e interesante». El diálogo «caja negra algorítmica» queda en voz del autor, sin cita.
 - [ ] **Fisher:** confirmar que la cita «anulación del largo plazo» corresponde a pp. 94-95 de *Realismo capitalista* (verificada vía reseña Arroyo, *Teknokultura* 17(2), 2020).
 
 ## Observaciones del autor (rondas de revisión)

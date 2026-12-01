@@ -51,4 +51,8 @@ Registro exclusivo de **cambios sustantivos sobre la obra** (estructura, conteni
 
 *(Registrar aquí las erratas sistemáticas saneadas, la resolución de las 7 omisiones de notas al pie de la edición impresa de 2006, los nuevos términos del Glosario y la ampliación bibliográfica.)*
 
-* *(Pendiente de aplicación progresiva por capítulo y consolidación al cierre editorial.)*
+### [A-01] Retirada de la fuente no publicable de Óscar Reyes Matute (cap. 09)
+
+* **Alcance:** [`libro/09_parte1_ensayo_2.md`](../libro/09_parte1_ensayo_2.md) — retirada de la cita y la nota `[^matute]`.
+* **Motivo:** El texto de Óscar Reyes Matute («Contrarreloj en Berkeley…», `externos/matute.txt`) era un comentario inédito enviado por mensajería, no una publicación formal. Juan Barreto confirmó (2026-12-01) que fue «solo una sugerencia, por si te parecía válido e interesante», por lo que citarlo como fuente bibliográfica era un error.
+* **Cambio realizado:** se eliminó la cita directa y la nota `[^matute]`; la idea de opacidad algorítmica se conserva como prosa propia sin atribución (con ajuste numérico «trillones» → «miles de millones de parámetros»). La fuente queda marcada `descartado` en `notas/fuentes/catalogo.yaml` y `notas/fuentes/matute.md`.

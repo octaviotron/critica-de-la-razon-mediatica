@@ -370,14 +370,12 @@ fuentes:
   - opacidad_algoritmica
   - caja_negra
   - control_tecnologico
-  capitulos_destino:
-  - '07'
-  - 09
-  - '15'
-  estado: fichado
+  capitulos_destino: []
+  estado: descartado
   ficha: notas/fuentes/matute.md
   notas: Crónica divulgativa basada en reportaje de Eli Saslow (The New York Times) sobre el Alignment Research
-    Center (ARC, Paul Christiano, Mike Winer) y la opacidad de los modelos actuales.
+    Center (ARC, Paul Christiano, Mike Winer) y la opacidad de los modelos actuales. Descartada como fuente citable
+    (2026-12-01): el autor confirmó que el texto fue solo una sugerencia por mensajería, sin material publicado citable.
 - id: unesco_guia_para_ia_generativa
   archivo: unesco guia para IA generativa.pdf
   formato: pdf
