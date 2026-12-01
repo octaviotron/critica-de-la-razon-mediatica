@@ -40,7 +40,7 @@
 - [ ] En el **punto 40** (cierre sobre la asimetría mediática y la «subjetividad múltiple»): profundizar cómo la asimetría se vuelve hoy radicalmente algorítmica y qué significa producir subjetividad múltiple frente a las plataformas antes de entrar en la Quinta Parte (`21`).
 
 ## Erratas y detalles técnicos heredados de 2006
-- [x] Reconstruir el formato de los 40 puntos numerados, corregir el corte `desplaza-mientos` del punto 1, unificar el encabezado y trasladar las notas `[^1]`, `[^2]`, `[^4]` y `[^5]` desde bloques `>` a definiciones Markdown al pie.
+- [x] Reconstruir el formato de los 40 puntos numerados, corregir el corte `desplaza-mientos` del punto 1, unificar el encabezado y trasladar cuatro notas desde bloques `>` a definiciones Markdown al pie.
 - [ ] Verificar con el autor la referencia bibliográfica faltante de la nota **`[^3]`** (punto 34): se añadió un marcador de referencia omitida en 2006 (`[^3]: [Referencia bibliográfica omitida…]`); **por completar con el autor**.
 - [x] Revisar y confirmar erratas menores: Punto 21 `ellos la extensión` → `la extensión`; Punto 30 `Lippman` → `Lippmann`; Punto 35 `Durkeim` → `Durkheim`; Notas `[^1]`/`[^4]` `Gumis` → `Gomis`; Nota `[^5]` `Foweler` → `Fowler`.
 - [x] **Encabezado unificado:** `# Ensayo IV: Entonces lo mediático: Manual para ver TV`.
@@ -56,5 +56,5 @@
 - [ ] **Sadin:** cita `p. 58 [PDF]` — confirmar folio impreso.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; marcador de nota `[^3]`; erratas (punto 21, `Lippmann`, `Durkheim`, `Gomis`, `Fowler`); adenda espejo «Manual mínimo para habitar pantallas, redes y algoritmos» (tesis 41–52, notas `[^olmedo]` y `[^sadin]`). Validación `0` errores, PDF `dist/cap_20_parte4_ensayo_4.pdf` y reporte `dist/cambios_cap_20_parte4_ensayo_4.md`.
+- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; marcador de nota `[^3]`; erratas (punto 21, `Lippmann`, `Durkheim`, `Gomis`, `Fowler`); adenda espejo «Manual mínimo para habitar pantallas, redes y algoritmos» (tesis 41–52, dos notas: Olmedo Neri y Sadin). Validación `0` errores, PDF `dist/cap_20_parte4_ensayo_4.pdf` y reporte `dist/cambios_cap_20_parte4_ensayo_4.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_20_parte4_ensayo_4.pdf` antes de la Fase 4.

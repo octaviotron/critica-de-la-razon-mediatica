@@ -32,7 +32,7 @@
 - [x] Profundizar cómo el «poder oblicuo y metafórico» opera hoy mediante tendencias, etiquetas (*hashtags*) y encuadres virales.
 
 ## Erratas y detalles técnicos heredados de 2006
-- [x] Corregir advertencias de notas al pie de conversión: separadas `[^16]:`, `[^17]:`, `[^18]:` y `[^20]:` (antes pegadas en `[^15]:` y `[^19]:`) y restauradas las llamadas `[^7]` y `[^8]`.
+- [x] Corregir advertencias de notas al pie de conversión: separadas cuatro definiciones al pie (antes pegadas a las anteriores) y restauradas dos llamadas en el cuerpo.
 - [x] Unificar el encabezado partido `# II ¿UNA` / `## TEORÍA LINGÜÍSTICA` / `# DEL VALOR?`.
 - [x] Epígrafe de Borges: atribución fuera del bloque itálico (`…de la niñez. J. L. Borges .*` → `…de la niñez.*` + `> — J. L. Borges.`).
 - [x] Hiphen roto `García- Canclini` → `García-Canclini`; palabra partida `con-ducido` → `conducido`.

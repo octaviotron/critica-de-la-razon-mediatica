@@ -33,7 +33,7 @@
 - [x] Limpiar el encabezado roto de QuarkXPress (`## LA TELA ARÁCNIDA AL HILO DEL CUERPO POTENCIA` / `### -`) → `# Ensayo III: El final de la mosca: la tela arácnida al hilo del cuerpo-potencia`.
 - [x] **Reconstruir la llamada de la nota `[^3]`** (T. Negri y F. Guattari, *Las Verdades Nómadas*), omisión confirmada del impreso: `subjetividades3` → `subjetividades[^3]` (L29). **Confirmar colocación con el autor.**
 - [x] Comillas angulares simples `‹›` → `«»` (L169); punto final en notas sin cierre (`[^4]`, `[^11]`).
-- [x] **Erratas adicionales detectadas:** `lo discursos` → `los discursos`; `estratrificación` → `estratificación`; `A. M. Fernández.` → `A. M. Fernández,` (`[^2]`); `*Op. cit.* Pp.` → `*Op. cit.,* pp.` (`[^6]`); `*Op. cit.* p. 69` → `*Op. cit.,* p. 69.` (`[^4]`).
+- [x] **Erratas adicionales detectadas:** `lo discursos` → `los discursos`; `estratrificación` → `estratificación`; `A. M. Fernández.` → `A. M. Fernández,`; `*Op. cit.* Pp.` → `*Op. cit.,* pp.`; `*Op. cit.* p. 69` → `*Op. cit.,* p. 69.`
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **É. Sadin** — `[^sadin]`: *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, pp. 58-59 [PDF] [trad. propia] («capitalismo de la fijación de los cuerpos», «primer marco de la percepción humana»).

@@ -25,7 +25,7 @@ Gran ensayo introductorio del autor (*Profecías y realidades tecnológicas*, *L
 - [x] Corregir advertencias de notas al pie de conversión: separada `[^25]:` (antes pegada en `[^24]:`) y restaurada la llamada `[^22]` en `*El gusto*[^22],`.
 - [x] Resolver el encabezado de apertura partido unificándolo en `# Un intento para hacerse cargo de la massmediática. A modo de preámbulo` (`L1`) para que `generar_indice.py` lo recoja limpio.
 - [x] Corregir espacio antes de coma y cierre de cursiva en la cita de Spinoza (`L337`) y añadir punto final a las notas sin puntuación de cierre (`[^13]` en `L367`, `[^18]` en `L377`).
-- [x] Unificar al paso formato europeo de notas (`Ibíd.` en `[^20]` y `[^25]`) y erratas tipográficas puntuales (`Silicon Valley` `L43`, `Princeton` `L83`, `Schopenhauer` `L101`, `weberiana-frankfurtiana` `L155`).
+- [x] Unificar al paso formato europeo de notas (`Ibíd.` en dos notas) y erratas tipográficas puntuales (`Silicon Valley` `L43`, `Princeton` `L83`, `Schopenhauer` `L101`, `weberiana-frankfurtiana` `L155`).
 
 ## Pendientes de verificación bibliográfica y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales de notas al pie por renumerar al cierre (`L409–421`):** `[^5b]`, `[^5c]`, `[^10b]`, `[^11b]`, `[^20b]`, `[^20c]` y `[^20d]`.

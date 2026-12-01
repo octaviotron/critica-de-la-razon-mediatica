@@ -35,7 +35,7 @@
 - [x] Corregir advertencias de notas al pie de conversión: extraída `[^8]:` (antes incrustada en el cuerpo) a su posición al pie y separada `[^25]:` (antes pegada en `[^24]:`).
 - [x] Revisar comillas angulares simples (`‹›`) en la nota `[^6]` (L145) → reconstruido el fragmento (`"una pura construcción discursiva", "un mito"`) y corregido `un mera`→`una mera`, `un pura`→`una pura`.
 - [x] **Uniformar:** `Ibid` → `Ibíd` (8 notas); `Op. cit,`/`*Op. cit.* p. 85` → `Op. cit.,*`.
-- [x] **Otras erratas corregidas:** `Garagalza.` → `Garagalza,` (`[^2]`, `[^3]`, `[^7]`); `H.G. Gadamer.` → `H. G. Gadamer,` (`[^24]`); `Antrhopos` → `Anthropos` (`[^1]`); epígrafe de apertura (`G. Deleuze .*` fuera del itálico); `con-figurada` → `configurada`; `*generati - vo*` → `*generativo*`; `no pude existir` → `no puede existir`; `*dasein*` → `*Dasein*`.
+- [x] **Otras erratas corregidas:** `Garagalza.` → `Garagalza,`; `H.G. Gadamer.` → `H. G. Gadamer,`; `Antrhopos` → `Anthropos`; epígrafe de apertura (`G. Deleuze .*` fuera del itálico); `con-figurada` → `configurada`; `*generati - vo*` → `*generativo*`; `no pude existir` → `no puede existir`; `*dasein*` → `*Dasein*`.
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **J. L. Meza-Rueda y C. A. López-Saavedra** — `[^dataismo]`: «El dataísmo: ¿una nueva religión?», *Revista Siwo*, Vol. 19, N.º 1, Heredia, 2026, p. 6 («el universo consiste en flujos de datos…»).

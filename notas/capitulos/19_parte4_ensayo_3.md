@@ -32,7 +32,7 @@
 - [ ] En *La superabundancia del signo mediático*: dialogar con **Byung-Chul Han** (*Infocracia*, scroll infinito). → **Descartado** (Han ya usado en `17`).
 
 ## Erratas y detalles técnicos heredados de 2006
-- [x] Separar `[^13]:`, `[^14]:`, `[^16]:`, `[^22]:` y `[^23]:` (antes pegadas al final de `[^12]:`, `[^15]:` y `[^21]:`).
+- [x] Separar cinco definiciones al pie (antes pegadas al final de las anteriores).
 - [x] Unificar el encabezado partido → `# Ensayo III: TV: ¿Dispositivo o aparato?`; y punto final en `[^20]` (*La transparencia del mal*, `p. 62.`).
 - [x] **Uniformar:** `Ibid` → `Ibíd` (13 notas); `[^14]` `*Ibid,*` → `*Ibíd.,*`.
 - [x] **Typos de cuerpo:** `distino` → `distinto`; `plano e consistencia` → `plano de consistencia`; `pre-cedido` → `precedido`; `del la lógica` → `de la lógica`; `Lo medios` → `Los medios`.

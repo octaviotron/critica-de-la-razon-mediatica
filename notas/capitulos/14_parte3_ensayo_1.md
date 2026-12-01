@@ -40,7 +40,7 @@ Apertura de la Tercera Parte (*Caminos de la semiótica*; epígrafes de Ludovico
 - [x] Corregir advertencias de notas al pie de conversión: restaurada la llamada `[^14]` y verificada la llamada `[^4]:` existente en el texto.
 - [x] Añadir punto final a `[^29]` (`pp. 73-74.`).
 - [ ] Completar con el autor la nota `[^6]` (L195), que termina truncada en coma sin lugar ni año (`Fondo de Cultura Económica,`).
-- [x] Revisar comillas angulares simples (`‹›`) en las notas `[^10]` y `[^13]` → sustituidas por `""` (citas internas).
+- [x] Revisar comillas angulares simples (`‹›`) en dos notas → sustituidas por `""` (citas internas).
 - [x] **Otras erratas localizadas y corregidas:** `plesocráticos` → `presocráticos`; `con-notaciones` → `connotaciones`; `conlleva.,` → `conlleva,`; `pre-ceden` → `preceden`; `Pierce` → `Peirce` (L55, L71, nota `[^26]`); `*habitus*[^32]*,*` → `*habitus*[^32],`; epígrafe de Barthes (atribución fuera del bloque itálico); fragmento suelto `México, 1983, p. 70 y ss.` eliminado (L47).
 
 ## Autores, citas o frases adicionales por incluir

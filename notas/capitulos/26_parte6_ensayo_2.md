@@ -33,7 +33,7 @@
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Unificar el encabezado partido `# II DE LA REVUELTA A` / `## LA REINVENCIÓN DEL PUEBLO` → `# Ensayo II: De la revuelta a la reinvención del pueblo`.
 - [x] `Buneos Aires` → `Buenos Aires` (nota `[^2]`) + punto final en notas sin puntuación de cierre (`[^1]`, `[^2]`, `[^19]`, `[^25]`).
-- [x] **Erratas adicionales detectadas:** `inestabiidad` → `inestabilidad`; `autoconciente` → `autoconsciente`; `por si misma` → `por sí misma` (cita de Lenin); `*Op. cit,*` → `*Op. cit.,*` (`[^1]`); `Fondo de Cultura, Económica` → `Fondo de Cultura Económica` (`[^2]`); `Ibid` → `Ibíd` (6 notas) y espaciado `p.153` → `p. 153`, `pp.170-171` → `pp. 170-171`.
+- [x] **Erratas adicionales detectadas:** `inestabiidad` → `inestabilidad`; `autoconciente` → `autoconsciente`; `por si misma` → `por sí misma` (cita de Lenin); `*Op. cit,*` → `*Op. cit.,*`; `Fondo de Cultura, Económica` → `Fondo de Cultura Económica`; `Ibid` → `Ibíd` (6 notas) y espaciado `p.153` → `p. 153`, `pp.170-171` → `pp. 170-171`.
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **Mark Fisher** — `[^fisher]`: *Realismo Capitalista* (Caja Negra, Buenos Aires, 2018, p. 38), vía reseña de N. Arroyo, *Teknokultura*, 2020.

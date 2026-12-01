@@ -33,7 +33,7 @@ Apertura de la Segunda Parte (*Campos híbridos y lecturas transversales*; epíg
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Separar `[^7]:` (antes pegada al final de `[^6]:`).
-- [x] Revisar omisiones reales del impreso de 2006: definiciones `[^15]:` y `[^19]:` sin llamada en el cuerpo (y salto del número `17` en la numeración original).
+- [x] Revisar omisiones reales del impreso de 2006: dos definiciones al pie sin llamada en el cuerpo (y salto del número 17 en la numeración original).
 - [x] Unificar el encabezado partido `# I CAMPOS HÍBRIDOS` / `## Y LECTURAS TRANSVERSALES`.
 - [x] Revisar comillas angulares simples (`‹›`) en línea 51 y añadir punto final a la nota `[^20]` (L119).
 
