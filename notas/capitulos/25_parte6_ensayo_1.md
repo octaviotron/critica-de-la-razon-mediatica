@@ -51,3 +51,7 @@ Apertura de la Sexta Parte (*Subjetividad y política: del consenso a la volunta
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezados unificados (`# Sexta Parte: …` + `# Ensayo I: …`); erratas de cuerpo y punto final en `[^4]`; diálogos «realismo capitalista» (Fisher, `[^fisher]`), «fin de la acción comunicativa / infocracia» (Han, `[^han]`) y «mundo administrado / tecnocracia» (Orovitz Sanmartino, `[^orovitz]`). Validación `0` errores, PDF `dist/cap_25_parte6_ensayo_1.pdf` (19 págs., 6.542 → 7.072 pal., 13 → 16 notas) y reporte `dist/cambios_cap_25_parte6_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_25_parte6_ensayo_1.pdf` antes de la Fase 4.
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo).

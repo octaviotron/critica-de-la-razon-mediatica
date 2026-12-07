@@ -52,3 +52,7 @@ Apertura de la Cuarta Parte (*Massmediática y construcción de subjetividad*; e
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Virilio (asterisco impar + `Merleau-Ponty`); subtítulo `Massmediática`; llamada `[^28]` restaurada; `‹›` → `""`; cursivas desplazadas (`cultur*a*`, `E*n torno`); diálogos «biopoder → psicopolítica» (Han, `[^han]`) y «hackeo algorítmico de la subjetividad» (Harari, `[^harari]`). Validación `0` errores, PDF `dist/cap_17_parte4_ensayo_1.pdf` (20 págs., 7.605 → 7.916 pal., 28 → 30 notas) y reporte `dist/cambios_cap_17_parte4_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_17_parte4_ensayo_1.pdf` antes de la Fase 4.
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Crawford — *Atlas de inteligencia artificial* (2021); Pasquinelli — *The Eye of the Master* (2023); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Mazzarella — *Critica della ragione digitale* [VERIFICAR].

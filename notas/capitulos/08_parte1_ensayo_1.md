@@ -36,3 +36,7 @@ Apertura de la Primera Parte (*Crisis de la teoría del valor y nuevo dispositiv
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-28 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan completo de 7 puntos (incluyendo restitución confirmada del título y editorial de Wallerstein en `[^9]`), validación sin errores, compilación de `dist/cap_08_parte1_ensayo_1.pdf` y reporte `dist/cambios_cap_08_parte1_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_08_parte1_ensayo_1.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Zuboff — *La era del capitalismo de la vigilancia* (2019); Crawford — *Atlas de inteligencia artificial* (2021); Pasquinelli — *The Eye of the Master* (2023); Stiegler — *La sociedad automática* (2016); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Srnicek — *Capitalismo de plataformas* (2016/2017); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Wark — *El capital ha muerto: ¿es esto algo peor?* (clase vectorialista); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Zafra — *El entusiasmo* (2017); Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo).

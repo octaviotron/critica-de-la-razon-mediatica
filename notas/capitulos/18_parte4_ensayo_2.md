@@ -54,3 +54,7 @@
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; `Katerine`→`Katherine`; comillas desbalanceadas (L11, L63); comilla suelta en Gramsci (L41); asteriscos (`incorpora*l`, `*videopensa*r`, `L*a máquina`); `Ibid`→`Ibíd`; puntos finales (`[^3]`, `[^10]`, `[^11]`); diálogos «gran Otro → instancia automatizada» (Žižek, descriptivo) y «subjetividad massmediática → sociedad fantasma» (Sadin, `[^sadin]`). Validación `0` errores, PDF `dist/cap_18_parte4_ensayo_2.pdf` (17 págs., 6.175 → 6.426 pal., 20 → 21 notas) y reporte `dist/cambios_cap_18_parte4_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_18_parte4_ensayo_2.pdf` antes de la Fase 4.
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Mazzarella — *Critica della ragione digitale* [VERIFICAR].

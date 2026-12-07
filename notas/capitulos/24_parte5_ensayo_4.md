@@ -82,3 +82,7 @@
 ## 5. Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan completo —las 4 intervenciones de tejido híbrido (Sadin *poder-kairós* + Abuchaibe/Palantir; anclaje temporal de abril de 2002 / *agujero negro* / *alucinación negativa*; geopolítica híbrida de Minotti; cierre «conflicto de racionalidades» de Sadin y soberanía digital de Tullio), las 2 omisiones heredadas restituidas (`dominante[^2]` y `[^4]` Maffesoli), los cortes silábicos y erratas léxicas de 2006 y la uniformidad de comillas (Decisión 6)—. Validación `0` errores, PDF `dist/cap_24_parte5_ensayo_4.pdf` (17 págs., 4.714 → 6.231 pal., 5 → 11 notas) y reporte `dist/cambios_cap_24_parte5_ensayo_4.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_24_parte5_ensayo_4.pdf` antes de la Fase 4 (renumerar IDs temporales `[^1b]`, `[^1c]`, `[^3b]`, `[^6b]`, `[^6c]` al cierre).
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Zuboff — *La era del capitalismo de la vigilancia* (2019); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Zafra — *El entusiasmo* (2017); Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).

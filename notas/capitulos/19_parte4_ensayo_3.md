@@ -50,3 +50,7 @@
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; `[^20]` con punto final; `Ibid`→`Ibíd`; typos (`distino`, `e consistencia`, `pre-cedido`, `del la`, `Lo medios`); itálica de `[^39]`; diálogos «relevo TV → plataformas» (Olmedo Neri, `[^olmedo]`) y «pantalla → renta de la nube» (Varoufakis, `[^varoufakis]`). Validación `0` errores, PDF `dist/cap_19_parte4_ensayo_3.pdf` (25 págs., 9.868 → 10.188 pal., 42 → 44 notas) y reporte `dist/cambios_cap_19_parte4_ensayo_3.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_19_parte4_ensayo_3.pdf` antes de la Fase 4.
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Zuboff — *La era del capitalismo de la vigilancia* (2019); Crawford — *Atlas de inteligencia artificial* (2021); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Srnicek — *Capitalismo de plataformas* (2016/2017); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).

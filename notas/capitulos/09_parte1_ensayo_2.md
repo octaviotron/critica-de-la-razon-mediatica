@@ -48,3 +48,7 @@ Ensayo breve de fuerte carga metafórica (*Un ejercicio sobre materia oscura y a
 - [x] **2026-12-01 — Retirada de la fuente Matute (`[^matute]`):** El autor confirmó que el texto de Ó. Reyes Matute fue «solo una sugerencia, por si te parecía válido e interesante»; citarlo como fuente era un error. Se retiró la cita y la nota, conservando la idea de opacidad como prosa propia (con ajuste «trillones» → «miles de millones de parámetros»); fuente marcada como descartada en catálogo y ficha.
 - [x] **2026-12-01 — Poda de densidad metafórica (Bloque B):** Aligerados dos apilamientos sobre el mismo objeto conservando la metáfora dominante — (1) «redes de cuerdas de nubes espesas» → «redes espesas» (mezcla cuerda/nube); (2) supresión del «magma en el centro de la tierra» (imagen geológica única que no retorna), quedando «materia oscura del éter». La señalización interna del capítulo ya era adecuada (transiciones en cada giro: astrofísica → *gel* → algoritmos → bioquímica → viralidad → aplicación), sin párrafos de 400–600 palabras que fragmentar.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_09_parte1_ensayo_2.pdf` antes de la Fase 4 (cierre editorial del capítulo).
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Crawford — *Atlas de inteligencia artificial* (2021).

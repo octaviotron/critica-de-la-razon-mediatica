@@ -74,3 +74,7 @@
 ## 5. Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan confirmado de 7 puntos con protagonismo conceptual de Byung-Chul Han (*Infocracia* y *Psicopolítica*) en diálogo con Adela Cortina, Yuval Noah Harari y UNESCO, junto con los tres ajustes textuales de 2006 (`cede el paso a la metaestabilidad`, concordancias en `L105`/`L113` y elipsis `[...]` en `[^21]`). Validado sin errores ni alertas (`6,980` palabras, `26` notas al pie), compilado en `dist/cap_22_parte5_ensayo_2.pdf` (`18` págs.) y generado `dist/cambios_cap_22_parte5_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_22_parte5_ensayo_2.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Zuboff — *La era del capitalismo de la vigilancia* (2019); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Srnicek — *Capitalismo de plataformas* (2016/2017); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Wark — *El capital ha muerto: ¿es esto algo peor?* (clase vectorialista); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo).

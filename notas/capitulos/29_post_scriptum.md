@@ -43,3 +43,7 @@
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado (`# Post-scriptum: Por el socialismo`); parentético limpio; erratas (`Fukuyama`, `¡Los dioses…!`, `Estado-mercado`, `trabajos`, `Para mí`, `Lévi-Strauss`, `libertad-necesidad`, `arendtianos`, `G. Lukács`, `transversión`); puente «veinte años después» con Varoufakis y C. Reyes (citas integradas, sin notas, para preservar el bloque protegido de Biardeau). Validación `0` errores, `0` advertencias, sección Biardeau intacta. PDF `dist/cap_29_post_scriptum.pdf` (26 págs., 9.250 → 9.463 pal.) y reporte `dist/cambios_cap_29_post_scriptum.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_29_post_scriptum.pdf` antes de la Fase 4.
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Wark — *El capital ha muerto: ¿es esto algo peor?* (clase vectorialista); Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo); Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).

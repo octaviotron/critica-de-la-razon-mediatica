@@ -61,3 +61,7 @@ Gran ensayo introductorio del autor (*Profecías y realidades tecnológicas*, *L
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-26 — Planificación y entrega de primer borrador (`en_revision`):** Aplicada edición híbrida en *Profecías y realidades tecnológicas* y *La era de las conexiones* (preservando intactos los 4 apartados finales por indicación del autor), saneamiento de encabezado y erratas de 2006, validación (`0` errores / `0` advertencias), compilación de `dist/cap_07_preambulo.pdf` (`13,681` palabras, `40` notas) y reporte `dist/cambios_cap_07_preambulo.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o visto bueno explícito sobre `dist/cap_07_preambulo.pdf` antes de pasar a Fase 4 (resolver pendientes `[VERIFICAR]` / folios impresos y cerrar capítulo).
+
+## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
+
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Mazzarella — *Critica della ragione digitale* [VERIFICAR].
