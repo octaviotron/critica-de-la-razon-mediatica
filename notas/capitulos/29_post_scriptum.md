@@ -38,7 +38,7 @@
 
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
 - [x] **Título del libro de Lukács:** resuelto por verificación (2026-12-06) — *Historia y consciencia de clase* (*Geschichte und Klassenbewußtsein*, 1923); aplicado en `libro/`.
-- [ ] **Varoufakis (*Sin Permiso*):** confirmar fecha exacta del artículo (año 2025 verificado por el contenido).
+- [x] **Varoufakis (*Sin Permiso*):** fecha verificada — 6 de julio de 2025.
 - [ ] **Citas integradas en vez de notas al pie:** decisión forzada por la protección del bloque de Biardeau (no puede haber `---` + notas después de `### Tercer movimiento:`). Documentado para el autor.
 
 ## Observaciones del autor (rondas de revisión)

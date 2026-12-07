@@ -3,7 +3,7 @@
 **Archivo original:** `externos/Varoufakis_SinPermiso_1.html` (`2` secciones · `es`)  
 **Postura de diálogo:** `afin`  
 **Estado:** `fichado`  
-**Cita europea:** Y. Varoufakis, «Marxismo es lo que necesitamos en una época de crisis económica y reacción populista», *Sin Permiso*, 2025 `[VERIFICAR FECHA EXACTA]`.
+**Cita europea:** Y. Varoufakis, «Marxismo es lo que necesitamos en una época de crisis económica y reacción populista», *Sin Permiso*, 6 de julio de 2025.
 
 ---
 
