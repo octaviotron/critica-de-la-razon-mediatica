@@ -8,6 +8,7 @@ Espacio de trabajo separado de [`libro/`](../libro/) para registrar ideas, autor
 notas/
 ├── README.md                    # Esta guía breve
 ├── NOTAS.md                     # Ideas globales del libro, autores por incluir, frases, glosario e índice
+├── orientaciones_autor_2ed.md   # Fuente trazable de las orientaciones bibliográficas del autor (convertida de DOCX)
 ├── mapa_obra.md                 # Panorámica argumental condensada de los 33 capítulos y registro de 2.ª edición
 ├── registro_cambios_edicion.md  # Bitácora editorial de cambios sustantivos al libro (base de futuro reporte/anexo)
 ├── estado_sesion.md             # [Local, ignorado por Git] Estado operativo de la sesión en curso (<= 2 KB)

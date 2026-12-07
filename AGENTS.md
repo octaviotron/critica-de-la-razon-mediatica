@@ -35,7 +35,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 | `.agents/skills/` | Editable (bajo demanda) | 5 Skills: `editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`. |
 | `libro/` | **Única copia viva** | Capítulos publicables en Markdown (sin notas internas). Los 33 nombres originales son IDs estables (**Opción A**); los nuevos usan nombre descriptivo (`anexo_cambios_segunda_edicion.md`, `id: A1`). |
 | `libro.yaml` | Editable (manifiesto maestro) | Orden del índice (`10` secciones: `preliminares`, `prologos_2006`, `apertura`, Partes I–VI, `cierre`), `34` entradas y `estado`. |
-| `notas/` | Editable | `NOTAS.md`, `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/` (fichas espejo + futuro `prefacio_segunda_edicion.md`), `fuentes/` (`catalogo.yaml` + fichas `<slug>.md`) y `estado_sesion.md` (local, ignorado por Git). |
+| `notas/` | Editable | `NOTAS.md`, `orientaciones_autor_2ed.md` (fuente de orientaciones bibliográficas del autor), `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/` (fichas espejo + futuro `prefacio_segunda_edicion.md`), `fuentes/` (`catalogo.yaml` + fichas `<slug>.md`) y `estado_sesion.md` (local, ignorado por Git). |
 | `externos/` | **Solo lectura (en Git)** | Biblioteca de bibliografía externa (PDF, HTML, TXT, MD, DOCX, EPUB). Nunca editar ni renombrar. |
 | `CHANGELOG.md` | Editable (hechos cerrados) | Exclusivo para capítulos aprobados e hitos ya completados. |
 | `scripts/edicion/` | Editable (herramientas internas) | 15 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |

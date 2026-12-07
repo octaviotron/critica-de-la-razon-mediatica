@@ -56,7 +56,7 @@ critica-de-la-razon-mediatica/
 │       └── images/            # 14 portadillas gráficas separadoras (.tif / .jpg)
 ├── libro/                     # Única fuente viva en Markdown (33 archivos base + anexo_cambios_segunda_edicion.md + libro/README.md)
 ├── maquetacion/               # Diseño editorial LuaLaTeX (diseno_2ed.yaml, plantilla/, activos/, cubierta/ y README.md)
-├── notas/                     # NOTAS.md, mapa_obra.md, registro_cambios_edicion.md, capitulos/, fuentes/, README.md y estado_sesion.md (local, ignorado por Git)
+├── notas/                     # NOTAS.md, orientaciones_autor_2ed.md, mapa_obra.md, registro_cambios_edicion.md, capitulos/, fuentes/, README.md y estado_sesion.md (local, ignorado por Git)
 ├── respaldo_v1.0/             # [Inmutable] README.md, libro.yaml v1.0, manifiesto_v1.0.md (SHA-256) y md/ (33 archivos)
 ├── dist/                      # [Ignorado por Git] Entregas PDF/DOCX, maquetas (maqueta/), reportes diff e índice local de externos/
 ├── revision/                  # [Ignorado por Git, salvo README.md] Copias adicionales de entregas de revisión bajo pedido
