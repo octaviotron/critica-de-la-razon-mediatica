@@ -30,11 +30,12 @@ Recorrido teórico extenso (~17,000 palabras, 75 notas) por las tradiciones de l
 - [x] Revisar puntuación en la primera oración (`son , para algunos` con espacio antes de coma) y palabra pegada en el epígrafe de J. Swift (`grandesy` → `grandes y`, L7).
 - [x] Corregir erratas de nombres de autores (`Lippman` → `Lippmann`, `Goubern` → `Gubern`), variantes internas (`Shcramm`/`Schcramm` → `Schramm`, `Havland` → `Hovland`, `Laswell` → `Lasswell`, `Schuize` → `Schulze`, `Hans Mágnus Ensensbeergeer` → `Hans Magnus Enzensberger`) y añadir punto final a las notas sin puntuación de cierre (`[^1]`, `[^9]`, `[^11]`, `[^44]`, `[^53]`, `[^57]`).
 - [x] Uniformidad de `*Ibid*.` → `*Ibíd*.` (8 ocurrencias: `[^8]`, `[^9]`, `[^51]`, `[^54]`, `[^62]`, `[^68]`, `[^69]`, `[^75]`).
+- [x] Grafías de nombres de 2006 (verificado 2026-12-06): `Gurvitch` → `Gurevitch`, `Murdok` → `Murdock`, `Félix Paul Lazarsfeld` → `Paul F. Lazarsfeld`.
 
 ## Pendientes de nombres por resolver (tarea para el autor — NO tocar sin confirmación)
-- [ ] **`Gurvitch`** (L271): verificar grafía — ¿Gurevitch (Michael Gurevitch, sociología de los medios) o Gurvitch (Georges, sociólogo del derecho)? Contexto: enumerado junto a `Curran, Murdok, Golding` (economía política de los medios).
-- [ ] **`Murdok`** (L271): verificar grafía — probablemente **Graham Murdock** (economía política de los medios, junto a Peter Golding).
-- [ ] **`Félix Paul Lazarsfeld`** (L173): verificar orden de nombres — la grafía canónica es **Paul Felix Lazarsfeld**.
+- [x] **`Gurvitch` → `Gurevitch`** (Michael Gurevitch, economía política de los medios, junto a Curran y Golding) — verificado y aplicado (2026-12-06).
+- [x] **`Murdok` → `Murdock`** (Graham Murdock, economía política de los medios, junto a Peter Golding) — verificado y aplicado (2026-12-06).
+- [x] **`Félix Paul Lazarsfeld` → `Paul F. Lazarsfeld`** (Paul Felix Lazarsfeld) — verificado y aplicado (2026-12-06).
 - [ ] *(Otras grafías dudosas de 2006 que conviene cotejar con las notas al pie: `Shils`/`Shills`, `Shcramm`, `Fredman`/`Lartwright`, `Imán`/`Sheatsley`, `Johoda`.)*
 
 ## Autores, citas o frases adicionales por incluir (banco de fuentes asignadas)
@@ -46,7 +47,7 @@ Recorrido teórico extenso (~17,000 palabras, 75 notas) por las tradiciones de l
 
 ## Pendientes de verificación y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales por renumerar al cierre:** `[^olmedo]`, `[^han]`, `[^varoufakis]`, `[^reyes]`.
-- [ ] **Nombres dudosos de 2006 (tarea para el autor — ver sección «Pendientes de nombres»):** `Gurvitch`, `Murdok`, `Félix Paul Lazarsfeld`.
+- [x] **Nombres dudosos de 2006:** resueltos por verificación externa y aplicados (2026-12-06) — `Gurvitch` → `Gurevitch`, `Murdok` → `Murdock`, `Félix Paul Lazarsfeld` → `Paul F. Lazarsfeld`.
 - [x] **Han (*Infocracia*):** editorial/ciudad verificada (**Taurus, Madrid, 2022**). Actualizados `catalogo.yaml` (editorial, ciudad y cita europea) y la cita en `07_preambulo.md`; la ficha `han_unlp_infocracia.md` ya portaba la cita correcta.
 - [ ] **Varoufakis:** nota `[^varoufakis]` sin página (tesis de libro, no cita literal verificada); si el autor lo pide, añadir página de la edición Ariel 2024.
 

@@ -21,6 +21,7 @@
 - [x] Corregir advertencias de notas al pie de conversión: separada `[^15]:` (de `[^14]:`), extraída `[^20]:` del cuerpo de la línea 93 a su posición al pie, y restauradas las llamadas `[^18]`, `[^22]` y `[^24]`.
 - [x] Corregir asterisco dentro de palabra en línea 71 (`densidad del se*r*` → `densidad del ser`) y `(Sastre)` → `(Sartre)` (a confirmar con el autor).
 - [x] **Otras erratas localizadas y corregidas:** `con-sagraciones` → `consagraciones`; `Beirian` → `Beriain`; `bode` → `borde`; artefacto `> *.*` eliminado; `«*¿*Puede` → `«¿Puede`; `cuerpo-la mirada` → `cuerpo -la mirada`.
+- [x] Grafía de nombre de 2006 (verificado 2026-12-06): `Valery` → `Valéry` (Paul Valéry, L57).
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **É. Sadin** — `[^sadin]`: *La vie spectrale*, «generar textos, imágenes y sonidos, con velocidades de ejecución infinitamente superiores a las nuestras» (p. 138 [PDF], `[trad. propia]`).
@@ -29,7 +30,7 @@
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales por renumerar al cierre:** `[^sadin]`, `[^fisher]`.
 - [ ] **Sadin (*La vie spectrale*):** cita `p. 138 [PDF]` — confirmar folio impreso (capa de texto sin folio visible).
-- [ ] **Dudas para Juan Barreto (no modificadas en el texto):** `Valery` (L57) → ¿`Valéry` (Paul Valéry)?; `teragónico` (L115, término de Calabrese) → ¿`tetragónico` u otra grafía?
+- [x] **Dudas de nombres (resueltas 2026-12-06):** `Valery` → `Valéry` (Paul Valéry, aplicado); `teragónico` **correcto** (relativo al *teragón*, geometría fractal de Mandelbrot; no es errata).
 
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado (`# Ensayo III: Una incursión en la estética`); corrección de erratas 2006 (`S. i ek` → `S. Žižek`, `con-sagraciones`, `se*r*`/`Sastre`→`Sartre`, `Beirian`→`Beriain`, `bode`→`borde`, `> *.*`, `«*¿*Puede`, `cuerpo-la mirada`); diálogo «pérdida del aura → generación algorítmica» (Sadin) y «estética de la repetición → cultura rápida, ahistórica, antimnemónica» (Fisher). Validación `0` errores, PDF `dist/cap_13_parte2_ensayo_3.pdf` (17 págs., 6.078 → 6.422 pal., 28 → 30 notas) y reporte `dist/cambios_cap_13_parte2_ensayo_3.md`.

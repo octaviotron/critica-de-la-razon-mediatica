@@ -30,13 +30,14 @@
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Revisar el orden de encabezados iniciales (`## Post-scriptum` antes de `# Por el socialismo`) y el inicio `(Con un ensayo de Javier Biardeau:` → `# Post-scriptum: Por el socialismo` + parentético `(Con un ensayo de Javier Biardeau: *Entre dinosaurios y unicornios*.)`.
 - [x] **Erratas adicionales detectadas:** `FuKuyama`→`Fukuyama`; `!Los dioses tienen sed!`→`¡Los dioses tienen sed!`; `Estadomercado`→`Estado-mercado`; `últimos trabajo`→`últimos trabajos`; `Para mi él`→`Para mí él`; `Levi-Strauss`→`Lévi-Strauss`; `libertadnecesidad`→`libertad-necesidad`; `arendtnianos`→`arendtianos`; `J. Lukacs`→`G. Lukács`; `trasversión`→`transversión`.
+- [x] Título de Lukács (verificado 2026-12-06): *Historia y lucha de clases* → *Historia y consciencia de clase* (*Geschichte und Klassenbewußtsein*, 1923).
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **Yanis Varoufakis** — *Sin Permiso*, 2025 («mónadas en un archipiélago de seres aislados» / «marxismo es lo que necesitamos»), cita integrada en el cuerpo.
 - [x] **C. Reyes** — *Inteligencia artificial y acumulación de capital*, Secretaría de Cultura — Centro de Cultura Digital, Ciudad de México, 2026 («megamáquina» material de la IA), cita integrada en el cuerpo.
 
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
-- [ ] **Título del libro de Lukács:** en el texto aparece `*Historia y lucha de clases*` (2006); probablemente corresponde a `*Historia y consciencia de clase*`. Confirmar con el autor.
+- [x] **Título del libro de Lukács:** resuelto por verificación (2026-12-06) — *Historia y consciencia de clase* (*Geschichte und Klassenbewußtsein*, 1923); aplicado en `libro/`.
 - [ ] **Varoufakis (*Sin Permiso*):** confirmar fecha exacta del artículo (año 2025 verificado por el contenido).
 - [ ] **Citas integradas en vez de notas al pie:** decisión forzada por la protección del bloque de Biardeau (no puede haber `---` + notas después de `### Tercer movimiento:`). Documentado para el autor.
 

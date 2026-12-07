@@ -36,6 +36,7 @@ Apertura de la Segunda Parte (*Campos híbridos y lecturas transversales*; epíg
 - [x] Revisar omisiones reales del impreso de 2006: dos definiciones al pie sin llamada en el cuerpo (y salto del número 17 en la numeración original).
 - [x] Unificar el encabezado partido `# I CAMPOS HÍBRIDOS` / `## Y LECTURAS TRANSVERSALES`.
 - [x] Revisar comillas angulares simples (`‹›`) en línea 51 y añadir punto final a la nota `[^20]` (L119).
+- [x] Grafía de nombre de 2006 (verificado 2026-12-06): `Valery` → `Valéry` (Paul Valéry, L43 ×2).
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **Olmedo Neri** (plataformización, *retomado* de `10`) y **UNESCO** (diversidad lingüística/cultural) — diálogo del «gusto algorítmico» (notas `[^olmedo]`, `[^unesco]`).

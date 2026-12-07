@@ -42,6 +42,7 @@ Apertura de la Tercera Parte (*Caminos de la semiótica*; epígrafes de Ludovico
 - [ ] Completar con el autor la nota `[^6]` (L195), que termina truncada en coma sin lugar ni año (`Fondo de Cultura Económica,`).
 - [x] Revisar comillas angulares simples (`‹›`) en dos notas → sustituidas por `""` (citas internas).
 - [x] **Otras erratas localizadas y corregidas:** `plesocráticos` → `presocráticos`; `con-notaciones` → `connotaciones`; `conlleva.,` → `conlleva,`; `pre-ceden` → `preceden`; `Pierce` → `Peirce` (L55, L71, nota `[^26]`); `*habitus*[^32]*,*` → `*habitus*[^32],`; epígrafe de Barthes (atribución fuera del bloque itálico); fragmento suelto `México, 1983, p. 70 y ss.` eliminado (L47).
+- [x] Grafías de nombres de 2006 (verificado 2026-12-06): `Meats` → `Morris` (Charles W. Morris) y `Lotean` → `Lotman` (Yuri Lotman).
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **UNESCO** — `[^unesco]`: *Guía para el uso de IA generativa*, p. 19 («repiten patrones lingüísticos… sin comprender su significado» / «loro estocástico»).
@@ -52,7 +53,8 @@ Apertura de la Tercera Parte (*Caminos de la semiótica*; epígrafes de Ludovico
 - [ ] **Nota `[^6]`** (L195): truncada en `Fondo de Cultura Económica,` — falta lugar y año (por completar con el autor).
 - [ ] **Žižek:** confirmar edición/año y página del *point de capiton* en *El sublime objeto de la ideología* (se cita `Siglo XXI, México, 1992` sin página).
 - [ ] **UNESCO:** confirmar folio impreso de la cita (Pág. PDF 19, sección «2.6 Falta de comprensión del mundo real»).
-- [ ] **Nombres dudosos para Juan Barreto (no modificados sin confirmar):** `Meats` (L55) → ¿Morris (Charles W. Morris)?; `Lotean` (L85) → ¿Lotman (Yuri Lotman)?; `trans-lingüísticos` (L39) → ¿`translingüísticos`?
+- [x] **Nombres dudosos (resueltos 2026-12-06):** `Meats` → `Morris` (Charles W. Morris) y `Lotean` → `Lotman` (Yuri Lotman), aplicados.
+- [ ] **`trans-lingüísticos` (L39) → `translingüísticos`:** pendiente (grafía por confirmar).
 
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Barthes; sustitución `‹›` → `""`; typos (`plesocráticos`, `con-notaciones`, `conlleva.,`, `pre-ceden`, `Pierce`→`Peirce`, `*habitus*[^32]*,*`); `[^29]` con punto final; fragmento suelto `México, 1983…` eliminado; diálogo «máquinas de máquinas → semiótica asignificante algorítmica» (UNESCO) y «puntos nodales → point de capiton» (Žižek). Validación `0` errores, PDF `dist/cap_14_parte3_ensayo_1.pdf` (21 págs., 7.864 → 8.166 pal., 33 → 35 notas) y reporte `dist/cambios_cap_14_parte3_ensayo_1.md`.
