@@ -85,4 +85,4 @@
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Zuboff — *La era del capitalismo de la vigilancia* (2019); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Zafra — *El entusiasmo* (2017); Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Zuboff — *La era del capitalismo de la vigilancia* (2019); Durand — *Tecnofeudalismo: crítica de la economía digital* (2020/2021); Couldry & Mejias — *The Costs of Connection* / *Data Grab* (colonialismo de datos); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Zafra — *El entusiasmo* (2017); Rikap — *Teoría de la dependencia digital* (Caja Negra, 2026).

@@ -57,4 +57,4 @@
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Mazzarella — *Critica della ragione digitale* [VERIFICAR].
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Mazzarella — *Critica della ragione digitale* (Castelvecchi, 2026).

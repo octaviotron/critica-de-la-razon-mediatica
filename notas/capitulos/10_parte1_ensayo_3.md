@@ -56,4 +56,4 @@ Recorrido teórico extenso (~17,000 palabras, 75 notas) por las tradiciones de l
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Pasquinelli — *The Eye of the Master* (2023); Srnicek — *Capitalismo de plataformas* (2016/2017); Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Pasquinelli — *The Eye of the Master* (2023); Srnicek — *Capitalismo de plataformas* (2016/2017); Rikap — *Teoría de la dependencia digital* (Caja Negra, 2026).

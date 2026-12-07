@@ -64,4 +64,4 @@ Gran ensayo introductorio del autor (*Profecías y realidades tecnológicas*, *L
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Mazzarella — *Critica della ragione digitale* [VERIFICAR].
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Echeverría — *Los señores del aire* / *¡No hay derecho!*; Mazzarella — *Critica della ragione digitale* (Castelvecchi, 2026).

@@ -55,4 +55,4 @@ Apertura de la Cuarta Parte (*Massmediática y construcción de subjetividad*; e
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Crawford — *Atlas de inteligencia artificial* (2021); Pasquinelli — *The Eye of the Master* (2023); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Mazzarella — *Critica della ragione digitale* [VERIFICAR].
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Rouvroy & Berns — «Gubernamentalidad algorítmica y perspectivas de emancipación» (2013); Crawford — *Atlas de inteligencia artificial* (2021); Pasquinelli — *The Eye of the Master* (2023); Hui — *On the Existence of Digital Objects* / *Fragmentar el futuro* (cosmotécnica); Stiegler — *La sociedad automática* (2016); Mazzarella — *Critica della ragione digitale* (Castelvecchi, 2026).

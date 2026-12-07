@@ -46,4 +46,4 @@
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
 
-- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Wark — *El capital ha muerto: ¿es esto algo peor?* (clase vectorialista); Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo); Rikap — *Teoría de la dependencia digital* (2026, [VERIFICAR]).
+- [ ] **Obras priorizadas para este capítulo** (menú completo, asignación y marcas [VERIFICAR] en notas/NOTAS.md §1): Wark — *El capital ha muerto: ¿es esto algo peor?* (clase vectorialista); Berardi — *Caos y autómata* / *Futurabilidad* (semiocapitalismo); Rikap — *Teoría de la dependencia digital* (Caja Negra, 2026).

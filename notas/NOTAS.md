@@ -43,7 +43,7 @@ Las sugerencias específicas de cada archivo `.md` viven en [`notas/capitulos/`]
 
 ### Autores y obras propuestos por el autor — documento de orientaciones bibliográficas (2026-12-06)
 
-> Fuente trazable: [`orientaciones_autor_2ed.md`](orientaciones_autor_2ed.md) (DOCX del autor convertido a Markdown). Lista deduplicada de las ~55 obras del menú bibliográfico. **Ninguna verificada ni depositada aún en `externos/`**: los datos editoriales (ciudad, editorial, año) y las obras datadas en 2026 requieren confirmación (`[VERIFICAR]`) antes de citar. Se detallan las de mayor afinidad con el eje biopolítica/cuerpo/socialismo; el resto queda como pendiente compacto por eje.
+> Fuente trazable: [`orientaciones_autor_2ed.md`](orientaciones_autor_2ed.md) (DOCX del autor convertido a Markdown). Lista deduplicada de las ~55 obras del menú bibliográfico. **Verificación (2026-12-06):** las obras datadas en 2026 se confirmaron reales (solo *Technorepublicanism* de Costa Gacón quedó `[NO LOCALIZADO]`); **ninguna** está depositada en `externos/`, por lo que toda cita literal requerirá el texto o la cita+página del autor. Se detallan las de mayor afinidad con el eje biopolítica/cuerpo/socialismo; el resto queda como pendiente compacto por eje.
 
 **Eje 1 — Teoría crítica e inteligencia artificial**
 
@@ -66,14 +66,14 @@ Las sugerencias específicas de cada archivo `.md` viven en [`notas/capitulos/`]
   * *Ejes de diálogo:* proletarización cognitiva y automatización de la memoria/atención.
   * *Capítulos sugeridos:* `07`, `08`, `17`, `21`.
 - [ ] **Ruha Benjamin** — *Race After Technology* (2019); **Safiya U. Noble** — *Algorithms of Oppression* (2018); **Daniel Innerarity (coord.)** — *Una teoría crítica de la inteligencia artificial* (2025); **Simon Lindgren** — *Critical Theory of AI* (2023); **Mark Coeckelbergh** — *The Political Philosophy of AI* (2022); **Dan McQuillan** — *Resisting AI* (2022).
-- [ ] En castellano: **Marta Peirano** — *Contra el futuro* (2022); **Carissa Véliz** — *Privacidad es poder* (2021); **Marina Garcés** — *Nueva ilustración radical* (2017); **Jorge Carrión** — *Los campos electromagnéticos* (2023); **Varios** — *La era del algoritmo* (2025); **Emily M. Bender & Alex Hanna** — *La estafa de la IA* (2025); **Francisco Sierra Caballero (ed.)** — *Medios de comunicación y lucha de clases* (2026) `[VERIFICAR]`; **M. Padilla** — *Inteligencia artificial: jugar o romper la baraja* (2025); **L. G. de Rivera** — *Esclavos del algoritmo* (2025); **M. Nasisi** — *Lenguaje, poder y sesgo cultural en la IA* (2026) `[VERIFICAR]`; **Jorge Millones Valdivia** — *Inteligencia artificial y estupidez colectiva* (2026) `[VERIFICAR]`.
+- [ ] En castellano: **Marta Peirano** — *Contra el futuro* (2022); **Carissa Véliz** — *Privacidad es poder* (2021); **Marina Garcés** — *Nueva ilustración radical* (2017); **Jorge Carrión** — *Los campos electromagnéticos* (2023); **Varios** — *La era del algoritmo* (2025); **Emily M. Bender & Alex Hanna** — *La estafa de la IA* (2025); **Francisco Sierra Caballero & Joan Pedro-Carañana (eds.)** — *Medios de comunicación y lucha de clases en España* (ACCI, 2026) `[VERIFICADA]`; **M. Padilla** — *Inteligencia artificial: jugar o romper la baraja* (2025); **L. G. de Rivera** — *Esclavos del algoritmo* (2025); **Miguel Nasisi** — *Lenguaje, poder y sesgo cultural en la inteligencia artificial* (Editorial TEA, 2026) `[VERIFICADA]`; **Jorge Millones Valdivia** — *Inteligencia artificial y estupidez colectiva* (Marea, 2026) `[VERIFICADA]`.
 
 **Eje 2 — Tecnofeudalismo y capitalismo digital**
 
-- [ ] **Cédric Durand** — *Tecnofeudalismo: crítica de la economía digital* (2020/2021). *(Prioritario: contrapunto de economía política a Varoufakis.)*
+- [ ] **Cédric Durand** — *Tecnofeudalismo: crítica de la economía digital* (orig. fr. 2020; trad. cast. 2021). *(Prioritario: contrapunto de economía política a Varoufakis.)*
   * *Ejes de diálogo:* monopolización de la propiedad intelectual y los datos, estancamiento productivo, dependencia tributaria.
   * *Capítulos sugeridos:* `08`, `19`, `21`, `22`, `24`.
-- [ ] **Nick Srnicek** — *Capitalismo de plataformas* (2016/2017). *(Prioritario.)*
+- [ ] **Nick Srnicek** — *Capitalismo de plataformas* (2016 ingl., Polity; trad. cast. Caja Negra, [verificar año]). *(Prioritario.)*
   * *Ejes de diálogo:* taxonomía de plataformas como infraestructuras de extracción y control de datos tras 2008.
   * *Capítulos sugeridos:* `08`, `10`, `19`, `21`, `22`.
 - [ ] **Nick Couldry & Ulises A. Mejias** — *The Costs of Connection* (2019) / *Data Grab* (2024). *(Prioritario.)*
@@ -82,14 +82,14 @@ Las sugerencias específicas de cada archivo `.md` viven en [`notas/capitulos/`]
 - [ ] **McKenzie Wark** — *El capital ha muerto: ¿es esto algo peor?* (2019).
   * *Ejes de diálogo:* clase vectorialista y control de los vectores de información.
   * *Capítulos sugeridos:* `08`, `21`, `22`, `29`.
-- [ ] **Javier Echeverría** — *Los señores del aire* (1999) / *¡No hay derecho!* (2026) `[VERIFICAR]`.
+- [ ] **Javier Echeverría** — *Los señores del aire* (1999) / *¡No hay derecho! Contra las nubes y la tecnodominación feudal* (Ediciones Asimétricas, 2026) `[VERIFICADA]`.
   * *Ejes de diálogo:* «señores de la nube», Tercer Entorno y vasallaje digital frente al determinismo tecnológico.
   * *Capítulos sugeridos:* `07`, `19`, `21`, `22`, `24`.
 - [ ] **Remedios Zafra** — *El entusiasmo* (2017).
   * *Ejes de diálogo:* autoexplotación vocacional, hiperconectividad y monetización del trabajo creativo.
   * *Capítulos sugeridos:* `08`, `21`, `24`.
 - [ ] **Jathan Sadowski** — *Too Smart* (2020); **Brett Christophers** — *Rentier Capitalism* (2020); **Jodi Dean** — *«Neofeudalism: The End of Capitalism?»* (2020); **Christian Fuchs** — *Foundations of Critical Theory* (2022).
-- [ ] En castellano: **César Rendueles** — *Sociofobia* (2013); **Ernesto Castro** — *Ética, estética y política de la IA* (2020); **Mariano Zukerfeld** — *Capitalismo y conocimiento* (2010/2020); **Pablo Míguez** — *Trabajo y valor en el capitalismo contemporáneo* (2020); **Marta Peirano** — *El enemigo conoce el sistema* (2019); **M. Ungarit** — *La nueva oligarquía tecnológica* (2026) `[VERIFICAR]`.
+- [ ] En castellano: **César Rendueles** — *Sociofobia* (2013); **Ernesto Castro** — *Ética, estética y política de la IA* (2020); **Mariano Zukerfeld** — *Capitalismo y conocimiento* (2010/2020); **Pablo Míguez** — *Trabajo y valor en el capitalismo contemporáneo* (2020); **Marta Peirano** — *El enemigo conoce el sistema* (2019); **Marcelo Ungarit** — *La Nueva Oligarquía Tecnológica. Anatomía del poder digital* (2026) `[VERIFICADA]`.
 
 **Eje 3 — Aceleracionismo y Big Tech**
 
@@ -100,16 +100,16 @@ Las sugerencias específicas de cada archivo `.md` viven en [`notas/capitulos/`]
 
 **Panorama geográfico y cierres clave**
 
-- [ ] **Franco «Bifo» Berardi** — *Caos y autómata* (2026) `[VERIFICAR]`, *Chaos and Automation* (2025), *Fenomenología del fin* (2017), *Futurabilidad* (2019). *(Prioritario: semiocapitalismo y automatización cognitiva desde el marxismo autonomista.)*
+- [ ] **Franco «Bifo» Berardi** — *Caos y autómata* (Prometeo, Buenos Aires, 2026) `[VERIFICADA]`, *Fenomenología del fin* (2017), *Futurabilidad* (2019). *(Prioritario: semiocapitalismo y automatización cognitiva desde el marxismo autonomista.)*
   * *Capítulos sugeridos:* `08`, `21`, `22`, `25`, `26`, `29`.
-- [ ] **Cecilia Rikap** — *Teoría de la dependencia digital: soberanía y desarrollo en el capitalismo del siglo XXI* (2026, Caja Negra) `[VERIFICAR]`. *(Prioritario: dependencia centro-periferia y soberanía digital desde América Latina.)*
+- [ ] **Cecilia Rikap** — *Teoría de la dependencia digital: soberanía y desarrollo en el capitalismo del siglo XXI* (Caja Negra, Buenos Aires, 2026) `[VERIFICADA]`. *(Prioritario: dependencia centro-periferia y soberanía digital desde América Latina.)*
   * *Capítulos sugeridos:* `10`, `19`, `21`, `24`, `29`.
-- [ ] **Eugenio Mazzarella** — *Critica della ragione digitale* `[VERIFICAR]`. *(Prioritario: resonancia directa con el título «Crítica de la Razón Mediática».)*
+- [ ] **Eugenio Mazzarella** — *Critica della ragione digitale* (Castelvecchi, Roma, 2026) `[VERIFICADA]`. *(Prioritario: resonancia directa con el título «Crítica de la Razón Mediática».)*
 - [ ] Franceses: **Gaspard Koenig** — *La fin de l'individu*; **Jean-Gabriel Ganascia** — *Le Mythe de la Singularité* (2017); **Miguel Benasayag** — *La singularidad de lo vivo* / *El cerebro aumentado*.
 - [ ] Italianos: **Andrea Colamedici** — *Hipnocracia* (imperialismo cognitivo); **Maurizio Ferraris** — realismo documental / «comunismo digital»; **Vania Baldi** — *Entre inconsciência artificial e Machina sapiens*; **Gianni Vattimo** — *La sociedad transparente* (1989).
-- [ ] Argentinos: **Tomás Balmaceda** — *Volver a pensar* (2024); **Ana Arzoumanian** — *Una revolución sin revolucionarios*; **Valentina Costa Gacón** — *Technorepublicanism* (2026) `[VERIFICAR]`.
+- [ ] Argentinos: **Tomás Balmaceda** — *Volver a pensar* (2024); **Ana Arzoumanian** — *Una revolución sin revolucionarios*; **Valentina Costa Gacón** — *Technorepublicanism* (2026) `[NO LOCALIZADO]`.
 - [ ] Españoles: **Víctor Gómez Pin** — *El ser que cuenta*; **Carlos Fenollosa** — *La singularidad*; **César Antonio Molina** — *¿Qué hacemos con los humanos?* (2023).
-- [ ] Colectivas latinoamericanas: **Santiago Gómez Mejía (comp.)** — *Inteligencia Artificial y Comunicación Social: perspectivas críticas desde América Latina* `[VERIFICAR]`.
+- [ ] Colectivas latinoamericanas: **Santiago Gómez Mejía (comp.)** — *Inteligencia Artificial y Comunicación Social: Perspectivas Críticas desde América Latina* (FELAFACS) `[VERIFICADA]`.
 
 ---
 
