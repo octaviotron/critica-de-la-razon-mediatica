@@ -106,4 +106,26 @@ Los cuatro ensayos comparten el objeto *opinión pública / política mediática
 
 | Autor / Concepto nuevo (2.ª ed.) | Primer capítulo donde se introduce | Capítulos donde se retoma |
 | :--- | :--- | :--- |
-| *(Ninguno aún — edición en punto de partida)* | — | — |
+| **Éric Sadin** (*La inteligencia artificial o el desafío del siglo* + *La vie spectrale*) | `07` | `12`, `13`, `18`, `20`, `24`, `27`, `28` |
+| **Y. N. Harari** (*Nexus* / *Homo Deus* / *21 lecciones*) | `07` | `08`, `09`, `16`, `17`, `21`, `22` |
+| **B.-C. Han** (*Infocracia* / *Psicopolítica*) | `07` | `10`, `17`, `22`, `23`, `25` |
+| **Adela Cortina** (*¿Ética o ideología de la IA?*) | `07` | `22` |
+| **Cristóbal Reyes** (*Inteligencia artificial y acumulación de capital*) | `08` | `10`, `21`, `29` |
+| **Yanis Varoufakis** (*Tecnofeudalismo*) | `08` | `10`, `12`, `19`, `21`, `23`, `29` |
+| **Nick Bostrom** (*Superinteligencia*) | `09` | — |
+| **R. A. Olmedo Neri** (*La plataformización…*, CLACSO) | `10` | `11`, `19`, `20`, `21`, `23` |
+| **UNESCO** (*Guía para el uso de IA generativa*) | `11` | `14`, `22` |
+| **Mark Fisher** (*Realismo capitalista*) | `13` | `15`, `23`, `25`, `26` |
+| **J. Orovitz Sanmartino** (*Tecnología digital…*, Jacobin) | `23` | `25` |
+| **R. Abuchaibe** (*Palantir*, BBC) | `24` | — |
+| **H. Minotti** (comp., *Geopolítica híbrida*) | `24` | `26` |
+| *«dataísmo»* (Harari) | `07` | `16`, `22` |
+| *«infocracia» / «régimen de la información»* (Han) | `07` | `10`, `22`, `23`, `25` |
+| *«psicopolítica»* (Han) | `07` | `17`, `22` |
+| *«giro conminatorio»* (Sadin) | `07` | — |
+| *«realismo capitalista»* (Fisher) | `13` | `23`, `25` |
+| *«plataformización»* (Olmedo Neri) | `10` | `11`, `19`, `20`, `21`, `23` |
+| *«tecnofeudalismo» / «capital-nube»* (Varoufakis) | `08` | `10`, `12`, `21`, `23`, `29` |
+| *«promptismo»* (Sadin) | `12` | — |
+
+> *Registro verificado contra las citas reales de `libro/` (2026-12-06). Nota: las «Fuentes mapeadas» por capítulo (más arriba) conservan el mapeo previsto; este registro refleja las citas efectivamente incorporadas.*

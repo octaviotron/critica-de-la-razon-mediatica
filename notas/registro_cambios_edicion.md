@@ -80,3 +80,15 @@ Registro exclusivo de **cambios sustantivos sobre la obra** (estructura, conteni
 
 * **Alcance:** [`notas/fuentes/catalogo.yaml`](../fuentes/catalogo.yaml) y fichas de [`notas/fuentes/`](../fuentes/).
 * **Nuevas fuentes incorporadas al repertorio de la obra** (detalle y ficha individual en `notas/fuentes/`): É. Sadin (*La inteligencia artificial o el desafío del siglo*; *La vie spectrale*), B.-C. Han (*Infocracia*, *Psicopolítica*), Y. N. Harari (*Homo Deus*, *21 lecciones para el siglo XXI*, *Nexus*), M. Fisher (*Realismo capitalista*), Y. Varoufakis (*Tecnofeudalismo*), A. Cortina (*¿Ética o ideología de la inteligencia artificial?*), N. Bostrom (*Superinteligencia*), R. A. Olmedo Neri (CLACSO), J. Orovitz Sanmartino (*Jacobin América Latina*), R. Abuchaibe (BBC), H. Minotti (comp., *Geopolítica híbrida*), UNESCO (*Guía para el uso de IA generativa*), C. Reyes (*Inteligencia artificial y acumulación de capital*), entre otras.
+
+### [A-05] Grafías de nombres propios de la Primera Edición (2006), verificadas y saneadas
+
+* **Alcance:** [`libro/10_parte1_ensayo_3.md`](../libro/10_parte1_ensayo_3.md), [`libro/11_parte2_ensayo_1.md`](../libro/11_parte2_ensayo_1.md), [`libro/13_parte2_ensayo_3.md`](../libro/13_parte2_ensayo_3.md), [`libro/14_parte3_ensayo_1.md`](../libro/14_parte3_ensayo_1.md) y [`libro/29_post_scriptum.md`](../libro/29_post_scriptum.md).
+* **Método:** grafías verificadas por consulta externa (2026-12-06) y aplicadas al texto.
+* **Erratas corregidas:**
+  * `Gurvitch` → `Gurevitch` (Michael Gurevitch) y `Murdok` → `Murdock` (Graham Murdock): cap. `10`.
+  * `Félix Paul Lazarsfeld` → `Paul F. Lazarsfeld`: cap. `10`.
+  * `Valery` → `Valéry` (Paul Valéry): caps. `11`, `13`.
+  * `Meats` → `Morris` (Charles W. Morris) y `Lotean` → `Lotman` (Yuri Lotman): cap. `14`.
+  * *Historia y lucha de clases* → *Historia y consciencia de clase* (*Geschichte und Klassenbewußtsein*, 1923): cap. `29` (título de G. Lukács).
+* **No errata (confirmado):** `teragónico` en el cap. `13` es término correcto (relativo al *teragón*, geometría fractal de Mandelbrot); se conserva.
