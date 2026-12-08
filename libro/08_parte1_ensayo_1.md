@@ -126,6 +126,8 @@ Frente a esta torsión contemporánea, Y. Varoufakis ha propuesto leer el acopla
 
 Sin embargo, bautizar esta configuración como un «tecnofeudalismo» que habría dejado atrás al capitalismo corre el riesgo de tomar una nueva figura del *Tangram* por la abolición de su regla constitutiva. Tal como acabamos de señalar frente a Žižek respecto a los estratos del dinero, la extracción de rentas digitales no cancela el mercado ni extingue la relación trabajo-valor: se *sobrepliega* y estratifica sobre la explotación salarial, la disputa oligopólica y el circuito D-D-D, integrando cada gesto comunicativo, cada clic y cada afecto codificado como insumo gratuito de valorización y de comando algorítmico. La apariencia señorial del feudo digital no disuelve la lógica del capital; antes bien, lleva hasta el paroxismo su *producción de opacidad*, haciendo pasar la succión permanente de *quanta* de trabajo-valor fractal por simple habitación voluntaria de un entorno técnico.
 
+En esta misma dirección correctiva se inscriben las objeciones más solventes a la tesis tecnofeudal. C. Durand, que prefiere hablar de una «hipótesis» antes que de una evidencia, muestra cómo la dominación digital se asienta en la monopolización intelectual y en lo que denomina los *rentistas de lo intangible*[^11d]; E. Morozov, por su parte, advierte que el marco tecnofeudal «corre el riesgo de sacar al Estado de la ecuación» y de oscurecer la relación de clase que estructura la economía digital[^11e]; y M. Wark, que prefiere hablar de *vectorialismo*, distingue entre la clase capitalista, propietaria de los medios de producción, y la clase «vectorial» que posee los vectores de la información[^11f]. Tres maneras, con acentos distintos, de reafirmar que el feudo digital no abole al capital, sino que lo *sobrepliega*: una nueva estratificación de su producción de opacidad.
+
 Podemos afirmar que ha surgido y se instaura a nivel global (teniendo en cuenta las particularidades regionales) un nuevo dispositivo dominante, el cual nace del impacto tecnológico, de la informatización del modo de producción y la consiguiente hegemonía de la *producción inmaterial* sobre cualquier otra formalización. Asimismo que este movimiento desplaza, descentra y arrastra a todas las demás formas de materialización del capital como *modo* y *formación*, subordinándolas.
 
 Es por eso que el dispositivo información-comunicación no sería debidamente comprendido si ignoramos todo su despliegue, esto es: las relaciones simbólicas que contiene, sus mitos fundacionales, los discursos y sus regímenes de verdad, su carga ritual e imaginaria y las relaciones no lineales de la que está con-formada.
@@ -189,6 +191,12 @@ Bastaría con el esfuerzo por comprender su lógica, sus funcionamientos y las c
 [^11b]: Y. Varoufakis, «Marxismo es lo que necesitamos en una época de crisis económica y reacción populista», *Sin Permiso*, 6 de julio de 2025.
 
 [^11c]: Véase Y. Varoufakis, *Tecnofeudalismo. El sigiloso sucesor del capitalismo*, Ariel, Barcelona, 2024; para una discusión crítica de sus categorías de *cloud capital*, renta digital y feudos de plataforma frente a la persistencia de las dinámicas de acumulación capitalista, véanse J. S. Fernández-Prados, «Reseña de *Tecnofeudalismo: El sigiloso sucesor del capitalismo* de Yanis Varoufakis», *Revista CTS*, Vol. 20, N.º 58, marzo de 2025, pp. 223-226, y J. M. Amuiune, «Reseña de *Tecno-feudalismo. El sigiloso sucesor del capitalismo* de Yanis Varoufakis», *Ciclos en la historia, la economía y la sociedad*, Vol. 35, N.º 62, Buenos Aires, jun. 2024.
+
+[^11d]: C. Durand, *Tecnofeudalismo. Crítica de la economía digital*, Holobionte Ediciones, Barcelona, 2021, caps. 3–4.
+
+[^11e]: E. Morozov, «Crítica de la razón tecnofeudal», *New Left Review*, n.º 133/134, 2022, p. 134.
+
+[^11f]: M. Wark, *Capital Is Dead. Is This Something Worse?*, Verso, Londres, 2019.
 
 [^12]: A. Esté, «Periodismo y ritual». Mimeografiado. Caracas, 1992, p. 50.
 
