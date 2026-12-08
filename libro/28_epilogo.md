@@ -28,6 +28,8 @@ Con estas convicciones, hemos considerado pertinente dar cuerpo a este epílogo 
 
 Esa cartografía, sin embargo, ha cambiado de naturaleza en lo que va del siglo. Éric Sadin observa que, con la inmersión pixelizada, los sistemas cada vez más omniscientes y las inteligencias artificiales generativas, la cuestión ya no consiste en componer lo mejor posible con lo real, sino en amasarlo, en insuflarle otras trayectorias, para terminar superponiéndole otro real: un real que no cesa de plegarse, como por un perpetuo encantamiento, a todas nuestras miradas y nuestros deseos, lo que él denomina surrealismo algorítmico[^sadin]. Si Baudrillard anunció que el mapa precede al territorio, la época espectral consuma la operación: el mapa ya no describe ni precede, sino que refabrica el territorio a la medida del deseo. Cartografiar los mass media, entonces, deja de ser trazar el dibujo de lo que hay para convertirse en interrogar el dispositivo que produce lo que vemos y deseamos: la pregunta que da título a este epílogo se vuelve, dos décadas después, más urgente y más difícil.
 
+En esa tarea de cartografía crítica, el *atlas* de K. Crawford ofrece un modelo: frente a la imagen de una inteligencia incorpórea, reconstruye la cadena material —mineral, energética, laboral— que sostiene los sistemas algorítmicos, mostrando que todo mapa de la mediación exige descender a sus capas extractivas[^crawford]; y M. Pasquinelli, al historiar socialmente la inteligencia artificial, recuerda que la máquina que «ve» y clasifica hereda la jerarquía del taller y la división del trabajo antes que la clarividencia de una mente autónoma[^pasquinelli].
+
 ### Mediática para principiantes: un alfabeto de signos incompletos
 
 > *Cuestionar nuestra voluntad de verdad, devolver su carácter de evento al discurso, remover, por último, la soberanía del significado*
@@ -157,3 +159,7 @@ Ahora, sí, el punto final. Y nada mejor que haciendo mías estas palabras de Bo
 [^9]: M. Téllez, *"Los cambios de época y el espacio público",* Op. cit., p. 161.
 
 [^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 74 [PDF] [trad. propia].
+
+[^crawford]: K. Crawford, *Atlas de inteligencia artificial. Poder, política y los costos planetarios*, Fondo de Cultura Económica, Buenos Aires, 2022.
+
+[^pasquinelli]: M. Pasquinelli, *The Eye of the Master. A Social History of Artificial Intelligence*, Verso, Londres, 2023.
