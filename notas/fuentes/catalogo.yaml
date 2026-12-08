@@ -2397,8 +2397,8 @@ fuentes:
   archivo: Uzcategui_Barbara_Tesis_Sociología_2026_Evaluada.pdf
   formato: pdf
   sha256: f650127928f1d9d39ede9e46ce4fc3687e79450dd1ed59949dbbb3e2962f0714
-  titulo: 'Transhumanismo, gobernanza global y silencios ideológicos: análisis lexicométrico
-    de la narrativa del Foro Económico Mundial (2024-2025)'
+  titulo: 'Transhumanismo, gobernanza global y silencios ideológicos: análisis lexicométrico de la narrativa del
+    Foro Económico Mundial (2024-2025)'
   autor: Bárbara K. Uzcátegui R.
   anio: '2026'
   editorial: Escuela de Sociología, Universidad Central de Venezuela (tesis de grado)
@@ -2407,9 +2407,9 @@ fuentes:
   idioma: es
   tipo: tesis
   postura_dialogo: afin
-  cita_europea: 'B. K. Uzcátegui R., *Transhumanismo, gobernanza global y silencios ideológicos:
-    análisis lexicométrico de la narrativa del Foro Económico Mundial (2024-2025)*, tesis
-    de grado, Escuela de Sociología, Universidad Central de Venezuela, Caracas, 2026.'
+  cita_europea: 'B. K. Uzcátegui R., *Transhumanismo, gobernanza global y silencios ideológicos: análisis lexicométrico
+    de la narrativa del Foro Económico Mundial (2024-2025)*, tesis de grado, Escuela de Sociología, Universidad
+    Central de Venezuela, Caracas, 2026.'
   paginas: 241
   caracteres: 434166
   requiere_ocr: false
@@ -2431,6 +2431,43 @@ fuentes:
   - '29'
   estado: fichado
   ficha: notas/fuentes/uzcategui_barbara_tesis_sociologia_2026_evaluada.md
-  notas: 'Tesis de grado (UCV, Sociología, tutor Miguel Ángel Contreras, abril 2026). El autor
-    la señala para llenar el vacío del transhumanismo y su vínculo con la «potencia del cuerpo»
-    (cap. 27). Integrar con especial atención: no reducirla a una cita de apoyo.'
+  notas: 'Tesis de grado (UCV, Sociología, tutor Miguel Ángel Contreras, abril 2026). El autor la señala para llenar
+    el vacío del transhumanismo y su vínculo con la «potencia del cuerpo» (cap. 27). Integrar con especial atención:
+    no reducirla a una cita de apoyo.'
+- id: harvey_la_condicion_de_la_posmodernidad
+  archivo: Harvey_La_condicion_de_la_posmodernidad.pdf
+  formato: pdf
+  sha256: 235f602e39baabbbf77091c64d67c358c77c62e6af3bebb9c28bba549737ac28
+  titulo: La condición de la posmodernidad. Investigación sobre los orígenes del cambio cultural
+  autor: David Harvey
+  anio: '1998'
+  editorial: Amorrortu
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: D. Harvey, *La condición de la posmodernidad. Investigación sobre los orígenes
+    del cambio cultural*, Amorrortu, Buenos Aires, 1998.
+  paginas: 202
+  caracteres: 886574
+  requiere_ocr: false
+  temas:
+  - compresion_espacio_temporal
+  - posmodernidad
+  - acumulacion_flexible
+  - fordismo
+  - espacio_tiempo
+  - presente_eterno
+  capitulos_destino:
+  - '21'
+  - '24'
+  - '27'
+  - 09
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/harvey_la_condicion_de_la_posmodernidad.md
+  notas: Obra clásica (orig. Basil Blackwell, 1990; trad. Martha Eguía, ISBN 950-518-652-5).
+    Aporta el concepto de «compresión espacio-temporal» y el par «lo efímero y lo veloz /
+    lo eterno e inmutable», clave para el eje espacio-tiempo/sobrepliegue del libro. Descargada
+    de acceso abierto; PDF escaneado con OCR defectuoso.
