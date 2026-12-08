@@ -88,6 +88,8 @@ Los medios serían, pues, un escenario de semantización de lo real, un cataliza
 
 A esos dispositivos —la noticia, la moda y la actualidad— se han añadido, en lo que va de siglo, otros que operan con la misma lógica de semantización pero a otra escala y velocidad: el hashtag, la tendencia y el encuadre viral. No son simples etiquetas técnicas; son las nuevas vías diagonales de un poder que, como advertía García-Canclini, se ejerce oblicuamente: sin pasar por la consagración de una institución, un enunciado se vuelve visible, se propaga y organiza la lectura de lo real. La resemantización que el autor cifraba en la hibridación de lo culto, lo popular y lo mediático se produce hoy en la circulación algorítmica misma; la tendencia no sustituye al campo, pero lo atraviesa y lo recompone a una velocidad que la vieja distinción entre lo consagrado y lo emergente apenas alcanza a registrar.
 
+Esa literalización maquínica del valor del lenguaje tiene una historia material que conviene no olvidar: lo que M. Pasquinelli denomina el «ojo del amo» —la descomposición y automatización del trabajo que Marx prefiguró como *general intellect*— revela que la abstracción de la lengua y la del trabajo son un mismo movimiento, el de una máquina que aprende a clasificar porque antes aprendió a vigilar y descomponer el gesto obrero[^pasquinelli]. En la misma dirección, el *materialismo cognitivo* de M. Zukerfeld precisa que el conocimiento no es un fluido ideal sino materia y proceso, sometido a la propiedad intelectual del capitalismo informacional[^zukerfeld]; y, en el plano de las lenguas realmente existentes, J. A. Flores Farfán muestra cómo la jerarquía entre lenguas legítimas e ilegítimas es un dispositivo de poder que despoja a los hablantes de su mundo[^flores].
+
 Los medios se instalan como un producto cultural (relato o texto). Es decir, un discurso que en sí mismo es un imaginario social organizado en la dinámica interior de cada campo, como un virus que, a su vez, demanda la elección de nuevas redes simbólicas para nuevas prácticas y acelera o introduce mutaciones. Paul Virilio, alumno de Guattari, lo dice así:
 
 > Después de las imágenes de síntesis, productos de una lógica infográfica, después del tratamiento de imágenes numéricas en la concepción asistida por ordenador, ha llegado el tiempo de la visión sintética, el tiempo de la automatización de la percepción ¿cuáles serán los efectos, las consecuencias teóricas y prácticas de nuestra propia ‘visión del mundo’?.[^21]
@@ -177,3 +179,9 @@ La pregunta que da título a este ensayo encuentra, dos décadas después, una r
 [^varoufakis]: Y. Varoufakis, *Tecnofeudalismo. El sigiloso sucesor del capitalismo*, Ariel, Barcelona, 2024.
 
 [^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 93 [PDF] [trad. propia].
+
+[^pasquinelli]: M. Pasquinelli, *The Eye of the Master. A Social History of Artificial Intelligence*, Verso, Londres, 2023.
+
+[^zukerfeld]: M. Zukerfeld, *Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo informacional. Volumen I*, tesis doctoral, FLACSO, Buenos Aires, 2010.
+
+[^flores]: J. A. Flores Farfán, *Lengua y poder. Aspectos teóricos, metodológicos y empíricos de la revitalización lingüística*, Universidad Veracruzana, Xalapa, 2018.
