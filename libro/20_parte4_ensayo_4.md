@@ -112,6 +112,8 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 
 52. La subjetividad múltiple no se produce consumiendo, sino interrumpiendo el flujo: toda práctica que desenganche es una línea de fuga.
 
+53. Frente a la servidumbre del enganche, la alfabetización mediática no es un adorno pedagógico: aprender a leer algoritmos, sesgos e interfaces es una condición de la autonomía, como sostiene A. Le Voci Sayad al proponer caminos para la educación mediática ante la inteligencia artificial[^savad].
+
 ---
 
 [^1]: L. Gomis, *Teoría del periodismo,* Paidós, Barcelona, 1992, p. 16.
@@ -123,3 +125,5 @@ Los massmedia son la fase terminal y la materialidad de la gramática mediática
 [^olmedo]: R. A. Olmedo Neri, «La plataformización como objeto de estudio comunicacional: premisas, quimeras y líneas emergentes desde el contexto latinoamericano», *Cuadernos del Pensamiento Crítico Latinoamericano*, N.º 108, CLACSO, Buenos Aires, 2026, p. 1.
 
 [^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 58 [PDF] [trad. propia].
+
+[^savad]: A. Le Voci Sayad, *Inteligencia artificial y pensamiento crítico. Caminos para la educación mediática*, UNIMINUTO / Instituto Palavra Aberta, Bogotá, 2024.
