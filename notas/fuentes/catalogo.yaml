@@ -46,7 +46,7 @@ fuentes:
   notas: Enfoque comunicacional situado desde América Latina (CLACSO, ISBN 978-631-308-408-1). Ideal para actualizar
     el apartado latinoamericano del cap. 10 y el concepto de plataforma.
 - id: etica_o_ideologia_de_la_inteligencia_artificial_adel
-  archivo: Ética-o-ideología-de-la-inteligencia-artificial-Adela-Cortina.pdf
+  archivo: ¿Ética-o-ideología-de-la-inteligencia-artificial-Adela-Cortina.pdf
   formato: pdf
   sha256: 24fd3891d930ded73c5407236bfdcd1e3d68e339140ba11d791a6bb5943697f4
   titulo: ¿Ética o ideología de la inteligencia artificial?
@@ -375,7 +375,8 @@ fuentes:
   ficha: notas/fuentes/matute.md
   notas: Crónica divulgativa basada en reportaje de Eli Saslow (The New York Times) sobre el Alignment Research
     Center (ARC, Paul Christiano, Mike Winer) y la opacidad de los modelos actuales. Descartada como fuente citable
-    (2026-12-01) — el autor confirmó que el texto fue solo una sugerencia por mensajería, sin material publicado citable.
+    (2026-12-01) — el autor confirmó que el texto fue solo una sugerencia por mensajería, sin material publicado
+    citable.
 - id: unesco_guia_para_ia_generativa
   archivo: unesco guia para IA generativa.pdf
   formato: pdf
@@ -514,8 +515,7 @@ fuentes:
   idioma: es
   tipo: libro
   postura_dialogo: afin
-  cita_europea: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid,
-    2022.
+  cita_europea: B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, Taurus, Madrid, 2022.
   paginas: 59
   caracteres: 112674
   requiere_ocr: false
@@ -897,3 +897,1499 @@ fuentes:
   ficha: notas/fuentes/contexto_yuval_noah_harari.md
   notas: CONTEXTO SINTÉTICO (no es referencia bibliográfica primaria ni sustituye las obras originales; apoyo conceptual
     para redacción).
+- id: 2024_varoufakis_tecnofeudalismo
+  archivo: 2024-Varoufakis-Tecnofeudalismo.pdf
+  formato: pdf
+  sha256: 5083838206071346ed770bf7942acc3bb3a685d349930b6749f4103624b80a1f
+  titulo: Tecnofeudalismo. El sigiloso sucesor del capitalismo
+  autor: Yanis Varoufakis
+  anio: '2024'
+  editorial: Centro de Libros PAPF (Grupo Planeta)
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: Y. Varoufakis, *Tecnofeudalismo. El sigiloso sucesor del capitalismo*, Centro de Libros PAPF, Barcelona,
+    2024.
+  paginas: 391
+  caracteres: 526251
+  requiere_ocr: false
+  temas:
+  - tecnofeudalismo
+  - capital_nube
+  - renta_digital
+  - siervos_de_la_nube
+  - crisis_teoria_valor
+  capitulos_destino:
+  - 08
+  - '19'
+  - '21'
+  - '22'
+  - '24'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/2024_varoufakis_tecnofeudalismo.md
+  notas: 'Edición electrónica (trad. Marta Valdivieso). Aporta la tesis del capital-nube y los «siervos de la nube»:
+    usar como diagnóstico económico, no como concepto cerrado.'
+- id: 2026_innerarity_teoria_critica_ia
+  archivo: 2026-Innerarity-teoria_critica_IA.pdf
+  formato: pdf
+  sha256: a15ba472701704ca4a21795b9610a9eb40643d94f791537cf36ba690f6b0f39f
+  titulo: Una teoría crítica de la inteligencia artificial
+  autor: Daniel Innerarity
+  anio: '2025'
+  editorial: Galaxia Gutenberg
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: D. Innerarity, *Una teoría crítica de la inteligencia artificial*, Galaxia Gutenberg, Barcelona,
+    2025.
+  paginas: 551
+  caracteres: 875355
+  requiere_ocr: false
+  temas:
+  - razon_algoritmica
+  - democracia
+  - transparencia
+  - gobernanza
+  - automatizacion
+  capitulos_destino:
+  - '07'
+  - '17'
+  - '22'
+  - '23'
+  - '24'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/2026_innerarity_teoria_critica_ia.md
+  notas: 'ISBN 978-84-19738-37-0. El nombre del archivo indica 2026, pero los créditos verificados dicen «© Daniel
+    Innerarity, 2025»: usar 2025. Contrapunto liberal-democrático a la matriz biopolítica del libro.'
+- id: 877_texto_del_articulo_4633_2_10_20250429
+  archivo: 877-Texto del artículo-4633-2-10-20250429.pdf
+  formato: pdf
+  sha256: 01f6ae5de8c7565c193f8fb4b8af72164310d88c5605502937f466c31d6e6bd3
+  titulo: 'Reseña de «Data Grab: The New Colonialism of Big Tech (and How to Fight Back)» de Ulises A. Mejías y
+    Nick Couldry'
+  autor: Ana Garcia-Arranz
+  anio: '2025'
+  editorial: methaodos.revista de ciencias sociales, vol. 13, n.º 1
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: articulo
+  postura_dialogo: insumo_empirico
+  cita_europea: 'A. Garcia-Arranz, «Reseña de *Data Grab: The New Colonialism of Big Tech (and How to Fight Back)*»,
+    *methaodos.revista de ciencias sociales*, vol. 13, n.º 1, 2025, m251301c01.'
+  paginas: 3
+  caracteres: 14297
+  requiere_ocr: false
+  temas:
+  - colonialismo_de_datos
+  - big_tech
+  - reseña
+  - apropiacion_de_datos
+  - resistencia
+  capitulos_destino:
+  - '21'
+  - '22'
+  - '23'
+  estado: fichado
+  ficha: notas/fuentes/877_texto_del_articulo_4633_2_10_20250429.md
+  notas: Reseña (3 págs.) de Data Grab (WH Allen, 2024). Sirve como síntesis del argumento y para localizar la obra;
+    no sustituye su lectura.
+- id: accelerate_robin_mackay
+  archivo: Accelerate - Robin Mackay.pdf
+  formato: pdf
+  sha256: cfb3b41eddea57517db62e6c6ab2dcb572f0cb965c7d9ff647067ef9f605bcb1
+  titulo: Accelerate. The Accelerationist Reader
+  autor: Robin Mackay y Armen Avanessian (eds.)
+  anio: '2014'
+  editorial: Urbanomic / Sequence Press
+  ciudad: Falmouth
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: R. Mackay y A. Avanessian (eds.), *Accelerate. The Accelerationist Reader*, Urbanomic / Sequence
+    Press, Falmouth, 2014.
+  paginas: 546
+  caracteres: 918871
+  requiere_ocr: false
+  temas:
+  - aceleracionismo
+  - maquinismo
+  - cibercultura
+  - marxismo
+  - postcapitalismo
+  capitulos_destino:
+  - 08
+  - '13'
+  - '21'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/accelerate_robin_mackay.md
+  notas: 'Antología canónica del aceleracionismo (ISBN 978-0-9575295-5-7). El año 2014 se reconstruye: la línea
+    de créditos aparece dañada por el OCR («Published in 201…»).'
+- id: aceleracionismo_estrategias_para_una_transicion_haci
+  archivo: Aceleracionismo__Estrategias_para_una_transición_hacia_el_--_Armen_Avanessian;_Mauro_Reis_--_2017_--_Caja_Negra_--_9871622589_--_c247b16374af931e5bb51880c76adfce_--_Anna’s_Archive.pdf
+  formato: pdf
+  sha256: 69a27e1214e52f6f93c5ba9650871caad5b21f85e35eaf480ff056e9b664fd7c
+  titulo: Aceleracionismo. Estrategias para una transición hacia el postcapitalismo
+  autor: Armen Avanessian y Mauro Reis (comps.)
+  anio: '2017'
+  editorial: Caja Negra Editora
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: A. Avanessian y M. Reis (comps.), *Aceleracionismo. Estrategias para una transición hacia el postcapitalismo*,
+    Caja Negra Editora, Buenos Aires, 2017.
+  paginas: 274
+  caracteres: 510967
+  requiere_ocr: false
+  temas:
+  - aceleracionismo
+  - postcapitalismo
+  - automatizacion
+  - xenofeminismo
+  - prometeismo
+  capitulos_destino:
+  - 08
+  - '13'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/aceleracionismo_estrategias_para_una_transicion_haci.md
+  notas: Compilación de Caja Negra (ISBN 978-987-1622-58-0) con el manifiesto de Williams y Srnicek y las réplicas
+    de Land, Bifo, Negri, Terranova, Fisher, Shaviro, Noys, Brassier y Negarestani.
+- id: articulo_350623_2026_12_05
+  archivo: Artículo_350623_2026-12-05.pdf
+  formato: pdf
+  sha256: 80eb1e4274367d67afc42d4a7f37b4374a702f445264d0084d026ec570b08f81
+  titulo: Ficha comercial de «Esclavos del algoritmo» (Laura G. de Rivera)
+  autor: Laura G. de Rivera (ficha comercial)
+  anio: '2026'
+  editorial: Debate
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: nota_personal
+  postura_dialogo: por_definir
+  cita_europea: L. G. de Rivera, *Esclavos del algoritmo*, Debate, [VERIFICAR CIUDAD], 2026.
+  paginas: 1
+  caracteres: 1757
+  requiere_ocr: false
+  temas:
+  - referencia_comercial
+  - algoritmo
+  - libro_no_indexado
+  capitulos_destino: []
+  estado: descartado
+  ficha: notas/fuentes/articulo_350623_2026_12_05.md
+  notas: 'DESCARTADO como fuente (2026-12-08): es una ficha comercial de librería (1 pág.) sin texto de la obra.
+    Se conserva como referencia de la existencia de *Esclavos del algoritmo* (Debate, 328 págs., EAN 9788410214538).'
+- id: atlas_de_inteligencia_artificial_kate_crawford_z_lib
+  archivo: Atlas de inteligencia artificial (Kate Crawford) (Z-Library).pdf
+  formato: pdf
+  sha256: 3634edfd2519ce93779af1f5b419022aff5d28205c1407af2ec437dd6648099e
+  titulo: Atlas de inteligencia artificial. Poder, política y los costos planetarios
+  autor: Kate Crawford
+  anio: '2022'
+  editorial: Fondo de Cultura Económica
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: K. Crawford, *Atlas de inteligencia artificial. Poder, política y los costos planetarios*, Fondo
+    de Cultura Económica, Buenos Aires, 2022.
+  paginas: 476
+  caracteres: 711560
+  requiere_ocr: false
+  temas:
+  - materialidad_de_la_ia
+  - extraccion
+  - trabajo
+  - datos
+  - clasificacion
+  - poder
+  capitulos_destino:
+  - '07'
+  - 08
+  - '17'
+  - '21'
+  - '22'
+  - '28'
+  estado: fichado
+  ficha: notas/fuentes/atlas_de_inteligencia_artificial_kate_crawford_z_lib.md
+  notas: Traducción de Francisco Díaz Klaassen (ISBN 978-987-719-382-4), edición argentina de la obra de Yale University
+    Press (2021). Referencia central para la materialidad extractiva de la IA.
+- id: bernard_stiegler_el_saber_del_trabajo_ma
+  archivo: Bernard_Stiegler_El_saber_del_trabajo_Ma.pdf
+  formato: pdf
+  sha256: dc3d7101e0aba081a2f83484ada865cbb2ce5b46d2c50e4f2dfe0d50c19ab0f5
+  titulo: El saber del trabajo
+  autor: Bernard Stiegler
+  anio: ''
+  editorial: '[VERIFICAR PUBLICACIÓN]'
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: B. Stiegler, «El saber del trabajo», [VERIFICAR PUBLICACIÓN], [VERIFICAR CIUDAD], [VERIFICAR AÑO].
+  paginas: 5
+  caracteres: 4
+  requiere_ocr: true
+  temas:
+  - proletarizacion
+  - tecnica
+  - memoria
+  - atencion
+  - automatizacion
+  capitulos_destino:
+  - 08
+  - '17'
+  - '21'
+  - '31'
+  estado: pendiente_ficha
+  ficha: notas/fuentes/bernard_stiegler_el_saber_del_trabajo_ma.md
+  notas: 'PDF de 5 págs. sin capa de texto (4 caracteres extraídos): no es fichable ni citable hasta aplicar OCR
+    o conseguir el original. El título proviene del nombre del archivo.'
+- id: capitalismo_de_plataforma_nick_srnicek
+  archivo: Capitalismo de Plataforma-Nick Srnicek.pdf
+  formato: pdf
+  sha256: 81d468c8c5d1dde48c706f42a78dbfd23442f99263aa6d6cb268b6aab5596da3
+  titulo: Capitalismo de plataformas
+  autor: Nick Srnicek
+  anio: ''
+  editorial: '[VERIFICAR EDITORIAL]'
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: N. Srnicek, *Capitalismo de plataformas*, [VERIFICAR EDITORIAL], [VERIFICAR CIUDAD], [VERIFICAR
+    AÑO].
+  paginas: 113
+  caracteres: 112
+  requiere_ocr: true
+  temas:
+  - capitalismo_de_plataformas
+  - monopolio
+  - datos
+  - trabajo_digital
+  - economia_politica
+  capitulos_destino:
+  - 08
+  - '19'
+  - '21'
+  - '22'
+  estado: pendiente_ficha
+  ficha: notas/fuentes/capitalismo_de_plataforma_nick_srnicek.md
+  notas: 'PDF sin capa de texto utilizable (112 caracteres extraídos en 113 págs.): requiere OCR previo. No citar
+    hasta OCR o cotejo con la edición impresa.'
+- id: couldry_and_mejias_preface_and_ch_1
+  archivo: Couldry-and-Mejias-Preface-and-Ch-1.pdf
+  formato: pdf
+  sha256: d30247caa8cf9dc6ac34fef834ff06087ed72308e8842fce1b3eebe1e790580c
+  titulo: The Costs of Connection. How Data Is Colonizing Human Life and Appropriating It for Capitalism
+  autor: Nick Couldry y Ulises A. Mejías
+  anio: '2019'
+  editorial: Stanford University Press
+  ciudad: Stanford
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: N. Couldry y U. A. Mejías, *The Costs of Connection. How Data Is Colonizing Human Life and Appropriating
+    It for Capitalism*, Stanford University Press, Stanford, 2019.
+  paginas: 62
+  caracteres: 116912
+  requiere_ocr: false
+  temas:
+  - colonialismo_de_datos
+  - relaciones_de_datos
+  - cuantificacion_social
+  - capitalismo_de_plataformas
+  - desposesion
+  capitulos_destino:
+  - 08
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  estado: fichado
+  ficha: notas/fuentes/couldry_and_mejias_preface_and_ch_1.md
+  notas: El PDF contiene solo el prefacio y el capítulo 1 (62 págs.) de la obra completa; el resto debe consultarse
+    en la edición impresa.
+- id: de_cero_a_uno_como_inventar_peter_thiel_vl
+  archivo: De Cero a Uno Como Inventar - Peter Thiel VL.pdf
+  formato: pdf
+  sha256: 6a6337b5c7863ce17ebae2949c4835de92bae176c31716fa38e7318f593f1e93
+  titulo: De cero a uno. Cómo inventar el futuro
+  autor: Peter Thiel (con Blake Masters)
+  anio: '2015'
+  editorial: Centro Libros PAPF (Gestión 2000)
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: critica
+  cita_europea: P. Thiel (con B. Masters), *De cero a uno. Cómo inventar el futuro*, Centro Libros PAPF, Barcelona,
+    2015.
+  paginas: 120
+  caracteres: 292320
+  requiere_ocr: false
+  temas:
+  - monopolio
+  - emprendimiento
+  - ideologia_californiana
+  - tecnologia
+  - competencia
+  capitulos_destino:
+  - '07'
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/de_cero_a_uno_como_inventar_peter_thiel_vl.md
+  notas: 'Traducción de María Maestro (ISBN 978-84-9875-398-1). Documento primario de la ideología emprendedora
+    de Silicon Valley: leerlo como objeto de crítica, no como manual.'
+- id: durand_c_tecnofeudalismo_critica_de_la_economia_digi
+  archivo: Durand, C. - Tecnofeudalismo - Crítica de la economía digital [2021].pdf
+  formato: pdf
+  sha256: f30fe495319e7263dec0b68429d6af9d52f6319bc131a786a2110a88c691d2cc
+  titulo: Tecnofeudalismo. Crítica de la economía digital
+  autor: Cédric Durand
+  anio: '2021'
+  editorial: Holobionte Ediciones
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: C. Durand, *Tecnofeudalismo. Crítica de la economía digital*, Holobionte Ediciones, Barcelona, 2021.
+  paginas: 211
+  caracteres: 485110
+  requiere_ocr: false
+  temas:
+  - tecnofeudalismo
+  - rentas_intangibles
+  - gubernamentalidad_algoritmica
+  - ideologia_californiana
+  - monopolio
+  capitulos_destino:
+  - 08
+  - '10'
+  - '19'
+  - '21'
+  - '22'
+  - '23'
+  estado: fichado
+  ficha: notas/fuentes/durand_c_tecnofeudalismo_critica_de_la_economia_digi.md
+  notas: 'Traducción de Federico Fernández Giordano (ISBN 978-84-123170-3-9), edición de acceso abierto. Contrapunto
+    riguroso a Varoufakis: comparte el diagnóstico de la renta digital pero problematiza la etiqueta «feudalismo».'
+- id: el_enemigo_conoce_el_sistema_marta_peirano
+  archivo: El enemigo conoce el sistema- Marta Peirano.pdf
+  formato: pdf
+  sha256: 3fd7c08a9c1d68ce55148dc0e2259e3fdb6df5ed54f6498683c9dd4fa016159e
+  titulo: El enemigo conoce el sistema. Manipulación de ideas, personas e influencias después de la economía de
+    la atención
+  autor: Marta Peirano
+  anio: '2019'
+  editorial: Penguin Random House Grupo Editorial (Debate)
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Peirano, *El enemigo conoce el sistema. Manipulación de ideas, personas e influencias después
+    de la economía de la atención*, Debate, Barcelona, 2019.
+  paginas: 349
+  caracteres: 653649
+  requiere_ocr: false
+  temas:
+  - economia_de_la_atencion
+  - vigilancia
+  - manipulacion
+  - diseno_oscuro
+  - plataformas
+  capitulos_destino:
+  - '17'
+  - '18'
+  - '19'
+  - '22'
+  - '23'
+  - '24'
+  estado: fichado
+  ficha: notas/fuentes/el_enemigo_conoce_el_sistema_marta_peirano.md
+  notas: Penguin Random House (ISBN 978-84-1763-640-1). Recorrido por la economía de la atención, la vigilancia
+    y la manipulación algorítmica; muy útil para caps. 17-19 y 22-24.
+- id: el_capitalismo_ha_muerto_mckenzie_wark_lee_las_prime
+  archivo: El-capitalismo-ha-muerto_McKenzie-Wark_Lee-las-primeras-paginas.pdf
+  formato: pdf
+  sha256: 3a821f0b1d9596c0aa7ce5a3b141698c2b72f46eea2cc01f53d397f19280cac7
+  titulo: El capitalismo ha muerto. ¿Hay algo peor? (primeras páginas)
+  autor: McKenzie Wark
+  anio: '2021'
+  editorial: Holobionte Ediciones
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Wark, *El capitalismo ha muerto. ¿Hay algo peor?*, Holobionte Ediciones, Barcelona, 2021.
+  paginas: 20
+  caracteres: 23764
+  requiere_ocr: false
+  temas:
+  - vectorialismo
+  - clase_vectorial
+  - informacion
+  - capitalismo
+  - tecnofeudalismo
+  capitulos_destino:
+  - 08
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/el_capitalismo_ha_muerto_mckenzie_wark_lee_las_prime.md
+  notas: Extracto de las primeras 20 págs. de la edición española (ISBN 978-84-123170-3-9; original en Verso, 2019).
+    Para el texto completo, usar la edición inglesa indexada.
+- id: el_trabajo_capitalismo
+  archivo: El-trabajo-capitalismo.pdf
+  formato: pdf
+  sha256: e1e5c1de9f295567cdcb55258a0a88ec80838dcb750806bbfff9910495064f94
+  titulo: El trabajo en el capitalismo contemporáneo. Tecnologías digitales y nuevas cotidianidades laborales
+  autor: María Lorena Capogrossi, Cristina Teixeira Marins y Hernán M. Palermo (coords.)
+  anio: '2025'
+  editorial: CLACSO
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: insumo_empirico
+  cita_europea: M. L. Capogrossi, C. Teixeira Marins y H. M. Palermo (coords.), *El trabajo en el capitalismo contemporáneo.
+    Tecnologías digitales y nuevas cotidianidades laborales*, CLACSO, Buenos Aires, 2025.
+  paginas: 282
+  caracteres: 653998
+  requiere_ocr: false
+  temas:
+  - trabajo_digital
+  - plataformas
+  - informalidad
+  - latinoamerica
+  - cotidianidad_laboral
+  capitulos_destino:
+  - 08
+  - '19'
+  - '21'
+  - '23'
+  estado: fichado
+  ficha: notas/fuentes/el_trabajo_capitalismo.md
+  notas: Volumen colectivo del Grupo de Trabajo CLACSO (ISBN 978-631-308-040-3). Insumo empírico sobre plataformas
+    y trabajo en América Latina.
+- id: evgeny_morozov_cr_tica_de_la_raz_n_tecnofeudal_nlr_1
+  archivo: Evgeny Morozov, Cr tica de la raz n tecnofeudal, NLR 133 134.pdf
+  formato: pdf
+  sha256: 945324abfed131a69c189e2cf819ce46e32785681241ab2ce409af53764c722a
+  titulo: Crítica de la razón tecnofeudal
+  autor: Evgeny Morozov
+  anio: '2022'
+  editorial: New Left Review (n.º 133/134)
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: articulo
+  postura_dialogo: dialogo_critico
+  cita_europea: E. Morozov, «Crítica de la razón tecnofeudal», *New Left Review*, n.º 133/134, 2022.
+  paginas: 43
+  caracteres: 112847
+  requiere_ocr: false
+  temas:
+  - tecnofeudalismo
+  - critica_ideologia
+  - clase_y_estado
+  - planificacion_democratica
+  - plataformas
+  capitulos_destino:
+  - 08
+  - '21'
+  - '22'
+  - '24'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/evgeny_morozov_cr_tica_de_la_raz_n_tecnofeudal_nlr_1.md
+  notas: 'Artículo de la edición hispana de New Left Review (marzo-junio de 2022). Objeción de fondo a la tesis
+    tecnofeudal: sirve para someterla a crítica antes de adoptarla.'
+- id: fct_c2
+  archivo: FCT_c2.pdf
+  formato: pdf
+  sha256: 9af080fd19579d38a8500b792758fd93cf9562b1d1d3336b6a121a14837b4117
+  titulo: Foundations of Critical Theory. Media, Communication and Society, Volume Two
+  autor: Christian Fuchs
+  anio: '2022'
+  editorial: Routledge
+  ciudad: Nueva York
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: C. Fuchs, *Foundations of Critical Theory. Media, Communication and Society, Volume Two*, Routledge,
+    Nueva York, 2022.
+  paginas: 39
+  caracteres: 95896
+  requiere_ocr: false
+  temas:
+  - teoria_critica
+  - comunicacion
+  - marxismo
+  - ideologia
+  - capitalismo_digital
+  capitulos_destino:
+  - 08
+  - '10'
+  - '12'
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/fct_c2.md
+  notas: Routledge (ISBN 978-1-032-05786-6). El PDF contiene 39 págs. (apertura y primeros capítulos) del volumen
+    II de la serie de Fuchs.
+- id: fisher_mark_los_fantasmas_de_mi_vida
+  archivo: Fisher-Mark-Los-Fantasmas-De-Mi-Vida.pdf
+  formato: pdf
+  sha256: 8bdaf359026ff85d7a537d3aaf1f388f235a4cd8b07be31acafc2a37140c0485
+  titulo: Los fantasmas de mi vida. Escritos sobre depresión, hauntología y futuros perdidos
+  autor: Mark Fisher
+  anio: '2018'
+  editorial: Caja Negra Editora
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Fisher, *Los fantasmas de mi vida. Escritos sobre depresión, hauntología y futuros perdidos*,
+    Caja Negra Editora, Buenos Aires, 2018.
+  paginas: 267
+  caracteres: 480887
+  requiere_ocr: false
+  temas:
+  - hauntologia
+  - depresion
+  - futuros_perdidos
+  - realismo_capitalista
+  - cultura_popular
+  capitulos_destino:
+  - '13'
+  - '15'
+  - '17'
+  - '23'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/fisher_mark_los_fantasmas_de_mi_vida.md
+  notas: Traducción de Fernando Bruno (ISBN 978-987-1622-61-0), original en Zero Books (2014). Reúne ensayos sobre
+    depresión, hauntología y cultura popular; clave para la dimensión subjetiva del cierre del futuro.
+- id: garces_m_nueva_ilustracion_radical_barcelona_2021_48
+  archivo: Garcés, M.-Nueva Ilustración Radical, Barcelona, 2021. 48 pp..pdf
+  formato: pdf
+  sha256: a778e5ab21222e4b1a44ae16bb8d1043a9a2925bac449cb2a904f5d0acf77574
+  titulo: Nueva ilustración radical
+  autor: Marina Garcés
+  anio: '2017'
+  editorial: Editorial Anagrama
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: M. Garcés, *Nueva ilustración radical*, Editorial Anagrama, Barcelona, 2017.
+  paginas: 49
+  caracteres: 98454
+  requiere_ocr: false
+  temas:
+  - ilustracion_radical
+  - filosofia
+  - posthumanismo
+  - conocimiento
+  - emancipacion
+  capitulos_destino:
+  - '07'
+  - '13'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/garces_m_nueva_ilustracion_radical_barcelona_2021_48.md
+  notas: ISBN 978-84-339-3838-1; el PDF es un extracto de 48 págs. (portada, preámbulo y tres capítulos). El nombre
+    del archivo indica 2021, pero los créditos dicen «© Marina Garcés, 2017».
+- id: generacin_post_alfa_franco_berardi_bifo
+  archivo: Generacin-post-alfa-Franco-Berardi-Bifo.pdf
+  formato: pdf
+  sha256: 14557b5fbb818fb30cac827549c3a43f3c0498ca0638428683ff226aeb1cd4e5
+  titulo: Generación post-alfa. Patologías e imaginarios en el semiocapitalismo
+  autor: Franco «Bifo» Berardi
+  anio: '2007'
+  editorial: Tinta Limón Ediciones
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: F. «Bifo» Berardi, *Generación post-alfa. Patologías e imaginarios en el semiocapitalismo*, Tinta
+    Limón Ediciones, Buenos Aires, 2007.
+  paginas: 264
+  caracteres: 465294
+  requiere_ocr: false
+  temas:
+  - semiocapitalismo
+  - patologias
+  - juventud
+  - trabajo_cognitivo
+  - imaginario
+  capitulos_destino:
+  - 08
+  - '13'
+  - '17'
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/generacin_post_alfa_franco_berardi_bifo.md
+  notas: Tinta Limón (ISBN 978-987-23140-4-0), traducción de Patricia Amigot, Manuel Aguilar y Ezequiel Gatto. Diagnóstico
+    del semiocapitalismo y sus patologías en la generación «post-alfa».
+- id: gubernamentalidad_algori_tmica_y_perspec
+  archivo: Gubernamentalidad_algori_tmica_y_perspec.pdf
+  formato: pdf
+  sha256: 9529de1f29c7429b868809c77de647a7930f846baa8d28ae55c7cd96d912571d
+  titulo: 'Gubernamentalidad algorítmica y perspectivas de emancipación: ¿La disparidad como condición de individuación
+    a través de la relación?'
+  autor: Antoinette Rouvroy y Thomas Berns
+  anio: '2016'
+  editorial: Adenda Filosófica, n.º 1 (orig. Réseaux, n.º 177, 2013)
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: articulo
+  postura_dialogo: afin
+  cita_europea: 'A. Rouvroy y T. Berns, «Gubernamentalidad algorítmica y perspectivas de emancipación: ¿La disparidad
+    como condición de individuación a través de la relación?», *Adenda Filosófica*, n.º 1, 2016 [orig. *Réseaux*,
+    n.º 177, 2013, pp. 163-196].'
+  paginas: 30
+  caracteres: 87164
+  requiere_ocr: false
+  temas:
+  - gubernamentalidad_algoritmica
+  - perfilado
+  - individuacion
+  - emancipacion
+  - foucault
+  capitulos_destino:
+  - '07'
+  - '17'
+  - '18'
+  - '19'
+  - '22'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/gubernamentalidad_algori_tmica_y_perspec.md
+  notas: Traducción de Ernesto Feuerhake (revista Adenda Filosófica, N.º 1, diciembre de 2016; original en Réseaux,
+    2013). Texto clave para el concepto de gubernamentalidad algorítmica.
+- id: ia_y_pensamiento_critico
+  archivo: IA-Y-PENSAMIENTO-CRITICO.pdf
+  formato: pdf
+  sha256: d52db1099b6fc9c2f1642df594aa836888d106fb3b1d231ed0841e2af9ad623a
+  titulo: Inteligencia artificial y pensamiento crítico. Caminos para la educación mediática
+  autor: Alexandre Le Voci Sayad
+  anio: '2024'
+  editorial: Corporación Universitaria Minuto de Dios (UNIMINUTO) / Instituto Palavra Aberta
+  ciudad: Bogotá
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: A. Le Voci Sayad, *Inteligencia artificial y pensamiento crítico. Caminos para la educación mediática*,
+    UNIMINUTO / Instituto Palavra Aberta, Bogotá, 2024.
+  paginas: 149
+  caracteres: 312681
+  requiere_ocr: false
+  temas:
+  - educacion_mediatica
+  - pensamiento_critico
+  - alfabetizacion_digital
+  - ia
+  - pedagogia
+  capitulos_destino:
+  - '07'
+  - '10'
+  - '14'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/ia_y_pensamiento_critico.md
+  notas: Traducción al español (marzo de 2024) del original brasileño de 2023 (ISBN 978-958-763-715-1). Enfoque
+    pedagógico y de alfabetización mediática; útil para el cap. 10 y el 14.
+- id: lengua_y_poder_aspectos_teoricos_metodol
+  archivo: LENGUA_Y_PODER_ASPECTOS_TEORICOS_METODOL.pdf
+  formato: pdf
+  sha256: c404d8e9317e4944b50f2702a4efcdff49fb16b1e6ff9e2535682430446a0130
+  titulo: Lengua y poder. Aspectos teóricos, metodológicos y empíricos de la revitalización lingüística
+  autor: José Antonio Flores Farfán
+  anio: '2018'
+  editorial: Universidad Veracruzana
+  ciudad: Xalapa
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: insumo_empirico
+  cita_europea: J. A. Flores Farfán, *Lengua y poder. Aspectos teóricos, metodológicos y empíricos de la revitalización
+    lingüística*, Universidad Veracruzana, Xalapa, 2018.
+  paginas: 174
+  caracteres: 487414
+  requiere_ocr: false
+  temas:
+  - sociolinguistica
+  - revitalizacion_linguistica
+  - poder
+  - lenguas_indigenas
+  - mexico
+  capitulos_destino:
+  - '10'
+  - '12'
+  - '14'
+  - '15'
+  estado: fichado
+  ficha: notas/fuentes/lengua_y_poder_aspectos_teoricos_metodol.md
+  notas: Universidad Veracruzana (ISBN 978-607-502-722-7). Estudios de sociolingüística y revitalización de lenguas
+    indígenas en México; útil para la dimensión lingüística del poder.
+- id: la_nueva_oligarquia_tecnologica_poder_si
+  archivo: La_nueva_oligarquia_tecnologica_Poder_si.pdf
+  formato: pdf
+  sha256: 442befeba7a7e4959f7dd6fc0de7a3822eaf4094ae3f18ec8b9c80886deeb73c
+  titulo: La nueva oligarquía tecnológica
+  autor: Ariel Goldstein
+  anio: '2026'
+  editorial: Editorial Marea
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: A. Goldstein, *La nueva oligarquía tecnológica*, Editorial Marea, Buenos Aires, 2026.
+  paginas: 15
+  caracteres: 18529
+  requiere_ocr: false
+  temas:
+  - oligarquia_tecnologica
+  - poder_politico
+  - millonarios_tech
+  - latinoamerica
+  - democracia
+  capitulos_destino:
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  estado: fichado
+  ficha: notas/fuentes/la_nueva_oligarquia_tecnologica_poder_si.md
+  notas: Edición argentina (ISBN 978-987-823-120-4); el PDF contiene solo las primeras 15 págs. (índice y apertura).
+    Verificar el subtítulo completo en la portada impresa.
+- id: marc_andreessen_techno_optimist_manifesto
+  archivo: Marc-Andreessen-Techno-optimist-manifesto.pdf
+  formato: pdf
+  sha256: 9a9897570d58e61f85cfe4ce5aa9a663acad8441aec95905f07354342746f57c
+  titulo: The Techno-Optimist Manifesto
+  autor: Marc Andreessen
+  anio: '2023'
+  editorial: Andreessen Horowitz
+  ciudad: ''
+  url: ''
+  idioma: en
+  tipo: articulo
+  postura_dialogo: critica
+  cita_europea: M. Andreessen, «The Techno-Optimist Manifesto», Andreessen Horowitz, 16 de octubre de 2023.
+  paginas: 13
+  caracteres: 57
+  requiere_ocr: true
+  temas:
+  - tecnooptimismo
+  - ideologia_californiana
+  - aceleracionismo
+  - crecimiento
+  capitulos_destino:
+  - '07'
+  - '21'
+  - '22'
+  estado: pendiente_ficha
+  ficha: notas/fuentes/marc_andreessen_techno_optimist_manifesto.md
+  notas: PDF original sin capa de texto utilizable (57 caracteres). Para trabajar el contenido, usar la versión
+    anotada de Grosser ya indexada; conservar este archivo como original de referencia.
+- id: matteo_pasquinelli_the_eye_of_the_master_a_social_hi
+  archivo: Matteo-Pasquinelli-The-Eye-of-the-Master_-A-Social-History-of-Artificial-Intelligence-Verso-2023.pdf
+  formato: pdf
+  sha256: 65f7b3ef2b8d4614b8481f3350022ba4b7d458a579f86ff1f75bcad9ffeb41fb
+  titulo: The Eye of the Master. A Social History of Artificial Intelligence
+  autor: Matteo Pasquinelli
+  anio: '2023'
+  editorial: Verso
+  ciudad: Londres
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Pasquinelli, *The Eye of the Master. A Social History of Artificial Intelligence*, Verso, Londres,
+    2023.
+  paginas: 267
+  caracteres: 589674
+  requiere_ocr: false
+  temas:
+  - historia_social_de_la_ia
+  - division_del_trabajo
+  - babbage
+  - intelecto_general
+  - automatizacion
+  capitulos_destino:
+  - 08
+  - '10'
+  - '12'
+  - '17'
+  - '21'
+  - '28'
+  estado: fichado
+  ficha: notas/fuentes/matteo_pasquinelli_the_eye_of_the_master_a_social_hi.md
+  notas: ISBN 978-1-78873-006-8. Genealogía materialista de la IA desde Babbage y Marx hasta el perceptrón; muy
+    útil para el cap. 12 (teoría lingüística del valor) y el 08.
+- id: sociofobia_rendueles
+  archivo: Sociofobia_Rendueles.pdf
+  formato: pdf
+  sha256: ff0552e51288bbf5e2f5ba37fb5bfe24871a7bdede26a9d9551b959834572b89
+  titulo: Sociofobia. El cambio político en la era de la utopía digital
+  autor: César Rendueles
+  anio: '2013'
+  editorial: Capitán Swing Libros
+  ciudad: Madrid
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: C. Rendueles, *Sociofobia. El cambio político en la era de la utopía digital*, Capitán Swing Libros,
+    Madrid, 2013.
+  paginas: 199
+  caracteres: 400727
+  requiere_ocr: false
+  temas:
+  - ciberfetichismo
+  - utopia_digital
+  - cooperacion
+  - instituciones
+  - capitalismo_postnuclear
+  capitulos_destino:
+  - '21'
+  - '22'
+  - '25'
+  - '26'
+  estado: fichado
+  ficha: notas/fuentes/sociofobia_rendueles.md
+  notas: Capitán Swing (ISBN 978-84-941690-0-7, licencia Creative Commons). Crítica del ciberfetichismo y de la
+    idea de que Internet produce cooperación por sí misma; útil para el debate sobre la multitud.
+- id: tds_util_33_ia_web
+  archivo: TDS-UTIL_33_IA_web.pdf
+  formato: pdf
+  sha256: a18fd7534beb448e15620d20150f98f419232d07e0a0990d2a4224d44221cc30
+  titulo: 'Inteligencia artificial: jugar o romper la baraja'
+  autor: Margarita Padilla García
+  anio: '2025'
+  editorial: Traficantes de Sueños
+  ciudad: Madrid
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: 'M. Padilla García, *Inteligencia artificial: jugar o romper la baraja*, Traficantes de Sueños,
+    Madrid, 2025.'
+  paginas: 272
+  caracteres: 459232
+  requiere_ocr: false
+  temas:
+  - ia
+  - tecnopolitica
+  - trabajo
+  - ideologia
+  - filosofia_de_la_tecnica
+  capitulos_destino:
+  - '07'
+  - '17'
+  - '22'
+  - '23'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/tds_util_33_ia_web.md
+  notas: UTIL 33 (ISBN 978-84-19833-46-4, Traficantes de Sueños). Cartografía tecnopolítica de la IA en seis bloques,
+    con cartas y recursos; útil por su tono pedagógico y militante.
+- id: techno_optimist_manifesto_andreessen_redacted_by_gro
+  archivo: Techno-Optimist-Manifesto-Andreessen-redacted-by-Grosser.pdf
+  formato: pdf
+  sha256: 8b3bcd609f2d4e8463d33f8aa561a39dd2c172e987686b72d98e26d1b9012fa0
+  titulo: The Techno-Optimist Manifesto (edición anotada y redactada por Grosser)
+  autor: Marc Andreessen; edición crítica de Grosser
+  anio: '2023'
+  editorial: Andreessen Horowitz
+  ciudad: ''
+  url: ''
+  idioma: en
+  tipo: articulo
+  postura_dialogo: critica
+  cita_europea: M. Andreessen, «The Techno-Optimist Manifesto», Andreessen Horowitz, 16 de octubre de 2023 (edición
+    anotada por Grosser).
+  paginas: 26
+  caracteres: 2585
+  requiere_ocr: true
+  temas:
+  - tecnooptimismo
+  - ideologia_californiana
+  - aceleracionismo
+  - crecimiento
+  - critica_de_la_tecnologia
+  capitulos_destino:
+  - '07'
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/techno_optimist_manifesto_andreessen_redacted_by_gro.md
+  notas: Versión intervenida del manifiesto de Andreessen (publicado el 16 de octubre de 2023). Sirve como objeto
+    primario de crítica ideológica, no como fuente de datos.
+- id: the_atlas_of_ai_power_politics_and_the_planetary_cos
+  archivo: The Atlas of AI Power, Politics, and the Planetary Costs of Artificial Intelligence.pdf
+  formato: pdf
+  sha256: 1f0cfb03e1ccde6bffed72abdd730b1d770766a4c83879e3e64c35786cd4f02d
+  titulo: Atlas of AI. Power, Politics, and the Planetary Costs of Artificial Intelligence
+  autor: Kate Crawford
+  anio: '2021'
+  editorial: Yale University Press
+  ciudad: New Haven
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: K. Crawford, *Atlas of AI. Power, Politics, and the Planetary Costs of Artificial Intelligence*,
+    Yale University Press, New Haven, 2021.
+  paginas: 336
+  caracteres: 599997
+  requiere_ocr: false
+  temas:
+  - materialidad_de_la_ia
+  - extraccion
+  - trabajo
+  - datos
+  - clasificacion
+  - poder
+  capitulos_destino:
+  - '07'
+  - 08
+  - '17'
+  - '21'
+  - '22'
+  - '28'
+  estado: fichado
+  ficha: notas/fuentes/the_atlas_of_ai_power_politics_and_the_planetary_cos.md
+  notas: 'Original en inglés del mismo libro que la edición del FCE: usar para citas textuales en inglés y para
+    verificar la paginación original. No duplicar argumentos en la edición castellana.'
+- id: wark_mckenzie_capital_is_dead_is_this_something_wors
+  archivo: Wark_McKenzie_Capital_Is_Dead_Is_This_Something_Worse_2019.pdf
+  formato: pdf
+  sha256: f8b7b10a1d880268e59dd2bb643827f297a8d1dbd5d5ba58e72c6ff0598d8a45
+  titulo: Capital Is Dead. Is This Something Worse?
+  autor: McKenzie Wark
+  anio: '2019'
+  editorial: Verso
+  ciudad: Londres
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Wark, *Capital Is Dead. Is This Something Worse?*, Verso, Londres, 2019.
+  paginas: 206
+  caracteres: 376089
+  requiere_ocr: false
+  temas:
+  - vectorialismo
+  - clase_vectorial
+  - informacion
+  - capitalismo
+  - renta
+  capitulos_destino:
+  - 08
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/wark_mckenzie_capital_is_dead_is_this_something_wors.md
+  notas: Original en inglés (ISBN 978-1-78873-530-8) del libro cuya edición española está indexada como extracto.
+    Usar esta versión para citas completas.
+- id: yuk_hui_fragmentar_el_futuro_ensayos_sob
+  archivo: YUK_HUI_Fragmentar_el_futuro_Ensayos_sob.pdf
+  formato: pdf
+  sha256: fc37cbbb63d3b8a1e97989069f7458ef6967d5a7f009afb8d724cf17a0c08637
+  titulo: Fragmentar el futuro. Ensayos sobre tecnodiversidad
+  autor: Yuk Hui
+  anio: '2020'
+  editorial: Caja Negra Editora
+  ciudad: Buenos Aires
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: Y. Hui, *Fragmentar el futuro. Ensayos sobre tecnodiversidad*, Caja Negra Editora, Buenos Aires,
+    2020.
+  paginas: 98
+  caracteres: 329961
+  requiere_ocr: false
+  temas:
+  - tecnodiversidad
+  - cosmotecnica
+  - algoritmo
+  - modernidad
+  - futuro
+  capitulos_destino:
+  - '07'
+  - '13'
+  - '22'
+  - '23'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/yuk_hui_fragmentar_el_futuro_ensayos_sob.md
+  notas: Traducción de Tadeo Lima (ISBN 978-987-1622-89-4). Ensayos sobre tecnodiversidad y cosmotécnica; contrapeso
+    a la idea de una tecnología universal.
+- id: zuboff_1
+  archivo: ZUBOFF_1.pdf
+  formato: pdf
+  sha256: 11623b77f64640be699b62c2b4c4c138ab8e507f29e3f2b63a7594719292d18a
+  titulo: La era del capitalismo de la vigilancia. La lucha por un futuro humano frente a las nuevas fronteras del
+    poder
+  autor: Shoshana Zuboff
+  anio: '2020'
+  editorial: Paidós
+  ciudad: Barcelona
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: S. Zuboff, *La era del capitalismo de la vigilancia. La lucha por un futuro humano frente a las
+    nuevas fronteras del poder*, Paidós, Barcelona, 2020.
+  paginas: 1975
+  caracteres: 2003721
+  requiere_ocr: false
+  temas:
+  - capitalismo_de_vigilancia
+  - excedente_conductual
+  - poder_instrumentario
+  - datos
+  - subjetividad
+  capitulos_destino:
+  - '17'
+  - '18'
+  - '19'
+  - '21'
+  - '22'
+  - '23'
+  estado: fichado
+  ficha: notas/fuentes/zuboff_1.md
+  notas: Traducción de Albino Santos Mosquera (ISBN 978-84-493-3762-8). Obra de referencia sobre el dispositivo
+    algorítmico; por su extensión (1.975 págs. PDF), citar por capítulo.
+- id: zukerfeld_capitalismo_y_conocimiento_volumen_i_el_ma
+  archivo: Zukerfeld-Capitalismo-y-Conocimiento-Volumen-I-El-Materialismo-Cognitivo-y-la-Tipología-del-Conocimiento.pdf
+  formato: pdf
+  sha256: 17378e17ffbfe3b2d3dd1e537e2d796355192a328dedde150cf85b34be801b13
+  titulo: 'Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo informacional.
+    Volumen I: El materialismo cognitivo y la tipología de los conocimientos'
+  autor: Mariano Zukerfeld
+  anio: '2010'
+  editorial: '[VERIFICAR EDITORIAL]'
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Zukerfeld, *Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo
+    informacional. Volumen I*, [VERIFICAR EDITORIAL], [VERIFICAR CIUDAD], 2010.
+  paginas: 182
+  caracteres: 555503
+  requiere_ocr: false
+  temas:
+  - materialismo_cognitivo
+  - capitalismo_informacional
+  - propiedad_intelectual
+  - conocimiento
+  - tipologia
+  capitulos_destino:
+  - 08
+  - '10'
+  - '12'
+  - '21'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/zukerfeld_capitalismo_y_conocimiento_volumen_i_el_ma.md
+  notas: 'El PDF carece de página de créditos: el año (2010) proviene de los metadatos del archivo y la editorial
+    queda [VERIFICAR]. Obra de referencia para el materialismo cognitivo.'
+- id: benjamin_noys_malign_velocities_accelerationism_book
+  archivo: '[Benjamin_Noys]_Malign_Velocities_Accelerationism(BookZZ.org).pdf'
+  formato: pdf
+  sha256: f05704cc57cd13fc919207f32a3e83e3cf169123d35287611106ab7107b83c1a
+  titulo: Malign Velocities. Accelerationism and Capitalism
+  autor: Benjamin Noys
+  anio: '2014'
+  editorial: Zero Books
+  ciudad: Alresford
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: critica
+  cita_europea: B. Noys, *Malign Velocities. Accelerationism and Capitalism*, Zero Books, Alresford, 2014.
+  paginas: 82
+  caracteres: 226190
+  requiere_ocr: false
+  temas:
+  - aceleracionismo
+  - critica
+  - marxismo
+  - tecnologia
+  - futuro
+  capitulos_destino:
+  - 08
+  - '13'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/benjamin_noys_malign_velocities_accelerationism_book.md
+  notas: 'Zero Books (ISBN 978-1-78279-300-7). Noys acuñó el término «aceleracionismo» como categoría crítica: imprescindible
+    para no adoptar el rótulo acríticamente.'
+- id: phi_lan_fanged_noumena
+  archivo: '[PHI LAN] fanged noumena.pdf'
+  formato: pdf
+  sha256: 09535837e8f39ba5ae8350fc92089e57e411a97c7e2d7f6b9bb779cc4c8079ab
+  titulo: Fanged Noumena. Collected Writings 1987–2007
+  autor: Nick Land
+  anio: '2011'
+  editorial: Sequence Press / Urbanomic
+  ciudad: Nueva York / Falmouth
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: critica
+  cita_europea: N. Land, *Fanged Noumena. Collected Writings 1987–2007*, Sequence Press / Urbanomic, Nueva York
+    / Falmouth, 2011.
+  paginas: 244
+  caracteres: 814687
+  requiere_ocr: false
+  temas:
+  - aceleracionismo
+  - cibernetica
+  - deleuze
+  - antihumanismo
+  - capital
+  capitulos_destino:
+  - 08
+  - '13'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/phi_lan_fanged_noumena.md
+  notas: 'ISBN 978-0-9832169-4-0. Antología de Land (1987-2007); matriz teórica del aceleracionismo y de la cibercultura.
+    Leer críticamente: su antihumanismo extremo es el reverso de la apuesta biopolítica del libro.'
+- id: contra_el_futuro_resistencia_ciudadana_contra_el_feu
+  archivo: contra-el-futuro-resistencia-ciudadana-contra-el-feudalismo-climatico-9788418619212 (1).pdf
+  formato: pdf
+  sha256: 1f92bff88579db37a3db3b08b0ce9ff4967e5f84226e077a9b46a1c45dc68346
+  titulo: Contra el futuro. Resistencia ciudadana contra el feudalismo climático
+  autor: Marta Peirano
+  anio: ''
+  editorial: '[VERIFICAR EDITORIAL]'
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: M. Peirano, *Contra el futuro. Resistencia ciudadana contra el feudalismo climático*, [VERIFICAR
+    EDITORIAL], [VERIFICAR CIUDAD], [VERIFICAR AÑO].
+  paginas: 118
+  caracteres: 292172
+  requiere_ocr: false
+  temas:
+  - feudalismo_climatico
+  - geoingeneria
+  - ciudades_inteligentes
+  - colonialismo_digital
+  - cuidados
+  capitulos_destino:
+  - '22'
+  - '23'
+  - '24'
+  - '25'
+  estado: fichado
+  ficha: notas/fuentes/contra_el_futuro_resistencia_ciudadana_contra_el_feu.md
+  notas: 'El PDF no incluye página de créditos: editorial, ciudad y año quedan [VERIFICAR] (ISBN de cubierta 978-84-18619-21-2).
+    Confirmar antes de citar.'
+- id: cuaderno_de_trabajo_1_morozov
+  archivo: cuaderno_de_trabajo_1_morozov.pdf
+  formato: pdf
+  sha256: 215c0103fd3d5ffd3706c6b17fb98e1cd301c9ef8ac49fea974e962b058a7e48
+  titulo: El capitalismo digital y sus descontentos. El lado oscuro de la libertad de Internet
+  autor: Evgeny Morozov
+  anio: '2018'
+  editorial: Museo Nacional Centro de Arte Reina Sofía
+  ciudad: Madrid
+  url: ''
+  idioma: es
+  tipo: informe
+  postura_dialogo: dialogo_critico
+  cita_europea: E. Morozov, *El capitalismo digital y sus descontentos. El lado oscuro de la libertad de Internet*
+    (Cuaderno de trabajo 1), Museo Nacional Centro de Arte Reina Sofía, Madrid, 2018.
+  paginas: 52
+  caracteres: 174792
+  requiere_ocr: false
+  temas:
+  - ciberlibertarismo
+  - capitalismo_digital
+  - critica_de_la_ideologia
+  - bienes_comunes
+  - internet
+  capitulos_destino:
+  - '21'
+  - '22'
+  - '23'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/cuaderno_de_trabajo_1_morozov.md
+  notas: 'Cuaderno del seminario del Museo Reina Sofía (26-27 de marzo de 2018). Texto de intervención y debate:
+    útil como mapa crítico, no como monografía.'
+- id: digitalizacioncoronavirus
+  archivo: digitalizacioncoronavirus.pdf
+  formato: pdf
+  sha256: 279fd81002cd2f97d0c1fa6dff377e7d725a08e3adf460c81190bb36d5d552b5
+  titulo: El triunfo de la digitalización en el mundo post-pandemia (2020-2022). Compendio de resúmenes de economía
+    y sociología
+  autor: E. V. Pita
+  anio: '2020'
+  editorial: Edición digital del autor
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: informe
+  postura_dialogo: insumo_empirico
+  cita_europea: E. V. Pita, *El triunfo de la digitalización en el mundo post-pandemia (2020-2022). Compendio de
+    resúmenes de economía y sociología*, edición digital del autor, 2020.
+  paginas: 411
+  caracteres: 1071945
+  requiere_ocr: false
+  temas:
+  - digitalizacion
+  - plataformas
+  - pandemia
+  - capitalismo_de_vigilancia
+  - compendio
+  capitulos_destino:
+  - '21'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/digitalizacioncoronavirus.md
+  notas: 'Compendio de resúmenes de libros de divulgación y ensayo (411 págs.). NO es fuente primaria: sirve como
+    mapa de lecturas y para localizar obras, no para citas literales.'
+- id: fully_automated_luxury_communism_9781786632623
+  archivo: fully-automated-luxury-communism-9781786632623.pdf
+  formato: pdf
+  sha256: 00d0c29a4327a2495990ffdf0962d8daf3d8255bf7c93be1c395b43e8f41d68b
+  titulo: Fully Automated Luxury Communism. A Manifesto
+  autor: Aaron Bastani
+  anio: '2019'
+  editorial: Verso
+  ciudad: Londres
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: dialogo_critico
+  cita_europea: A. Bastani, *Fully Automated Luxury Communism. A Manifesto*, Verso, Londres, 2019.
+  paginas: 210
+  caracteres: 465383
+  requiere_ocr: false
+  temas:
+  - postescasez
+  - automatizacion
+  - energia
+  - comunismo_de_lujo
+  - renta_basica
+  capitulos_destino:
+  - 08
+  - '21'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/fully_automated_luxury_communism_9781786632623.md
+  notas: Verso (ISBN 978-1-78663-262-3). Programa de postescasez (automatización, energía solar, minería de asteroides,
+    biotecnología) que dialoga con el manifiesto aceleracionista.
+- id: gebr
+  archivo: gebr.pdf
+  formato: pdf
+  sha256: cf47fd08e86c7469e87b5db5e6374f8bf0e73ea2f4ff9afa7f46429c8719904e
+  titulo: 'The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence'
+  autor: Timnit Gebru y Émile P. Torres
+  anio: '2024'
+  editorial: First Monday, vol. 29, n.º 4
+  ciudad: ''
+  url: ''
+  idioma: en
+  tipo: articulo
+  postura_dialogo: afin
+  cita_europea: 'T. Gebru y É. P. Torres, «The TESCREAL bundle: Eugenics and the promise of utopia through artificial
+    general intelligence», *First Monday*, vol. 29, n.º 4, 2024, doi: 10.5210/fm.v29i4.13636.'
+  paginas: 42
+  caracteres: 154244
+  requiere_ocr: false
+  temas:
+  - agi
+  - eugenesia
+  - ideologia_tecnologica
+  - tescreal
+  - seguridad_ia
+  capitulos_destino:
+  - '07'
+  - '17'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/gebr.md
+  notas: Artículo de acceso abierto (First Monday, abril de 2024). Traza la genealogía eugenésica del discurso de
+    la AGI; útil para desmontar el «riesgo existencial» como ideología.
+- id: handbook_of_critical_studies_of_artificial_intellige
+  archivo: handbook-of-critical-studies-of-artificial-intelligence-1803928557-9781803928555_compress.pdf
+  formato: pdf
+  sha256: 49656225fcdfa655de4389694f8a7c58dd9ac5880620315c13ab822beabf74f7
+  titulo: Handbook of Critical Studies of Artificial Intelligence
+  autor: Simon Lindgren (ed.)
+  anio: '2023'
+  editorial: Edward Elgar Publishing
+  ciudad: Cheltenham
+  url: ''
+  idioma: en
+  tipo: libro
+  postura_dialogo: insumo_empirico
+  cita_europea: S. Lindgren (ed.), *Handbook of Critical Studies of Artificial Intelligence*, Edward Elgar Publishing,
+    Cheltenham, 2023.
+  paginas: 941
+  caracteres: 3331236
+  requiere_ocr: false
+  temas:
+  - estudios_criticos_de_ia
+  - gubernamentalidad
+  - economia_politica
+  - imaginarios
+  - desigualdad
+  capitulos_destino:
+  - '07'
+  - '10'
+  - '17'
+  - '21'
+  - '22'
+  - '28'
+  - '31'
+  estado: fichado
+  ficha: notas/fuentes/handbook_of_critical_studies_of_artificial_intellige.md
+  notas: 'Manual de referencia (941 págs., 88 entradas de índice) coordinado por Simon Lindgren. No es una tesis
+    única: usar el índice para localizar capítulos concretos y citar por autor de capítulo.'
+- id: maitgarc_467_470
+  archivo: maitgarc,+467-470.pdf
+  formato: pdf
+  sha256: 701c7218ca0173097b0b5c40f7192e0d9ff5f1f9212fc55f3487364cc800154e
+  titulo: Reseña de «Conocimiento expropiado. Epistemología política en una democracia radical» de Fernando Broncano
+  autor: Miguel Gramage Bonastre
+  anio: '2021'
+  editorial: Revista de Filosofía (Universidad Complutense de Madrid)
+  ciudad: Madrid
+  url: ''
+  idioma: es
+  tipo: articulo
+  postura_dialogo: insumo_empirico
+  cita_europea: M. Gramage Bonastre, «Reseña de *Conocimiento expropiado. Epistemología política en una democracia
+    radical* de F. Broncano», *Revista de Filosofía*, 2021, pp. 467-470.
+  paginas: 4
+  caracteres: 14183
+  requiere_ocr: false
+  temas:
+  - epistemologia_politica
+  - conocimiento_expropiado
+  - injusticia_epistemica
+  - democracia
+  - reseña
+  capitulos_destino:
+  - '07'
+  - '10'
+  - '22'
+  estado: fichado
+  ficha: notas/fuentes/maitgarc_467_470.md
+  notas: Reseña (4 págs., Revista de Filosofía, DOI 10.5209/resf.75222) de la obra de Broncano (Akal, 2020). Útil
+    como puerta de entrada a la epistemología política del conocimiento expropiado.
+- id: manifiesto_aceleracionista1
+  archivo: manifiesto-aceleracionista1.pdf
+  formato: pdf
+  sha256: f6e6f9bcf324e17321d3b225e1956aa684eaeff26b76bb71787291534469354c
+  titulo: '#Acelera. Manifiesto por una política aceleracionista'
+  autor: Alex Williams y Nick Srnicek
+  anio: '2013'
+  editorial: Comité Disperso (traducción y difusión en red)
+  ciudad: ''
+  url: ''
+  idioma: es
+  tipo: articulo
+  postura_dialogo: dialogo_critico
+  cita_europea: A. Williams y N. Srnicek, *#Acelera. Manifiesto por una política aceleracionista*, trad. Comité
+    Disperso, 2013.
+  paginas: 10
+  caracteres: 28899
+  requiere_ocr: false
+  temas:
+  - aceleracionismo
+  - automatizacion
+  - renta_basica
+  - postcapitalismo
+  - izquierda
+  capitulos_destino:
+  - 08
+  - '21'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/manifiesto_aceleracionista1.md
+  notas: 'Traducción difundida en red del manifiesto de 2013 (sin editorial comercial). Documento breve y programático:
+    útil para el debate, no como análisis empírico.'
+- id: medio_siglo_contra_el_trabajo_canon_bifido_841983304
+  archivo: medio-siglo-contra-el-trabajo-canon-bifido-8419833045-9788419833044_compress.pdf
+  formato: pdf
+  sha256: 0cf42f0212e7085c92d48bd81131b34e3037e7bf4e1034145224c5fe6f23f331
+  titulo: Medio siglo contra el trabajo
+  autor: Franco «Bifo» Berardi
+  anio: '2023'
+  editorial: Traficantes de Sueños / Tinta Limón
+  ciudad: Madrid
+  url: ''
+  idioma: es
+  tipo: libro
+  postura_dialogo: afin
+  cita_europea: F. «Bifo» Berardi, *Medio siglo contra el trabajo*, Traficantes de Sueños / Tinta Limón, Madrid,
+    2023.
+  paginas: 509
+  caracteres: 992266
+  requiere_ocr: false
+  temas:
+  - rechazo_del_trabajo
+  - autonomia
+  - semiocapitalismo
+  - precariedad
+  - movimiento
+  capitulos_destino:
+  - 08
+  - '13'
+  - '21'
+  - '25'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/medio_siglo_contra_el_trabajo_canon_bifido_841983304.md
+  notas: Antología de escritos de Bifo (1970-2020) publicada en 2023 (ISBN 978-84-19833-04-4); primera edición italiana
+    en Derive Approdi (2017). Fuente para la genealogía del «rechazo del trabajo».
