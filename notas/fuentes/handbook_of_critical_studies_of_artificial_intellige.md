@@ -29,7 +29,7 @@ Compendia el estado del arte de los **estudios críticos de la inteligencia arti
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
-- [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
+- [x] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

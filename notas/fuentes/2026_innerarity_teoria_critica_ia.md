@@ -28,9 +28,9 @@ Propone una **teoría crítica de la razón algorítmica** articulada en tres pl
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente 2026_innerarity_teoria_critica_ia --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
+- [x] [`07_preambulo.md`](../capitulos/07_preambulo.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
-- [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
+- [x] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
 - [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
 - [ ] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)
 - [ ] [`31_glosario.md`](../capitulos/31_glosario.md)

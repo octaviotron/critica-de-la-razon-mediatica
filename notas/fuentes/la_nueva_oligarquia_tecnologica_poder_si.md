@@ -27,5 +27,5 @@ Analiza la emergencia de una **oligarquía tecnológica** —los dueños de las 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
-- [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
+- [x] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
 - [ ] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)

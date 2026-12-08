@@ -23,8 +23,8 @@ Artículo en dos entregas (NLR 133 y 134), sin índice interno: recorre la liter
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente evgeny_morozov_cr_tica_de_la_raz_n_tecnofeudal_nlr_1 --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
+- [x] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
 - [ ] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)
-- [ ] [`29_post_scriptum.md`](../capitulos/29_post_scriptum.md)
+- [x] [`29_post_scriptum.md`](../capitulos/29_post_scriptum.md)

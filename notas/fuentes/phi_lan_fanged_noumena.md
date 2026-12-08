@@ -27,5 +27,5 @@ Compila la trayectoria de Nick Land: de la crítica deleuziana a la filosofía d
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
-- [ ] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
+- [x] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

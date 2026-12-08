@@ -26,6 +26,6 @@ Examina la relación entre **lengua y poder** en contextos de desplazamiento y r
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
-- [ ] [`12_parte2_ensayo_2.md`](../capitulos/12_parte2_ensayo_2.md)
+- [x] [`12_parte2_ensayo_2.md`](../capitulos/12_parte2_ensayo_2.md)
 - [ ] [`14_parte3_ensayo_1.md`](../capitulos/14_parte3_ensayo_1.md)
 - [ ] [`15_parte3_ensayo_2.md`](../capitulos/15_parte3_ensayo_2.md)

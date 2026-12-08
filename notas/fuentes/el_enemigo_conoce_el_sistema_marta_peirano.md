@@ -29,8 +29,8 @@ Reconstruye cómo la **economía de la atención** y la infraestructura digital 
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
-- [ ] [`18_parte4_ensayo_2.md`](../capitulos/18_parte4_ensayo_2.md)
-- [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
+- [x] [`18_parte4_ensayo_2.md`](../capitulos/18_parte4_ensayo_2.md)
+- [x] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
-- [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
+- [x] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
 - [ ] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)

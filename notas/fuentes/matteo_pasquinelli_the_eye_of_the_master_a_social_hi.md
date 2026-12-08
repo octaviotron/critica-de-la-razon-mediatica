@@ -30,7 +30,7 @@ Defiende que la IA es, ante todo, una **automatización de la división del trab
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
 - [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
-- [ ] [`12_parte2_ensayo_2.md`](../capitulos/12_parte2_ensayo_2.md)
+- [x] [`12_parte2_ensayo_2.md`](../capitulos/12_parte2_ensayo_2.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
-- [ ] [`28_epilogo.md`](../capitulos/28_epilogo.md)
+- [x] [`28_epilogo.md`](../capitulos/28_epilogo.md)

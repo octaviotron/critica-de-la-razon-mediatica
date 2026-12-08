@@ -28,7 +28,7 @@ Examina críticamente la «hipótesis tecnofeudal»: el capitalismo digital comb
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente durand_c_tecnofeudalismo_critica_de_la_economia_digi --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
+- [x] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
 - [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
 - [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)

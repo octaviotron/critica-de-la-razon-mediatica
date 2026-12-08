@@ -3,7 +3,7 @@
 **Archivo original:** `externos/contra-el-futuro-resistencia-ciudadana-contra-el-feudalismo-climatico-9788418619212 (1).pdf` (`118` págs. PDF · `es`)  
 **Postura de diálogo:** `afin`  
 **Estado:** `fichado`  
-**Cita europea:** M. Peirano, *Contra el futuro. Resistencia ciudadana contra el feudalismo climático*, [VERIFICAR EDITORIAL], [VERIFICAR CIUDAD], [VERIFICAR AÑO].
+**Cita europea:** M. Peirano, *Contra el futuro. Resistencia ciudadana frente al feudalismo climático*, Debate, Barcelona, 2022.
 
 > **Advertencia técnica:** Copia de lectura sin créditos editoriales; el ISBN 978-84-18619-21-2 consta en la cubierta, pero no se pudo verificar el sello, la ciudad ni el año.
 
@@ -28,5 +28,5 @@ Sostiene que la crisis climática está siendo gestionada como un nuevo **feudal
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
 - [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
-- [ ] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)
+- [x] [`24_parte5_ensayo_4.md`](../capitulos/24_parte5_ensayo_4.md)
 - [ ] [`25_parte6_ensayo_1.md`](../capitulos/25_parte6_ensayo_1.md)

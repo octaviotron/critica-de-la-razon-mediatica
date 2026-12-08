@@ -29,9 +29,9 @@ Sostiene que la IA es «ni artificial ni inteligente»: es una **megamáquina** 
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente atlas_de_inteligencia_artificial_kate_crawford_z_lib --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
+- [x] [`07_preambulo.md`](../capitulos/07_preambulo.md)
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
-- [ ] [`28_epilogo.md`](../capitulos/28_epilogo.md)
+- [x] [`28_epilogo.md`](../capitulos/28_epilogo.md)

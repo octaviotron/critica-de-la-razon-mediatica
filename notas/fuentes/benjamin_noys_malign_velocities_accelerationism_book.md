@@ -25,6 +25,6 @@ Sostiene que el aceleracionismo —la idea de que intensificar las tendencias de
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
-- [ ] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
+- [x] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
 - [ ] [`25_parte6_ensayo_1.md`](../capitulos/25_parte6_ensayo_1.md)
-- [ ] [`29_post_scriptum.md`](../capitulos/29_post_scriptum.md)
+- [x] [`29_post_scriptum.md`](../capitulos/29_post_scriptum.md)

@@ -28,7 +28,7 @@ Formulan la **gubernamentalidad algorítmica**: un régimen de poder que, median
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
-- [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
+- [x] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`18_parte4_ensayo_2.md`](../capitulos/18_parte4_ensayo_2.md)
 - [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

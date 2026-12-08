@@ -26,6 +26,6 @@ Critica el **ciberfetichismo** de buena parte de la izquierda: suponer que las r
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
-- [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
-- [ ] [`25_parte6_ensayo_1.md`](../capitulos/25_parte6_ensayo_1.md)
+- [x] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)
+- [x] [`25_parte6_ensayo_1.md`](../capitulos/25_parte6_ensayo_1.md)
 - [ ] [`26_parte6_ensayo_2.md`](../capitulos/26_parte6_ensayo_2.md)

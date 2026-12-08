@@ -26,6 +26,6 @@ Defiende que la respuesta a la IA no es solo técnica ni regulatoria, sino **edu
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
-- [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
+- [x] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
 - [ ] [`14_parte3_ensayo_1.md`](../capitulos/14_parte3_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

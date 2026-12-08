@@ -29,7 +29,7 @@ Reconstruye los **fundamentos de la teoría crítica** para los estudios de medi
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
-- [ ] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
+- [x] [`10_parte1_ensayo_3.md`](../capitulos/10_parte1_ensayo_3.md)
 - [ ] [`12_parte2_ensayo_2.md`](../capitulos/12_parte2_ensayo_2.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

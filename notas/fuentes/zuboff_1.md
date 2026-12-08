@@ -28,7 +28,7 @@ Describe el **capitalismo de vigilancia** como una nueva lógica de acumulación
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente zuboff_1 --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
+- [x] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`18_parte4_ensayo_2.md`](../capitulos/18_parte4_ensayo_2.md)
 - [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)

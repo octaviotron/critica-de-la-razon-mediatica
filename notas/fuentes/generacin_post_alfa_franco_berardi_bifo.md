@@ -27,7 +27,7 @@ Analiza el **semiocapitalismo** como un régimen en el que la producción de sig
 
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
-- [ ] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
+- [x] [`13_parte2_ensayo_3.md`](../capitulos/13_parte2_ensayo_3.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

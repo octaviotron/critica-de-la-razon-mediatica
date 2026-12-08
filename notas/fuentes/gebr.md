@@ -25,6 +25,6 @@ Sostiene que el proyecto de construir una **inteligencia artificial general (AGI
 * Consultar páginas exactas con `python3 -B scripts/edicion/buscar_externos.py --fuente gebr --limite 8`.
 
 ## 4. Seguimiento de integración en `libro/`
-- [ ] [`07_preambulo.md`](../capitulos/07_preambulo.md)
+- [x] [`07_preambulo.md`](../capitulos/07_preambulo.md)
 - [ ] [`17_parte4_ensayo_1.md`](../capitulos/17_parte4_ensayo_1.md)
 - [ ] [`22_parte5_ensayo_2.md`](../capitulos/22_parte5_ensayo_2.md)

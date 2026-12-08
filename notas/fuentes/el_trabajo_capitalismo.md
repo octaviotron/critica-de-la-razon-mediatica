@@ -27,5 +27,5 @@ Reúne investigaciones situadas sobre el trabajo en el capitalismo digital latin
 ## 4. Seguimiento de integración en `libro/`
 - [ ] [`08_parte1_ensayo_1.md`](../capitulos/08_parte1_ensayo_1.md)
 - [ ] [`19_parte4_ensayo_3.md`](../capitulos/19_parte4_ensayo_3.md)
-- [ ] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
+- [x] [`21_parte5_ensayo_1.md`](../capitulos/21_parte5_ensayo_1.md)
 - [ ] [`23_parte5_ensayo_3.md`](../capitulos/23_parte5_ensayo_3.md)
