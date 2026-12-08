@@ -2001,8 +2001,8 @@ fuentes:
   archivo: Zukerfeld-Capitalismo-y-Conocimiento-Volumen-I-El-Materialismo-Cognitivo-y-la-Tipología-del-Conocimiento.pdf
   formato: pdf
   sha256: 17378e17ffbfe3b2d3dd1e537e2d796355192a328dedde150cf85b34be801b13
-  titulo: 'Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo
-    informacional. Volumen I: El materialismo cognitivo y la tipología de los conocimientos'
+  titulo: 'Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo informacional.
+    Volumen I: El materialismo cognitivo y la tipología de los conocimientos'
   autor: Mariano Zukerfeld
   anio: '2010'
   editorial: FLACSO (tesis doctoral)
@@ -2011,9 +2011,8 @@ fuentes:
   idioma: es
   tipo: libro
   postura_dialogo: afin
-  cita_europea: M. Zukerfeld, *Capitalismo y conocimiento. Materialismo cognitivo, propiedad
-    intelectual y capitalismo informacional. Volumen I*, tesis doctoral, FLACSO, Buenos Aires,
-    2010.
+  cita_europea: M. Zukerfeld, *Capitalismo y conocimiento. Materialismo cognitivo, propiedad intelectual y capitalismo
+    informacional. Volumen I*, tesis doctoral, FLACSO, Buenos Aires, 2010.
   paginas: 182
   caracteres: 555503
   requiere_ocr: false
@@ -2031,8 +2030,8 @@ fuentes:
   - '31'
   estado: fichado
   ficha: notas/fuentes/zukerfeld_capitalismo_y_conocimiento_volumen_i_el_ma.md
-  notas: Tesis doctoral (FLACSO, 2010), circulada como libro digital en tres volúmenes; el
-    PDF carece de créditos impresos. Editorial y ciudad verificadas por fuentes externas (FLACSO).
+  notas: Tesis doctoral (FLACSO, 2010), circulada como libro digital en tres volúmenes; el PDF carece de créditos
+    impresos. Editorial y ciudad verificadas por fuentes externas (FLACSO).
 - id: benjamin_noys_malign_velocities_accelerationism_book
   archivo: '[Benjamin_Noys]_Malign_Velocities_Accelerationism(BookZZ.org).pdf'
   formato: pdf
@@ -2098,8 +2097,7 @@ fuentes:
   notas: 'ISBN 978-0-9832169-4-0. Antología de Land (1987-2007); matriz teórica del aceleracionismo y de la cibercultura.
     Leer críticamente: su antihumanismo extremo es el reverso de la apuesta biopolítica del libro.'
 - id: contra_el_futuro_resistencia_ciudadana_contra_el_feu
-  archivo: contra-el-futuro-resistencia-ciudadana-contra-el-feudalismo-climatico-9788418619212
-    (1).pdf
+  archivo: contra-el-futuro-resistencia-ciudadana-contra-el-feudalismo-climatico-9788418619212 (1).pdf
   formato: pdf
   sha256: 1f92bff88579db37a3db3b08b0ce9ff4967e5f84226e077a9b46a1c45dc68346
   titulo: Contra el futuro. Resistencia ciudadana frente al feudalismo climático
@@ -2111,8 +2109,8 @@ fuentes:
   idioma: es
   tipo: libro
   postura_dialogo: afin
-  cita_europea: M. Peirano, *Contra el futuro. Resistencia ciudadana frente al feudalismo
-    climático*, Debate, Barcelona, 2022.
+  cita_europea: M. Peirano, *Contra el futuro. Resistencia ciudadana frente al feudalismo climático*, Debate, Barcelona,
+    2022.
   paginas: 118
   caracteres: 292172
   requiere_ocr: false
@@ -2129,9 +2127,8 @@ fuentes:
   - '25'
   estado: fichado
   ficha: notas/fuentes/contra_el_futuro_resistencia_ciudadana_contra_el_feu.md
-  notas: ISBN 978-84-18619-21-2. Editorial, ciudad y año verificados (Debate, 2022). El nombre
-    del archivo decía «contra el feudalismo»; el subtítulo oficial es «frente al feudalismo
-    climático».
+  notas: ISBN 978-84-18619-21-2. Editorial, ciudad y año verificados (Debate, 2022). El nombre del archivo decía
+    «contra el feudalismo»; el subtítulo oficial es «frente al feudalismo climático».
 - id: cuaderno_de_trabajo_1_morozov
   archivo: cuaderno_de_trabajo_1_morozov.pdf
   formato: pdf
@@ -2396,3 +2393,44 @@ fuentes:
   ficha: notas/fuentes/medio_siglo_contra_el_trabajo_canon_bifido_841983304.md
   notas: Antología de escritos de Bifo (1970-2020) publicada en 2023 (ISBN 978-84-19833-04-4); primera edición italiana
     en Derive Approdi (2017). Fuente para la genealogía del «rechazo del trabajo».
+- id: uzcategui_barbara_tesis_sociologia_2026_evaluada
+  archivo: Uzcategui_Barbara_Tesis_Sociología_2026_Evaluada.pdf
+  formato: pdf
+  sha256: f650127928f1d9d39ede9e46ce4fc3687e79450dd1ed59949dbbb3e2962f0714
+  titulo: 'Transhumanismo, gobernanza global y silencios ideológicos: análisis lexicométrico
+    de la narrativa del Foro Económico Mundial (2024-2025)'
+  autor: Bárbara K. Uzcátegui R.
+  anio: '2026'
+  editorial: Escuela de Sociología, Universidad Central de Venezuela (tesis de grado)
+  ciudad: Caracas
+  url: ''
+  idioma: es
+  tipo: tesis
+  postura_dialogo: afin
+  cita_europea: 'B. K. Uzcátegui R., *Transhumanismo, gobernanza global y silencios ideológicos:
+    análisis lexicométrico de la narrativa del Foro Económico Mundial (2024-2025)*, tesis
+    de grado, Escuela de Sociología, Universidad Central de Venezuela, Caracas, 2026.'
+  paginas: 241
+  caracteres: 434166
+  requiere_ocr: false
+  temas:
+  - transhumanismo
+  - gobernanza_global
+  - silencios_ideologicos
+  - foro_economico_mundial
+  - lexicometria
+  - pastoreo
+  - potencia_del_cuerpo
+  capitulos_destino:
+  - '27'
+  - '18'
+  - '17'
+  - '07'
+  - 08
+  - '22'
+  - '29'
+  estado: fichado
+  ficha: notas/fuentes/uzcategui_barbara_tesis_sociologia_2026_evaluada.md
+  notas: 'Tesis de grado (UCV, Sociología, tutor Miguel Ángel Contreras, abril 2026). El autor
+    la señala para llenar el vacío del transhumanismo y su vínculo con la «potencia del cuerpo»
+    (cap. 27). Integrar con especial atención: no reducirla a una cita de apoyo.'
