@@ -60,6 +60,8 @@ Las referencias históricas al concepto de arte, correspondientes a la antigüed
 
 Las preguntas que dejamos abiertas —qué es del artista en las sociedades informatizadas, qué valor conserva la obra una vez que puede reproducirse infinitamente— se han desplazado, dos décadas después, hacia un punto que ya no admite la metáfora de la copia. No se trata únicamente de que la obra sea reproducible: se trata de que puede ser generada de un solo impulso, sin que medie original alguno. Como advierte É. Sadin al examinar el giro generativo de la técnica, hoy basta un simple *prompt* para «generar textos, imágenes y sonidos, con velocidades de ejecución infinitamente superiores a las nuestras»[^sadin]. El aura que se desvanecía en la reproducción mecánica no desaparece por la multiplicación de copias de un modelo humano, sino porque el modelo mismo deja de ser humano: no hay un «aquí y ahora» originario que reproducir, sino una combinatoria estadística que produce la obra a la carta. Si la pérdida del aura era ya un extravío de la experiencia, la generación algorítmica lo consuma al vaciar el lugar del creador, del trabajo y de la firma.
 
+Frente a ese vaciamiento, Y. Hui recuerda que la técnica no es un destino único ni neutral: existen *cosmotécnicas* diversas, ligadas a cosmologías y formas de vida distintas, y la homogeneización algorítmica no es sino una de ellas, elevada ilegítimamente a universalidad[^hui]. La producción estética del semiocapitalismo, tal como la caracteriza F. «Bifo» Berardi, explota precisamente ese exceso de signos para extraer valor de la atención y de los imaginarios[^bifo]; y, en su límite más oscuro, la cibercultura de N. Land —celebrada y luego impugnada por B. Noys como «velocidad maligna»— llevó esa estética del desborde técnico hasta un antihumanismo que disuelve al sujeto en la máquina[^land][^noys].
+
 H. Arendt[^6], nos arroja una pista al vacío cuando indicó que no existe un significado diferente entre el proceso de construcción de objetos, sean de uso, o, incluso de arte, y el significado que se pone de manifiesto en el producto acabado, el cual no muestra sino lo visible al final de dicho proceso. De manera que se trata ahora de un nuevo desafío para una epistemología de lo estético. Veamos de pasada, cómo ha sido abordado el asunto hasta ahora.
 
 El movimiento de las vanguardias impuso un nuevo orden, una nueva mirada. Como sostiene Agustín Martínez, «el vanguardismo artístico europeo es tanto la culminación del moderno mundo burgués, como el examen crítico en profundidad de los principios últimos sobre los cuales se ha edificado ese mismo mundo»[^7]. De ahí que la vanguardia rompiera con la estética anterior a la modernidad, aunque a su vez creó el germen reinante de la propia modernidad, hasta vaciar la obra de arte de sentido, eliminando las fronteras y convirtiendo todo en una potencial obra de arte (construcciones con electrodomésticos, entre otras).
@@ -195,3 +197,11 @@ Tal como dijimos ya en la Introducción a este libro, lo que nos planteamos es e
 [^sadin]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 138 [PDF] [trad. propia].
 
 [^fisher]: M. Fisher, *Realismo capitalista. ¿No hay alternativa?*, Caja Negra, Buenos Aires, 2018, p. 54.
+
+[^hui]: Y. Hui, *Fragmentar el futuro. Ensayos sobre tecnodiversidad*, Caja Negra Editora, Buenos Aires, 2020.
+
+[^bifo]: F. «Bifo» Berardi, *Generación post-alfa. Patologías e imaginarios en el semiocapitalismo*, Tinta Limón Ediciones, Buenos Aires, 2007.
+
+[^land]: N. Land, *Fanged Noumena. Collected Writings 1987–2007*, Sequence Press / Urbanomic, Nueva York / Falmouth, 2011.
+
+[^noys]: B. Noys, *Malign Velocities. Accelerationism and Capitalism*, Zero Books, Alresford, 2014.
