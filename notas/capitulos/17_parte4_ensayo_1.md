@@ -25,7 +25,7 @@ Apertura de la Cuarta Parte (*Massmediática y construcción de subjetividad*; e
 8. **Biopoder → psicopolítica** (tras L127, «el individuo sin rostro necesita ser visto»): la coacción externa se vuelve interna —«el sujeto del rendimiento se explota a sí mismo»—. Con **Byung-Chul Han** (vía reseña González Pousada, *Cuadernos de Relaciones Laborales*, 2017, p. 450), nota `[^han]`.
 9. **«Hackeo» algorítmico de la subjetividad** (tras L105): la convergencia biología × cálculo × datos pretende conocer al sujeto mejor que él mismo. Con **Yuval Noah Harari** (*21 lecciones*, `[VERIFICAR PÁG.]`), nota `[^harari]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 10. Auto-revisión de voz, `validar_libro.py --capitulo 17` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -50,7 +50,7 @@ Apertura de la Cuarta Parte (*Massmediática y construcción de subjetividad*; e
 - [ ] **Han:** cita verificada en la reseña (p. 450 impresa); opcionalmente contrastar con la edición original de *Psicopolítica* (Herder, 2014).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Virilio (asterisco impar + `Merleau-Ponty`); subtítulo `Massmediática`; llamada `[^28]` restaurada; `‹›` → `""`; cursivas desplazadas (`cultur*a*`, `E*n torno`); diálogos «biopoder → psicopolítica» (Han, `[^han]`) y «hackeo algorítmico de la subjetividad» (Harari, `[^harari]`). Validación `0` errores, PDF `dist/cap_17_parte4_ensayo_1.pdf` (20 págs., 7.605 → 7.916 pal., 28 → 30 notas) y reporte `dist/cambios_cap_17_parte4_ensayo_1.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Virilio (asterisco impar + `Merleau-Ponty`); subtítulo `Massmediática`; llamada `[^28]` restaurada; `‹›` → `""`; cursivas desplazadas (`cultur*a*`, `E*n torno`); diálogos «biopoder → psicopolítica» (Han, `[^han]`) y «hackeo algorítmico de la subjetividad» (Harari, `[^harari]`). Validación `0` errores, PDF `dist/cap_17_parte4_ensayo_1.pdf` (20 págs., 7.605 → 7.916 pal., 28 → 30 notas) y reporte `dist/cambios_cap_17_parte4_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_17_parte4_ensayo_1.pdf` antes de la Fase 4.
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

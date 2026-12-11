@@ -27,7 +27,7 @@
 ### Fase B — Adenda espejo (decisión pendiente del autor)
 6. **Añadir sección espejo** tras el punto 40: `### Manual mínimo para habitar pantallas, redes y algoritmos` con ~12 tesis (41–52) que trasladan el manual a las plataformas/feed/scroll. Con 2 notas sobrias: `[^olmedo]` (plataformización) y `[^sadin]` (*La vie spectrale*, fijación de los cuerpos). *(Enfoque (a) «adenda espejo», a confirmar por Juan Barreto — se documenta en `notas/NOTAS.md` §5.)*
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 7. `validar_libro.py --capitulo 20` → `0` errores, PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -56,5 +56,5 @@
 - [ ] **Sadin:** cita `p. 58 [PDF]` — confirmar folio impreso.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; marcador de nota `[^3]`; erratas (punto 21, `Lippmann`, `Durkheim`, `Gomis`, `Fowler`); adenda espejo «Manual mínimo para habitar pantallas, redes y algoritmos» (tesis 41–52, dos notas: Olmedo Neri y Sadin). Validación `0` errores, PDF `dist/cap_20_parte4_ensayo_4.pdf` y reporte `dist/cambios_cap_20_parte4_ensayo_4.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; marcador de nota `[^3]`; erratas (punto 21, `Lippmann`, `Durkheim`, `Gomis`, `Fowler`); adenda espejo «Manual mínimo para habitar pantallas, redes y algoritmos» (tesis 41–52, dos notas: Olmedo Neri y Sadin). Validación `0` errores, PDF `dist/cap_20_parte4_ensayo_4.pdf` y reporte `dist/cambios_cap_20_parte4_ensayo_4.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_20_parte4_ensayo_4.pdf` antes de la Fase 4.

@@ -75,7 +75,7 @@ Apertura y pórtico teórico de toda la Quinta Parte (*De la opinión pública a
 - [ ] **Términos que se articulan en este capítulo (evaluar al cierre para `31_glosario.md` y `mapa_obra.md`):** *Rentas tecnológicas* / *Datificación* (C. Reyes) y crítica al *Telón de Silicio* (Y. N. Harari).
 
 ## 5. Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Confirmados el plan en 7 puntos y los tres criterios sobre 2006 (`relaciones de poder`, `que elevan` / `queda gobernado` y conservación de `con-sensualmente`). Validado sin errores ni alertas (`8,400` palabras, `24` notas), compilado en `dist/cap_21_parte5_ensayo_1.pdf` (`22` págs.) y generado `dist/cambios_cap_21_parte5_ensayo_1.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Confirmados el plan en 7 puntos y los tres criterios sobre 2006 (`relaciones de poder`, `que elevan` / `queda gobernado` y conservación de `con-sensualmente`). Validado sin errores ni alertas (`8,400` palabras, `24` notas), compilado en `dist/cap_21_parte5_ensayo_1.pdf` (`22` págs.) y generado `dist/cambios_cap_21_parte5_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_21_parte5_ensayo_1.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

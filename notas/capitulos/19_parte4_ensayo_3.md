@@ -23,7 +23,7 @@
 6. **Relevo TV → plataformas** (tras L15, cifras 2006): el «medio de los medios» ya no es el televisor de 500 canales sino el teléfono, el *streaming* y las plataformas de micro-video. Con **R. A. Olmedo Neri** (*plataformización*, CLACSO, 2026), nota `[^olmedo]`.
 7. **Pantalla → renta de la nube** (tras L105): la pantalla conectada como territorio de extracción de valor. Con **Yanis Varoufakis** (vía reseña Amuiune, *Ciclos*, 2024), nota `[^varoufakis]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 8. Auto-revisión de voz, `validar_libro.py --capitulo 19` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -48,7 +48,7 @@
 - [ ] **Varoufakis:** la cita proviene de la reseña (Amuiune, *Ciclos*); opcional contrastar con *Tecnofeudalismo* (Ariel, 2024).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; `[^20]` con punto final; `Ibid`→`Ibíd`; typos (`distino`, `e consistencia`, `pre-cedido`, `del la`, `Lo medios`); itálica de `[^39]`; diálogos «relevo TV → plataformas» (Olmedo Neri, `[^olmedo]`) y «pantalla → renta de la nube» (Varoufakis, `[^varoufakis]`). Validación `0` errores, PDF `dist/cap_19_parte4_ensayo_3.pdf` (25 págs., 9.868 → 10.188 pal., 42 → 44 notas) y reporte `dist/cambios_cap_19_parte4_ensayo_3.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; `[^20]` con punto final; `Ibid`→`Ibíd`; typos (`distino`, `e consistencia`, `pre-cedido`, `del la`, `Lo medios`); itálica de `[^39]`; diálogos «relevo TV → plataformas» (Olmedo Neri, `[^olmedo]`) y «pantalla → renta de la nube» (Varoufakis, `[^varoufakis]`). Validación `0` errores, PDF `dist/cap_19_parte4_ensayo_3.pdf` (25 págs., 9.868 → 10.188 pal., 42 → 44 notas) y reporte `dist/cambios_cap_19_parte4_ensayo_3.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_19_parte4_ensayo_3.pdf` antes de la Fase 4.
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

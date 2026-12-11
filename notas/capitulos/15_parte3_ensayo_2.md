@@ -25,7 +25,7 @@
 8. **«Los fantasmas del sentido» → hauntología** (tras L151, Castoriadis): los fantasmas como *noemas* se vuelven hoy los «futuros cancelados» que rondan el presente. Con **M. Fisher** (*Realismo capitalista*, vía reseña Arroyo): «la anulación del largo plazo se extiende tanto hacia atrás, como hacia delante en el tiempo» (pp. 94-95), nota `[^fisher]`.
 9. **«Una aproximación a la opacidad» → caja negra algorítmica** (tras L171): la opacidad que la hermenéutica reivindica se duplica hoy en la opacidad de la «caja negra» algorítmica, cuyo funcionamiento interno ni sus creadores comprenden. Descriptivo (voz del autor), sin cita fabricada.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 10. Auto-revisión de voz, `validar_libro.py --capitulo 15` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -50,5 +50,5 @@
 - [ ] **Fisher:** confirmar que la cita «anulación del largo plazo» corresponde a pp. 94-95 de *Realismo capitalista* (verificada vía reseña Arroyo, *Teknokultura* 17(2), 2020).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; epígrafe de Hermes reformateado; `Pierce`→`Peirce`; uniformado `Ibíd`/`Op. cit.`; puntos finales en notas; typos de notas (`Nietszche`, `M. Foucault.`, `Lógica del Sentido.`, `"Debate"*,*`); itálica de *Las palabras y las cosas*; diálogo «fantasmas del sentido → futuros cancelados» (Fisher, `[^fisher]`) y «opacidad → caja negra algorítmica» (descriptivo). Validación `0` errores, PDF `dist/cap_15_parte3_ensayo_2.pdf` (17 págs., 6.154 → 6.487 pal., 36 → 37 notas) y reporte `dist/cambios_cap_15_parte3_ensayo_2.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; epígrafe de Hermes reformateado; `Pierce`→`Peirce`; uniformado `Ibíd`/`Op. cit.`; puntos finales en notas; typos de notas (`Nietszche`, `M. Foucault.`, `Lógica del Sentido.`, `"Debate"*,*`); itálica de *Las palabras y las cosas*; diálogo «fantasmas del sentido → futuros cancelados» (Fisher, `[^fisher]`) y «opacidad → caja negra algorítmica» (descriptivo). Validación `0` errores, PDF `dist/cap_15_parte3_ensayo_2.pdf` (17 págs., 6.154 → 6.487 pal., 36 → 37 notas) y reporte `dist/cambios_cap_15_parte3_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_15_parte3_ensayo_2.pdf` antes de la Fase 4.

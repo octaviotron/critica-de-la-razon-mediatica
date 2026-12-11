@@ -19,7 +19,7 @@
 ### Fase B — Diálogo de actualización (1)
 3. **Sadin (*La vie spectrale*)** — «surréalisme algorithmique» / refabricación de lo real (tras L27). Nota `[^sadin]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 4. `validar_libro.py --capitulo 28` → `0` errores, PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -41,6 +41,6 @@
 - [ ] **Enriquecimiento del alfabeto A–Z** (Algoritmo, Big Data, Nube, Plataforma, Red): pendiente de decisión del autor.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Título y alfabeto ya reconstruidos en sesión previa; se completaron las erratas menores (`masmediática`, `meqamáquina`, `visiónmirada`, `disgresión`, `Paul Virilio`, `Jacques Monod`) y las comillas `‹›` → `«»` de `[^3]`; diálogo «refabricación de lo real / surrealismo algorítmico» (Sadin, `[^sadin]`) en *Tejiendo ciertas inquietudes*. Validación `0` errores, PDF `dist/cap_28_epilogo.pdf` (19 págs., 6.742 → 6.925 pal., 9 → 10 notas) y reporte `dist/cambios_cap_28_epilogo.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Título y alfabeto ya reconstruidos en sesión previa; se completaron las erratas menores (`masmediática`, `meqamáquina`, `visiónmirada`, `disgresión`, `Paul Virilio`, `Jacques Monod`) y las comillas `‹›` → `«»` de `[^3]`; diálogo «refabricación de lo real / surrealismo algorítmico» (Sadin, `[^sadin]`) en *Tejiendo ciertas inquietudes*. Validación `0` errores, PDF `dist/cap_28_epilogo.pdf` (19 págs., 6.742 → 6.925 pal., 9 → 10 notas) y reporte `dist/cambios_cap_28_epilogo.md`.
 - [x] **2026-12-01 — Poda de densidad metafórica (Bloque B):** Evaluada y **no aplicada** — el capítulo es un alfabeto taxonómico (A–Z/Ñ) en el que cada letra define una faceta distinta de la mediática; la densidad metafórica (gel/virus/agujero negro/tejido estriado) es deliberada y se reparte por el alfabeto, sin apilamientos «sin rendir» de 3+ sobre un mismo objeto en una sola frase. La señalización ya es estructural (las letras son los signposts). Se deja constancia para eventual revisión del autor.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_28_epilogo.pdf` antes de la Fase 4.

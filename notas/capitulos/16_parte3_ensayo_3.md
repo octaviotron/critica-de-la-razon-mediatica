@@ -23,7 +23,7 @@
 ### Fase B — Diálogo de actualización (1)
 7. **«El mito como agenciamiento» → los nuevos mitos tecnológicos** (tras L89): el dataísmo (la cosmovisión que «considera que el universo consiste en flujos de datos…») y sus mitos menores —la «nube», la neutralidad algorítmica, el solucionismo— repiten la operación mítica de conjurar la muerte y ordenar la vida. Con **Meza-Rueda y López-Saavedra** (estudio del dataísmo de Harari, *Revista Siwo*, 2026), nota `[^dataismo]`. *(Capítulo sin fuentes mapeadas en `catalogo.yaml`; se introduce Harari/dataísmo por sugerencia de la ficha.)*
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 8. Auto-revisión de voz, `validar_libro.py --capitulo 16` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -46,5 +46,5 @@
 - [x] **Nota `[^6]` (cita de Palti):** reconstrucción aplicada en `libro/` (L143: «una mera creencia», «una pura construcción discursiva»). Resta confirmar con el autor.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; epígrafe de apertura; reconstrucción `‹›` en nota `[^6]`; `Ibid`→`Ibíd` y `Op. cit.`; typos de notas (`Garagalza.`, `Gadamer.`, `Antrhopos`) y de cuerpo (`con-figurada`, `generati - vo`, `pude`, `dasein`); diálogo «el mito → los nuevos mitos tecnológicos» (dataísmo, vía Meza-Rueda y López-Saavedra, `[^dataismo]`). Validación `0` errores, PDF `dist/cap_16_parte3_ensayo_3.pdf` (14 págs., 5.003 → 5.173 pal., 30 → 31 notas) y reporte `dist/cambios_cap_16_parte3_ensayo_3.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; epígrafe de apertura; reconstrucción `‹›` en nota `[^6]`; `Ibid`→`Ibíd` y `Op. cit.`; typos de notas (`Garagalza.`, `Gadamer.`, `Antrhopos`) y de cuerpo (`con-figurada`, `generati - vo`, `pude`, `dasein`); diálogo «el mito → los nuevos mitos tecnológicos» (dataísmo, vía Meza-Rueda y López-Saavedra, `[^dataismo]`). Validación `0` errores, PDF `dist/cap_16_parte3_ensayo_3.pdf` (14 págs., 5.003 → 5.173 pal., 30 → 31 notas) y reporte `dist/cambios_cap_16_parte3_ensayo_3.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_16_parte3_ensayo_3.pdf` antes de la Fase 4.

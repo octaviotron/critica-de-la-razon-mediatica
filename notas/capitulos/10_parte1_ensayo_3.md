@@ -52,7 +52,7 @@ Recorrido teórico extenso (~17,000 palabras, 75 notas) por las tradiciones de l
 - [ ] **Varoufakis:** nota `[^varoufakis]` sin página (tesis de libro, no cita literal verificada); si el autor lo pide, añadir página de la edición Ariel 2024.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Aplicado el plan (encabezado unificado; limpieza de erratas de nombres/puntuación/notas; diálogo Žižek en «La ilusión como performativo»; Olmedo Neri en «Tendencias y aportes desde América Latina»; adenda «Dos décadas después» con Han + Varoufakis + Reyes y cierre del prosumidor). Validación `0` errores (80 notas), PDF `dist/cap_10_parte1_ensayo_3.pdf` (44 págs.) y reporte `dist/cambios_cap_10_parte1_ensayo_3.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Aplicado el plan (encabezado unificado; limpieza de erratas de nombres/puntuación/notas; diálogo Žižek en «La ilusión como performativo»; Olmedo Neri en «Tendencias y aportes desde América Latina»; adenda «Dos décadas después» con Han + Varoufakis + Reyes y cierre del prosumidor). Validación `0` errores (80 notas), PDF `dist/cap_10_parte1_ensayo_3.pdf` (44 págs.) y reporte `dist/cambios_cap_10_parte1_ensayo_3.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_10_parte1_ensayo_3.pdf` antes de la Fase 4 (cierre editorial del capítulo).
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

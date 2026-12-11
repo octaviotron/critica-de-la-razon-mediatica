@@ -23,7 +23,7 @@
 6. **Teoría lingüística del valor → monetización del lenguaje** (cierre, tras L123): el «valor de cambio» del discurso que Bourdieu cartografió en el *mercado lingüístico* se vuelve hoy literal — el habla cotidiana en plataformas alimenta el capital-nube y los modelos de lenguaje; somos «siervos de la nube» que producen valor sin salario. Con **Varoufakis** (*Tecnofeudalismo*, retomado de `08`/`10`, nota `[^varoufakis]`) y **Éric Sadin** (*La vie spectrale*: el «promptismo generalizado» — la palabra reducida a *prompt*, «seres que ya no hacen más que *prompts*», `[trad. propia]`, nota `[^sadin]`).
 7. **Poder oblicuo y metafórico → hashtags, tendencias, encuadres virales** (tras L89, «noticia, moda y actualidad»): los nuevos dispositivos del *régimen de visibilidad* son hoy el hashtag, la tendencia y el encuadre viral. Descriptivo, sin cita nueva.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 8. Auto-revisión de voz, `validar_libro.py --capitulo 12` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -49,5 +49,5 @@
 - [ ] **Sadin (*La vie spectrale*):** cita `p. 93 [PDF]` (capa de texto sin folio impreso visible; la sección «Le promptisme généralisé» abre en p. 88 PDF). Confirmar folio impreso o dejar `[PDF]`.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Aplicado el plan ajustado (encabezado unificado; epígrafe de Borges; limpieza de hiphen/`con-ducido`/notas; diálogo «poder oblicuo → hashtags/tendencias»; cierre «teoría lingüística del valor → monetización del lenguaje» con Varoufakis + Sadin). Validación `0` errores, PDF `dist/cap_12_parte2_ensayo_2.pdf` (14 págs., 4.550 → 4.896 pal., 24 → 26 notas) y reporte `dist/cambios_cap_12_parte2_ensayo_2.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Aplicado el plan ajustado (encabezado unificado; epígrafe de Borges; limpieza de hiphen/`con-ducido`/notas; diálogo «poder oblicuo → hashtags/tendencias»; cierre «teoría lingüística del valor → monetización del lenguaje» con Varoufakis + Sadin). Validación `0` errores, PDF `dist/cap_12_parte2_ensayo_2.pdf` (14 págs., 4.550 → 4.896 pal., 24 → 26 notas) y reporte `dist/cambios_cap_12_parte2_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_12_parte2_ensayo_2.pdf` antes de la Fase 4 (cierre editorial del capítulo).

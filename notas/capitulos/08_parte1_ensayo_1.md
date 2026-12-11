@@ -34,7 +34,7 @@ Apertura de la Primera Parte (*Crisis de la teoría del valor y nuevo dispositiv
 - [x] **Yuval Noah Harari:** [`nexus_una_breve_historia_de_las_redes_de_informacion.md`](../fuentes/nexus_una_breve_historia_de_las_redes_de_informacion.md) (Prólogo, p. 26 `[PDF]`).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-28 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan completo de 7 puntos (incluyendo restitución confirmada del título y editorial de Wallerstein en `[^9]`), validación sin errores, compilación de `dist/cap_08_parte1_ensayo_1.pdf` y reporte `dist/cambios_cap_08_parte1_ensayo_1.md`.
+- [x] **2026-11-28 — Compilación del primer borrador (`en_revision`):** Ejecutado el plan completo de 7 puntos (incluyendo restitución confirmada del título y editorial de Wallerstein en `[^9]`), validación sin errores, compilación de `dist/cap_08_parte1_ensayo_1.pdf` y reporte `dist/cambios_cap_08_parte1_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_08_parte1_ensayo_1.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

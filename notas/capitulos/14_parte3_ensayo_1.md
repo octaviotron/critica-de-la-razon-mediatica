@@ -27,7 +27,7 @@ Apertura de la Tercera Parte (*Caminos de la semiótica*; epígrafes de Ludovico
 10. **«Máquinas de máquinas» → máquinas semióticas algorítmicas** (cierre, tras L181): los modelos de lenguaje como *semiótica asignificante* (procesan signos sin comprender significado). Con **UNESCO** (*Guía para el uso de IA generativa*, p. 19, «loro estocástico»), nota `[^unesco]`.
 11. **«Lenguaje y hegemonía» → punto de acolchado** (tras L155): Žižek y el *point de capiton* que fija el deslizamiento del sentido, enlazando con los «puntos nodales» de Laclau/Mouffe ya citados en la nota `[^13]`. Descriptivo, nota `[^zizek]` con `[VERIFICAR PÁG.]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 12. Auto-revisión de voz, `validar_libro.py --capitulo 14` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -57,5 +57,5 @@ Apertura de la Tercera Parte (*Caminos de la semiótica*; epígrafes de Ludovico
 - [x] **`trans-lingüísticos` (L39) → `translingüísticos`:** aplicado en `libro/` (L35); resta confirmar la grafía con el autor.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Barthes; sustitución `‹›` → `""`; typos (`plesocráticos`, `con-notaciones`, `conlleva.,`, `pre-ceden`, `Pierce`→`Peirce`, `*habitus*[^32]*,*`); `[^29]` con punto final; fragmento suelto `México, 1983…` eliminado; diálogo «máquinas de máquinas → semiótica asignificante algorítmica» (UNESCO) y «puntos nodales → point de capiton» (Žižek). Validación `0` errores, PDF `dist/cap_14_parte3_ensayo_1.pdf` (21 págs., 7.864 → 8.166 pal., 33 → 35 notas) y reporte `dist/cambios_cap_14_parte3_ensayo_1.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezados unificados (parte + ensayo); epígrafe de Barthes; sustitución `‹›` → `""`; typos (`plesocráticos`, `con-notaciones`, `conlleva.,`, `pre-ceden`, `Pierce`→`Peirce`, `*habitus*[^32]*,*`); `[^29]` con punto final; fragmento suelto `México, 1983…` eliminado; diálogo «máquinas de máquinas → semiótica asignificante algorítmica» (UNESCO) y «puntos nodales → point de capiton» (Žižek). Validación `0` errores, PDF `dist/cap_14_parte3_ensayo_1.pdf` (21 págs., 7.864 → 8.166 pal., 33 → 35 notas) y reporte `dist/cambios_cap_14_parte3_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_14_parte3_ensayo_1.pdf` antes de la Fase 4.

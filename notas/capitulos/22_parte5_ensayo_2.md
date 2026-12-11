@@ -72,7 +72,7 @@
 - [ ] **Términos que se profundizan o debutan en este capítulo (evaluar al cierre para `31_glosario.md` y `mapa_obra.md`):** *Psicopolítica* / *Capitalismo de la emoción* / *Panóptico digital* (B.-C. Han) y contrapunto crítico al *Eclipse de la razón comunicativa* (A. Cortina).
 
 ## 5. Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Ejecutado el plan confirmado de 7 puntos con protagonismo conceptual de Byung-Chul Han (*Infocracia* y *Psicopolítica*) en diálogo con Adela Cortina, Yuval Noah Harari y UNESCO, junto con los tres ajustes textuales de 2006 (`cede el paso a la metaestabilidad`, concordancias en `L105`/`L113` y elipsis `[...]` en `[^21]`). Validado sin errores ni alertas (`6,980` palabras, `26` notas al pie), compilado en `dist/cap_22_parte5_ensayo_2.pdf` (`18` págs.) y generado `dist/cambios_cap_22_parte5_ensayo_2.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Ejecutado el plan confirmado de 7 puntos con protagonismo conceptual de Byung-Chul Han (*Infocracia* y *Psicopolítica*) en diálogo con Adela Cortina, Yuval Noah Harari y UNESCO, junto con los tres ajustes textuales de 2006 (`cede el paso a la metaestabilidad`, concordancias en `L105`/`L113` y elipsis `[...]` en `[^21]`). Validado sin errores ni alertas (`6,980` palabras, `26` notas al pie), compilado en `dist/cap_22_parte5_ensayo_2.pdf` (`18` págs.) y generado `dist/cambios_cap_22_parte5_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** Aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_22_parte5_ensayo_2.pdf` antes de pasar a Fase 4 (cierre editorial del capítulo).
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

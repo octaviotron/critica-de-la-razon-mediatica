@@ -24,7 +24,7 @@
 7. **«Gran Otro» → feeds algorítmicos** (tras L135, el cierre de Žižek): el gran Otro lacaniano se vuelve instancia automatizada —el *feed*, la métrica de validación, la plataforma que perfila—. Descriptivo (extiende la cita de Žižek ya existente), sin nota nueva.
 8. **Subjetividad massmediática → «sociedad fantasma»** (tras L115): la relación de interioridad con el medio deriva en desubjetivación algorítmica. Con **É. Sadin** (*La vie spectrale*, «apariciones fugitivas, sin alma, espectrales», p. 116 [PDF], `[trad. propia]`), nota `[^sadin]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 9. Auto-revisión de voz, `validar_libro.py --capitulo 18` → `0` errores, PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -47,7 +47,7 @@
 - [ ] **Sadin (*La vie spectrale*):** cita `p. 116 [PDF]` — confirmar folio impreso.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; `Katerine`→`Katherine`; comillas desbalanceadas (L11, L63); comilla suelta en Gramsci (L41); asteriscos (`incorpora*l`, `*videopensa*r`, `L*a máquina`); `Ibid`→`Ibíd`; puntos finales (`[^3]`, `[^10]`, `[^11]`); diálogos «gran Otro → instancia automatizada» (Žižek, descriptivo) y «subjetividad massmediática → sociedad fantasma» (Sadin, `[^sadin]`). Validación `0` errores, PDF `dist/cap_18_parte4_ensayo_2.pdf` (17 págs., 6.175 → 6.426 pal., 20 → 21 notas) y reporte `dist/cambios_cap_18_parte4_ensayo_2.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; `Katerine`→`Katherine`; comillas desbalanceadas (L11, L63); comilla suelta en Gramsci (L41); asteriscos (`incorpora*l`, `*videopensa*r`, `L*a máquina`); `Ibid`→`Ibíd`; puntos finales (`[^3]`, `[^10]`, `[^11]`); diálogos «gran Otro → instancia automatizada» (Žižek, descriptivo) y «subjetividad massmediática → sociedad fantasma» (Sadin, `[^sadin]`). Validación `0` errores, PDF `dist/cap_18_parte4_ensayo_2.pdf` (17 págs., 6.175 → 6.426 pal., 20 → 21 notas) y reporte `dist/cambios_cap_18_parte4_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_18_parte4_ensayo_2.pdf` antes de la Fase 4.
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

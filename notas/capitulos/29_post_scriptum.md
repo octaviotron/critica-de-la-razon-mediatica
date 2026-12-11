@@ -19,7 +19,7 @@
 ### Fase B — Puente «Veinte años después» (Varoufakis + Reyes)
 3. Tras L99: coda sobre el horizonte socialista 20 años después, notas `[^varoufakis]` y `[^reyes]` (definiciones **antes** de `### Tercer movimiento:` para no tocar el bloque protegido de Biardeau).
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 4. `validar_libro.py --capitulo 29` → `0` errores (sección Biardeau intacta), PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -42,7 +42,7 @@
 - [ ] **Citas integradas en vez de notas al pie:** decisión forzada por la protección del bloque de Biardeau (no puede haber `---` + notas después de `### Tercer movimiento:`). Documentado para el autor.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado (`# Post-scriptum: Por el socialismo`); parentético limpio; erratas (`Fukuyama`, `¡Los dioses…!`, `Estado-mercado`, `trabajos`, `Para mí`, `Lévi-Strauss`, `libertad-necesidad`, `arendtianos`, `G. Lukács`, `transversión`); puente «veinte años después» con Varoufakis y C. Reyes (citas integradas, sin notas, para preservar el bloque protegido de Biardeau). Validación `0` errores, `0` advertencias, sección Biardeau intacta. PDF `dist/cap_29_post_scriptum.pdf` (26 págs., 9.250 → 9.463 pal.) y reporte `dist/cambios_cap_29_post_scriptum.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado (`# Post-scriptum: Por el socialismo`); parentético limpio; erratas (`Fukuyama`, `¡Los dioses…!`, `Estado-mercado`, `trabajos`, `Para mí`, `Lévi-Strauss`, `libertad-necesidad`, `arendtianos`, `G. Lukács`, `transversión`); puente «veinte años después» con Varoufakis y C. Reyes (citas integradas, sin notas, para preservar el bloque protegido de Biardeau). Validación `0` errores, `0` advertencias, sección Biardeau intacta. PDF `dist/cap_29_post_scriptum.pdf` (26 págs., 9.250 → 9.463 pal.) y reporte `dist/cambios_cap_29_post_scriptum.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_29_post_scriptum.pdf` antes de la Fase 4.
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)

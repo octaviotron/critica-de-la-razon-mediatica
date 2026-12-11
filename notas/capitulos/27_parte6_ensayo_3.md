@@ -22,7 +22,7 @@
 ### Fase B — Diálogo de actualización (1)
 6. **Sadin (*La vie spectrale*)** — «tela arácnida» digital / fijación de los cuerpos vs cuerpo-potencia (tras L95). Nota `[^sadin]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 7. `validar_libro.py --capitulo 27` → `0` errores, PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -45,6 +45,6 @@
 - [ ] **Han (*La sociedad del cansancio*):** localizar fuente primaria citable para el cierre (cuerpo agotado vs cuerpo-potencia).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado (`# Ensayo III: … cuerpo-potencia`); reconstrucción de la llamada `[^3]`; `‹›` → `«»`; puntos finales y `Op. cit.` en notas; erratas (`lo discursos`, `estratrificación`); diálogo «tela arácnida digital / fijación de los cuerpos» (Sadin, `[^sadin]`). Validación `0` errores, PDF `dist/cap_27_parte6_ensayo_3.pdf` (25 págs., 9.779 → 9.980 pal., 20 → 21 notas) y reporte `dist/cambios_cap_27_parte6_ensayo_3.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado (`# Ensayo III: … cuerpo-potencia`); reconstrucción de la llamada `[^3]`; `‹›` → `«»`; puntos finales y `Op. cit.` en notas; erratas (`lo discursos`, `estratrificación`); diálogo «tela arácnida digital / fijación de los cuerpos» (Sadin, `[^sadin]`). Validación `0` errores, PDF `dist/cap_27_parte6_ensayo_3.pdf` (25 págs., 9.779 → 9.980 pal., 20 → 21 notas) y reporte `dist/cambios_cap_27_parte6_ensayo_3.md`.
 - [x] **2026-12-01 — Poda de densidad metafórica (Bloque B):** Evaluada y **no aplicada** — el capítulo es el clímax lírico-filosófico de la obra (Spinoza/Derrida/Maffesoli/Negri) y su proliferación metafórica sobre «el cuerpo» es intencional y acumulativa (construye la teoría del *cuerpo-potencia*), no decorativa; no hay apilamientos «sin rendir» que recortar sin aplanar la voz. La señalización tampoco se fuerza (el ensayo fluye sin secciones por diseño). Se deja constancia para eventual revisión del autor.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_27_parte6_ensayo_3.pdf` antes de la Fase 4.

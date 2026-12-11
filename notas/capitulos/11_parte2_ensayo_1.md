@@ -23,7 +23,7 @@ Apertura de la Segunda Parte (*Campos híbridos y lecturas transversales*; epíg
 6. **Campos híbridos y culturas híbridas** (tras L57, donde el capítulo promete abundar sobre García-Canclini): desarrollar la *hibridación* que el título anuncia y el cuerpo deja pendiente — **García-Canclini** (*Culturas híbridas*, ya citado en `[^15]`) + hibridación físico/digital (**Kingsley L. Dennis**, contexto) + ejemplo contemporáneo de hibridación cultural latinoamericana en entornos digitales. Rellena el vacío entre el título «campos híbridos» y el desarrollo solo *bourdieuiano* de los campos.
 7. **Lecturas transversales** (liviano, puede plegarse a §6): recuperar la *transversalidad* (Guattari, ya en el vocabulario del libro — nota `[^5]`) que el subtítulo anuncia, conectando los campos con el rizoma/transversalidad de las sensibilidades digitales.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 8. Auto-revisión de voz (sin los 5 anti-patrones), `validar_libro.py --capitulo 11` → `0` errores (las omisiones `15`/`19` deben desaparecer), PDF limpio + `reporte_cambios.py --incluir-diffs`, `estado: "en_revision"`, resumen de 5–10 viñetas.
 
 ## Sugerencias de actualización y ampliación
@@ -48,5 +48,5 @@ Apertura de la Segunda Parte (*Campos híbridos y lecturas transversales*; epíg
 - [ ] **`Hibridación` como candidato al Glosario** (hoy sin entrada en `31_glosario.md`; el diálogo de §B6 lo introduce).
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Aplicado el plan ampliado (encabezado de parte y de ensayo unificados; comillas `‹›` → `""`; punto final `[^20]`; restauración de omisiones `[^15]`/`[^17]`/`[^19]`; diálogos de hibridación/García-Canclini+Dennis y de gusto algorítmico/Olmedo Neri+UNESCO). Validación `0` errores (desaparecen las 2 advertencias de omisión), PDF `dist/cap_11_parte2_ensayo_1.pdf` (14 págs., 5.108 → 5.561 pal., 19 → 22 notas) y reporte `dist/cambios_cap_11_parte2_ensayo_1.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Aplicado el plan ampliado (encabezado de parte y de ensayo unificados; comillas `‹›` → `""`; punto final `[^20]`; restauración de omisiones `[^15]`/`[^17]`/`[^19]`; diálogos de hibridación/García-Canclini+Dennis y de gusto algorítmico/Olmedo Neri+UNESCO). Validación `0` errores (desaparecen las 2 advertencias de omisión), PDF `dist/cap_11_parte2_ensayo_1.pdf` (14 págs., 5.108 → 5.561 pal., 19 → 22 notas) y reporte `dist/cambios_cap_11_parte2_ensayo_1.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_11_parte2_ensayo_1.pdf` antes de la Fase 4 (cierre editorial del capítulo).

@@ -22,7 +22,7 @@
 5. **Fisher (*Realismo capitalista*)** — reapropiación del deseo colectivo (tras L181). Nota `[^fisher]`.
 6. **Minotti (*Geopolítica híbrida*)** — estallidos 2006 → actualidad, «pulso de las calles» vs «redes sociales» (tras L63). Nota `[^minotti]`.
 
-### Fase C — Validación y entrega
+### Fase C — Validación y compilación del borrador
 7. `validar_libro.py --capitulo 26` → `0` errores, PDF + `--incluir-diffs`, `estado: "en_revision"`, resumen.
 
 ## Sugerencias de actualización y ampliación
@@ -46,7 +46,7 @@
 - [ ] **Reflexión histórica (20 años de Consejos Comunales):** pendiente de redacción del autor.
 
 ## Observaciones del autor (rondas de revisión)
-- [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; erratas (`inestabiidad`, `autoconciente`, `por si misma`, `Buneos Aires`, puntos finales, `Ibid`→`Ibíd`, `Op. cit.`); diálogos «estallidos 2006 → actualidad / calles vs redes» (Minotti/Magul, `[^minotti]`) y «deseo colectivo / realismo capitalista» (Fisher, `[^fisher]`). Validación `0` errores, PDF `dist/cap_26_parte6_ensayo_2.pdf` (25 págs., 9.757 → 10.141 pal., 27 → 29 notas) y reporte `dist/cambios_cap_26_parte6_ensayo_2.md`.
+- [x] **2026-11-29 — Compilación del primer borrador (`en_revision`):** Encabezado unificado; erratas (`inestabiidad`, `autoconciente`, `por si misma`, `Buneos Aires`, puntos finales, `Ibid`→`Ibíd`, `Op. cit.`); diálogos «estallidos 2006 → actualidad / calles vs redes» (Minotti/Magul, `[^minotti]`) y «deseo colectivo / realismo capitalista» (Fisher, `[^fisher]`). Validación `0` errores, PDF `dist/cap_26_parte6_ensayo_2.pdf` (25 págs., 9.757 → 10.141 pal., 27 → 29 notas) y reporte `dist/cambios_cap_26_parte6_ensayo_2.md`.
 - [ ] **En espera de revisión del autor:** aguardar observaciones o aprobación explícita de Juan Barreto sobre `dist/cap_26_parte6_ensayo_2.pdf` antes de la Fase 4.
 
 ## Orientaciones bibliográficas del autor (2026-12-06 — por integrar)
