@@ -30,23 +30,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 
 ## 3. Mapa del Repositorio (Responsabilidades sin Solapamientos)
 
-| Ruta | Naturaleza | Responsabilidad exacta |
-| :--- | :--- | :--- |
-| `AGENTS.md` | Editable (aviso `> 20,000 B`, tope `24,000 B`) | Regla universal siempre activa del workspace. |
-| `.agents/skills/` | Editable (bajo demanda) | 5 Skills: `editar-capitulo`, `procesar-externos`, `cierre-editorial`, `mantenimiento-proyecto`, `empaquetar-revision`. |
-| `libro/` | **Única copia viva** | Capítulos publicables en Markdown (sin notas internas). Los 33 nombres originales son IDs estables (**Opción A**); los nuevos usan nombre descriptivo (`anexo_cambios_segunda_edicion.md`, `id: A1`). |
-| `libro.yaml` | Editable (manifiesto maestro) | Orden del índice (`10` secciones: `preliminares`, `prologos_2006`, `apertura`, Partes I–VI, `cierre`), `34` entradas y `estado`. |
-| `notas/` | Editable | `NOTAS.md`, `orientaciones_autor_2ed.md` (fuente de orientaciones bibliográficas del autor), `mapa_obra.md`, `registro_cambios_edicion.md`, `capitulos/` (fichas espejo + futuro `prefacio_segunda_edicion.md`), `fuentes/` (`catalogo.yaml` + fichas `<slug>.md`) y `estado_sesion.md` (local, ignorado por Git). |
-| `externos/` | **Solo lectura (en Git)** | Biblioteca de bibliografía externa (PDF, HTML, TXT, MD, DOCX, EPUB). Nunca editar ni renombrar. |
-| `CHANGELOG.md` | Editable (hechos cerrados) | Exclusivo para capítulos aprobados e hitos ya completados. |
-| `scripts/edicion/` | Editable (herramientas internas) | 15 scripts Python ejecutados con `python3 -B` (detalle CLI y requisitos en `scripts/README.md`). |
-| `maquetacion/` | Editable (diseño editorial) | Configuración YAML (`diseno_2ed.yaml`), plantillas `LuaLaTeX` (`plantilla/`), activos nuevos (`activos/`) y especificaciones de cubierta/lomo (`cubierta/`). |
-| `SSOT/` | Editable (documentación rectora) | Activos: `README.md`, `flujo_editorial_segunda_edicion.md`, `guia_estilo_editorial.md`, `perfil_voz_autor.md`, `guia_maquetacion_segunda_edicion.md`. Históricos (NO cargar en sesiones normales; se conservan en `SSOT/` por compatibilidad con `respaldo_v1.0/README.md` y `scripts/extraccion_v1/` congelados): `proceso_conversion_pdf_a_md.md` y `detalle_ejecucion_y_auditoria_conversion.md`. |
-| `fuente/` | **INTOCABLE (solo lectura)** | PDF maestro de 2006, QuarkXPress (`.qxp`), `FUENTES/`, `PORTADA/`, `RAZON/images/`. |
-| `respaldo_v1.0/` | **INTOCABLE (solo lectura)** | Copia congelada de los 33 `.md` de 2006, `libro.yaml` v1.0 y SHA-256 (`manifiesto_v1.0.md`). |
-| `scripts/extraccion_v1/` | **CONGELADO (solo lectura)** | Pipeline histórico de 2006. Nunca modificar ni re-ejecutar sobre `libro/`. |
-| `dist/` | **Temporal (ignorado por Git)** | Entregas PDF/DOCX, maquetas `LuaLaTeX` (`dist/maqueta/`), reportes diff e índice local `dist/indice_externos/corpus.db` (SQLite FTS5) + `txt/`. |
-| `revision/` | **Temporal (ignorado por Git, salvo su `README.md`)** | Copias adicionales de entregas de revisión guardadas bajo pedido del usuario (ver skill `empaquetar-revision`). |
+El mapa completo de responsabilidades por ruta, el árbol técnico del repositorio y el inventario de `fuente/` viven en **`SSOT/README.md`** (§2 y §3). Los límites de escritura (directorios intocables y temporales) están en §5 de este archivo.
 
 ---
 
