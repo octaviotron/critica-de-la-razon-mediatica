@@ -9,6 +9,7 @@ Contexto raíz, límites inviolables, decisiones editoriales cerradas y arranque
 * **Obra:** *Crítica de la Razón Mediática. Ensayos sobre biopolítica y potencia política del cuerpo (Pre-textos para un debate por el socialismo)*
 * **Autor:** Juan Barreto Cipriani (1.ª ed.: UCV / CIPOST, Caracas, 2006; ISBN `980-12-1936-X`) | **Asesoría informática:** Octavio Rossell Tabet (`octavio.rossell@gmail.com`)
 * **Objetivo activo:** Preparar la **Segunda Edición** trabajando **un capítulo `.md` a la vez** en `libro/`, con cero fricción CLI para el usuario (opera en lenguaje natural; el agente ejecuta silenciosamente `scripts/edicion/` con `python3 -B`).
+* **Condición de entrega (2.ª ed.):** toda la obra se encuentra en **edición del primer borrador**; **ningún** capítulo se ha entregado aún al autor. El valor `estado: en_revision` de `libro.yaml` significa «en edición del borrador», **no** «entregado». Esta condición es global y solo cambia por indicación expresa del usuario (no se infiere de compilar un PDF en `dist/`).
 * **Base verificada (2006):** `33` archivos congelados en `respaldo_v1.0/md/` (`197,690` palabras, `535` notas al pie, `100.000%` integridad alfanumérica) + anexo de cierre `A1` en `libro/` (`34` entradas en `libro.yaml`; el conteo vivo de palabras —excluyendo `libro/README.md`— lo reporta `validar_libro.py`).
 * **Arranque rápido en sesión nueva:** Si el usuario dice *«sigamos»* o pregunta *«¿cómo vamos?»*, ejecutar primero `python3 -B scripts/edicion/contexto_capitulo.py --estado` (muestra `notas/estado_sesion.md` si existe —archivo local que puede faltar en un clon nuevo—, el tablero de `estado` de `libro.yaml` y el último registro de `notas/registro_cambios_edicion.md`) antes de proponer el siguiente paso. `validar_libro.py` queda para validar, no para retomar.
 
@@ -90,7 +91,7 @@ Detalle normativo (21 compuestos protegidos, ejemplo antes/después y las **7 ad
 ## 7. Skills en Lenguaje Natural y Herramientas (`scripts/edicion/`)
 
 Activar la Skill correspondiente según la solicitud del usuario:
-* **Editar / validar / entregar / aprobar un capítulo:** `.agents/skills/editar-capitulo/SKILL.md`
+* **Editar / validar / compilar el borrador / aprobar un capítulo:** `.agents/skills/editar-capitulo/SKILL.md`
 * **Añadir, indexar o fichar bibliografía en `externos/`:** `.agents/skills/procesar-externos/SKILL.md`
 * **Cierre editorial final (bibliografía, glosario, índice, anexo `A1`, onomástico):** `.agents/skills/cierre-editorial/SKILL.md`
 * **Empaquetar el lote de revisión para el autor (lectura de autoría propia, sumario y cambios/pendientes):** `.agents/skills/empaquetar-revision/SKILL.md`

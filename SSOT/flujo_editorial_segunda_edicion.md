@@ -17,6 +17,7 @@
 5. **Separación clara entre pendientes/seguimiento ([`notas/`](../notas/)) e historial cerrado ([`CHANGELOG.md`](../CHANGELOG.md)):** En [`notas/`](../notas/) viven las ideas/pendientes globales ([`NOTAS.md`](../notas/NOTAS.md)), la fuente trazable de las orientaciones bibliográficas del autor ([`orientaciones_autor_2ed.md`](../notas/orientaciones_autor_2ed.md)), la panorámica de la obra ([`mapa_obra.md`](../notas/mapa_obra.md)), la bitácora detallada de cambios al libro ([`registro_cambios_edicion.md`](../notas/registro_cambios_edicion.md)), las fichas espejo por ensayo ([`notas/capitulos/`](../notas/capitulos/)) y el catálogo/fichas de bibliografía externa ([`notas/fuentes/`](../notas/fuentes/)). [`CHANGELOG.md`](../CHANGELOG.md) registra únicamente capítulos ya *aprobados* e hitos técnicos completados.
 6. **Respaldo inmutable de la 1.ª edición ([`respaldo_v1.0/`](../respaldo_v1.0/)):** Conserva congelados los 33 archivos originales de 2006 y su manifiesto estructural (`respaldo_v1.0/libro.yaml`) para tener siempre una referencia exacta y poder compilar la 1.ª edición (`v1.0.0`) aunque cambien los archivos de `libro/` o la estructura del índice.
 7. **Artefactos compilados fuera de Git (`dist/`):** Los PDFs y archivos Word (`.docx`) generados para lectura/revisión del autor se escriben en `dist/`, carpeta excluida en [`.gitignore`](../.gitignore) (que además excluye el archivo local `notas/estado_sesion.md`, ver §2.2).
+8. **Condición global de entrega (2.ª ed.):** todo el proyecto se halla en **edición del primer borrador**; **ningún** capítulo se ha entregado aún al autor. El `estado: en_revision` de [`libro.yaml`](../libro.yaml) indica «en edición del borrador», **no** «entregado al autor». Compilar un PDF en `dist/` (punto 7) **no** equivale a entregarlo: es solo un artefacto de trabajo. Esta condición es global (no por capítulo), su valor por defecto es «no entregado» y **solo cambia por indicación expresa del usuario**; cuando cambie, se actualizará aquí y en [`AGENTS.md`](../AGENTS.md) de forma explícita.
 
 ### 1.1. Clasificación de autoría (`autoria`) para lotes de revisión
 
@@ -46,8 +47,8 @@ Todo el avance de la Segunda Edición se basa en repetir este ciclo simple:
 2. Editar y actualizar el contenido con la IA (siguiendo SSOT/guia_estilo_editorial.md)
         │
         ▼
-3. La IA valida ese capítulo, prepara la entrega al autor (PDF limpio en dist/ por defecto + resumen breve)
-   y genera su reporte detallado contra 2006 (reporte_cambios.py --capitulo <id> --incluir-diffs)
+3. La IA valida ese capítulo y compila el artefacto de trabajo (PDF limpio en dist/ por defecto + resumen breve)
+   y genera su reporte detallado contra 2006 (reporte_cambios.py --capitulo <id> --incluir-diffs). *(Compilar no es entregar: la entrega al autor solo ocurre por indicación expresa, ver §1.8.)*
         │
         ▼
 4. Revisión del autor ──► ¿Solicita cambios? ──► Sí ──► Registrar observaciones en notas/capitulos/
@@ -68,7 +69,7 @@ Todo el avance de la Segunda Edición se basa en repetir este ciclo simple:
 ### Cómo operar en lenguaje natural con la IA (sin comandos manuales)
 En cada etapa basta pedirle a la IA:
 * **Al empezar un capítulo:** *"Lee `SSOT/guia_estilo_editorial.md` y actualiza `libro/19_parte4_ensayo_3.md` con estas orientaciones..."*
-* **Para enviarlo al autor:** *"Valida el capítulo 19, genera su PDF limpio en `dist/` para el autor y dame un resumen breve de los cambios."* *(Si el autor pide Word `.docx` o PDF etiquetado `[ID.PPP]`, indícalo expresamente.)*
+* **Para compilar el borrador (aún sin entregar al autor):** *"Valida el capítulo 19, genera su PDF limpio en `dist/` y dame un resumen breve de los cambios."* *(Compilar no es entregar: la entrega al autor solo ocurre por indicación expresa. Si el autor pide Word `.docx` o PDF etiquetado `[ID.PPP]`, indícalo expresamente.)*
 * **Al recibir comentarios del autor:** *"Aplica estas observaciones del autor sobre `libro/19_parte4_ensayo_3.md` y vuelve a generar el PDF del capítulo."*
 * **Al aprobarse el capítulo:** *"El autor aprobó el capítulo 19; márcalo como aprobado en `libro.yaml` y regístralo en `CHANGELOG.md`."*
 * **Para consultar avance:** *"Muéstrame el avance de los capítulos según `libro.yaml`."*
@@ -85,9 +86,9 @@ Para incorporar bibliografía contemporánea (PDFs, artículos HTML, TXT, MD, DO
 
 ### 2.2. Higiene de Sesión y Memoria Mínima entre Conversaciones
 El historial de una conversación se reenvía completo en cada turno, de modo que un chat largo tras cargar capítulos extensos (`07`, `10`, `19`, `26`, `27`) encarece cada paso. Para abrir conversaciones limpias sin perder continuidad:
-1. **Una conversación nueva por capítulo:** al entregar o cerrar un capítulo (o cada 2–3 bloques en ensayos `> 50 KB`), abrir una sesión nueva o compactar el contexto antes de continuar.
+1. **Una conversación nueva por capítulo:** al cerrar un capítulo o compilar su borrador (o cada 2–3 bloques en ensayos `> 50 KB`), abrir una sesión nueva o compactar el contexto antes de continuar.
 2. **Retomar con `--estado`:** al empezar una sesión, ejecutar `python3 -B scripts/edicion/contexto_capitulo.py --estado`. Muestra `notas/estado_sesion.md`, el tablero de `libro.yaml` y el último registro de `notas/registro_cambios_edicion.md`. `--estado` y `--capitulo` son excluyentes (usar uno u otro).
-3. **Estado de sesión (`notas/estado_sesion.md`):** archivo local, ignorado por Git (puede no existir tras un `git clone`; se crea bajo demanda), `<= 2,048 B`, que se **sobrescribe** sin acumular historial al terminar un bloque sustantivo, entregar un borrador, recibir observaciones o cerrar sesión (no en cada micro-edición). Solo apunta al trabajo en curso: **no** sustituye ni contradice a `notas/capitulos/` (observaciones del autor), `notas/registro_cambios_edicion.md` ni `CHANGELOG.md`; ante discrepancia prevalecen estos.
+3. **Estado de sesión (`notas/estado_sesion.md`):** archivo local, ignorado por Git (puede no existir tras un `git clone`; se crea bajo demanda), `<= 2,048 B`, que se **sobrescribe** sin acumular historial al terminar un bloque sustantivo, compilar un borrador, recibir observaciones o cerrar sesión (no en cada micro-edición). Solo apunta al trabajo en curso: **no** sustituye ni contradice a `notas/capitulos/` (observaciones del autor), `notas/registro_cambios_edicion.md` ni `CHANGELOG.md`; ante discrepancia prevalecen estos.
 4. **Verificar por diff:** tras editar `libro/`, comprobar con `git diff libro/<archivo>.md` y `validar_libro.py --capitulo <id>` en lugar de releer el capítulo completo.
 5. **Agrupar peticiones afines:** en rondas de correcciones o ajustes de maquetación, reunir varios cambios en un mismo mensaje.
 6. **Recomendación de uso (no obligatoria, depende del entorno):** reservar el modelo más potente para planear intervenciones y redactar prosa en la voz del autor, y usar uno ligero para tareas mecánicas (validar, compilar, buscar citas, fichar libros, sincronizar documentación).
