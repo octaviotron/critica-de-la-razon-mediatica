@@ -33,7 +33,7 @@ Guía práctica para editar ***Crítica de la Razón Mediática*** (Juan Barreto
 flowchart TD
     A["1. Elegir capítulo"] --> B["2. El agente prepara el contexto y propone un plan"]
     B --> C["3. Edición del capítulo"]
-    C --> D["4. Validación y entrega: PDF limpio + resumen"]
+    C --> D["4. Validación y compilación: PDF limpio + resumen"]
     D --> E{"5. Revisión del autor"}
     E -->|"Pide cambios"| F["Registrar observaciones"]
     F --> C
@@ -63,7 +63,7 @@ El agente aplica las **7 decisiones editoriales** del proyecto:
 2. **Anclaje temporal:** cifras y ejemplos de 2006 se contextualizan («hace dos décadas…») y se enlazan con el presente verificado.
 3. **Fuentes en otro idioma:** cita traducida al español en el cuerpo y nota con la edición original y `[trad. propia]`.
 4. **Autores invitados:** se conservan íntegros como memoria de 2006.
-5. **Entrega por defecto:** PDF limpio y un resumen de 5 a 10 viñetas.
+5. **Compilación por defecto:** PDF limpio y un resumen de 5 a 10 viñetas.
 6. **Uniformidad al paso:** comillas `«»` para citas, `""` para énfasis, `Ibíd.` y `Op. cit.` normalizados, y errores recurrentes corregidos.
 7. **Anexo editorial de cierre:** el agente mantiene al día el anexo con la relación de cambios respecto a 2006.
 
@@ -73,10 +73,10 @@ Para citas externas, pídelo así:
 
 El agente comprueba el folio impreso en el texto de la fuente, no solo el número de página del PDF.
 
-### Paso 4 — Validación y entrega
-Pide la entrega cuando el borrador esté listo:
+### Paso 4 — Validación y compilación del borrador
+Pide compilar el borrador cuando esté listo:
 
-- *«Valida el capítulo 19, genera su PDF limpio para el autor y dame un resumen breve de los cambios.»*
+- *«Valida el capítulo 19, genera su PDF limpio en `dist/` y dame un resumen breve de los cambios.»*
 
 El agente revisa el capítulo, genera el PDF en `dist/` y te da el resumen. Si el autor prefiere Word o un PDF con párrafos numerados para comentar, pídelo expresamente:
 
@@ -125,7 +125,7 @@ Abre una conversación nueva (véase el apartado 4) y repite el ciclo.
 
 ## 4. Buenas prácticas para ahorrar contexto y cuota
 
-1. **Una conversación nueva por capítulo.** Al entregar o cerrar un capítulo, abre una sesión nueva. En ensayos muy extensos (07, 10, 19, 26 y 27), conviene cambiar de conversación cada 2 o 3 bloques de trabajo.
+1. **Una conversación nueva por capítulo.** Al compilar el borrador o cerrar un capítulo, abre una sesión nueva. En ensayos muy extensos (07, 10, 19, 26 y 27), conviene cambiar de conversación cada 2 o 3 bloques de trabajo.
 2. **Retoma con «Sigamos».** El agente lee un estado de sesión local, el avance de `libro.yaml` y el último registro de cambios, así que no pierdes el hilo al cambiar de conversación.
 3. **Pide un guardado antes de cerrar la conversación:** *«Guarda el estado de la sesión: capítulo, tramo en curso, último paso, próximo paso y pendientes.»* El archivo es local (no se sube a Git) y se sobrescribe, sin acumular historial.
 4. **Agrupa peticiones.** En rondas de correcciones o ajustes de maquetación, reúne 4 a 6 cambios en un solo mensaje.
