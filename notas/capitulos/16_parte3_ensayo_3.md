@@ -43,7 +43,7 @@
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
 - [ ] **ID temporal por renumerar al cierre:** `[^dataismo]`.
 - [ ] **Fuente:** confirmar folio impreso de la cita (Pág. PDF 6 del artículo; la paginación impresa es pp. 1-36).
-- [ ] **Nota `[^6]` (cita de Palti):** se reconstruyó el fragmento mangled y se corrigieron `un mera`→`una mera` y `un pura`→`una pura` (erratas de conversión; «una mera creencia» ya aparecía correcta antes en la misma nota). Confirmar con el autor.
+- [x] **Nota `[^6]` (cita de Palti):** reconstrucción aplicada en `libro/` (L143: «una mera creencia», «una pura construcción discursiva»). Resta confirmar con el autor.
 
 ## Observaciones del autor (rondas de revisión)
 - [x] **2026-11-29 — Entrega de primer borrador (`en_revision`):** Encabezado unificado; epígrafe de apertura; reconstrucción `‹›` en nota `[^6]`; `Ibid`→`Ibíd` y `Op. cit.`; typos de notas (`Garagalza.`, `Gadamer.`, `Antrhopos`) y de cuerpo (`con-figurada`, `generati - vo`, `pude`, `dasein`); diálogo «el mito → los nuevos mitos tecnológicos» (dataísmo, vía Meza-Rueda y López-Saavedra, `[^dataismo]`). Validación `0` errores, PDF `dist/cap_16_parte3_ensayo_3.pdf` (14 págs., 5.003 → 5.173 pal., 30 → 31 notas) y reporte `dist/cambios_cap_16_parte3_ensayo_3.md`.

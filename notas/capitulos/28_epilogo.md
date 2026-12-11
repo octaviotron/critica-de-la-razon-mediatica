@@ -24,13 +24,13 @@
 
 ## Sugerencias de actualización y ampliación
 - [ ] El formato de *Alfabeto de signos incompletos (`A`–`Z`)* es ideal para una actualización ágil (claves actuales: *Algoritmo*, *Big Data*, *Nube*, *Plataforma*, *Red*). → **Pendiente del autor** (estructura poética suya; confirmar antes de enriquecer letras).
-- [ ] Conectar *Tejiendo ciertas inquietudes* con **Kingsley L. Dennis** y **Yuval Noah Harari** (mapas de información que sustituyen al territorio). → **Descartado** (Dennis solo contexto; Harari ya usado en otros capítulos).
+- [x] Conectar *Tejiendo ciertas inquietudes* con **Kingsley L. Dennis** y **Yuval Noah Harari** (mapas de información que sustituyen al territorio). → **Descartado** (Dennis solo contexto; Harari ya usado en otros capítulos).
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Corregir el título `# EPÍLOGO ¿SE PUEDEN CARTOGRAFIAR ? LOS MASS-MEDIA` → `# Epílogo: ¿Se pueden cartografiar los mass-media?`.
 - [x] Reconstruir todas las entradas del alfabeto `A`–`Z` (incluyendo `# K.-` y las palabras cortadas por guion) y restaurar en la nota `[^7]` el fragmento `*"Democracia o consenso"*)` que se había mezclado en la letra `I`.
-- [ ] Corregir erratas menores heredadas de 2006: `Masmediática` → `Massmediática`, `meqamáquina` → `megamáquina`, `visiónmirada` → `visión-mirada`, `disgresión` → `digresión`, `Paúl Virilio` → `Paul Virilio` y `Monod Jacques` → `Jacques Monod`. → **Hecho.**
-- [ ] Revisar comillas angulares simples (`‹›`) en la nota `[^3]` (L143). → **Hecho:** `‹sociedades de control›` → `«sociedades de control»`.
+- [x] Corregir erratas menores heredadas de 2006: `Masmediática` → `Massmediática`, `meqamáquina` → `megamáquina`, `visiónmirada` → `visión-mirada`, `disgresión` → `digresión`, `Paúl Virilio` → `Paul Virilio` y `Monod Jacques` → `Jacques Monod`. → **Hecho.**
+- [x] Revisar comillas angulares simples (`‹›`) en la nota `[^3]` (L143). → **Hecho:** `‹sociedades de control›` → `«sociedades de control»`.
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **É. Sadin** — `[^sadin]`: *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, p. 74 [PDF] [trad. propia] («surréalisme algorithmique» / refabricación de lo real).

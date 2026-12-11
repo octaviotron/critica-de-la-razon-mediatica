@@ -29,7 +29,7 @@
 ## Sugerencias de actualización y ampliación
 - [x] **Capítulo prioritario de actualización 2006 → actualidad:** contextualizar cifras y plantear el relevo TV → plataformas. → **Hecho:** diálogo «relevo TV → plataformas» (Olmedo Neri, *plataformización*), nota `[^olmedo]`.
 - [x] Incorporar a **Yanis Varoufakis** (pantalla como extracción de renta en la nube). → **Hecho:** diálogo «pantalla → renta de la nube», nota `[^varoufakis]`. *(Dennis, contexto sin página, descartado.)*
-- [ ] En *La superabundancia del signo mediático*: dialogar con **Byung-Chul Han** (*Infocracia*, scroll infinito). → **Descartado** (Han ya usado en `17`).
+- [x] En *La superabundancia del signo mediático*: dialogar con **Byung-Chul Han** (*Infocracia*, scroll infinito). → **Descartado** (Han ya usado en `17`).
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Separar cinco definiciones al pie (antes pegadas al final de las anteriores).

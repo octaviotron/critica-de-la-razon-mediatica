@@ -31,7 +31,7 @@
 ## Sugerencias de actualización y ampliación
 - [x] El motivo central de «los fantasmas del sentido» y la referencia a Derrida abren un puente natural con la *hauntología* de **Mark Fisher**: los futuros cancelados que siguen rondando el lenguaje. → **Hecho:** diálogo con **M. Fisher** (*Realismo capitalista*, «anulación del largo plazo», pp. 94-95, vía reseña Arroyo), nota `[^fisher]` (se usó *Realismo capitalista*, no *Los fantasmas de mi vida*, por no estar en `externos/`).
 - [x] En *Una aproximación a la opacidad*: contrastar la opacidad del sentido con la opacidad de la «caja negra» algorítmica. → **Hecho (descriptivo, sin cita):** diálogo en voz del autor sobre la caja negra algorítmica.
-- [ ] Evaluar un apunte breve con **Slavoj Žižek** sobre la brecha irreductible entre signo y Real. → **Descartado** por densidad (Žižek ya usado en `14`); se priorizaron Fisher + opacidad algorítmica.
+- [x] Evaluar un apunte breve con **Slavoj Žižek** sobre la brecha irreductible entre signo y Real. → **Descartado** por densidad (Žižek ya usado en `14`); se priorizaron Fisher + opacidad algorítmica.
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Revisar el epígrafe partido en líneas `> —` en la apertura del ensayo → reformateado como cita itálica + `> — J. Derrida.`.
@@ -42,11 +42,11 @@
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **M. Fisher** — `[^fisher]`: *Realismo capitalista*, «la anulación del largo plazo se extiende tanto hacia atrás, como hacia delante en el tiempo» (pp. 94-95, vía reseña N. Arroyo, *Teknokultura*).
-- [ ] *(Segundo diálogo — «caja negra algorítmica» — redactado en voz del autor sin cita; fuente Matute → **Descartada** por indicación del autor, 2026-12-01.)*
+- [x] *(Segundo diálogo — «caja negra algorítmica» — redactado en voz del autor sin cita; fuente Matute → **Descartada** por indicación del autor, 2026-12-01.)*
 
 ## Pendientes de verificación (resolver antes de `estado: aprobado`)
 - [ ] **ID temporal por renumerar al cierre:** `[^fisher]`.
-- [ ] **Reyes Matute (`[^matute]`):** → **Descartada** por indicación de Juan Barreto (2026-12-01): el texto fue «solo una sugerencia, por si te parecía válido e interesante». El diálogo «caja negra algorítmica» queda en voz del autor, sin cita.
+- [x] **Reyes Matute (`[^matute]`):** → **Descartada** por indicación de Juan Barreto (2026-12-01): el texto fue «solo una sugerencia, por si te parecía válido e interesante». El diálogo «caja negra algorítmica» queda en voz del autor, sin cita.
 - [ ] **Fisher:** confirmar que la cita «anulación del largo plazo» corresponde a pp. 94-95 de *Realismo capitalista* (verificada vía reseña Arroyo, *Teknokultura* 17(2), 2020).
 
 ## Observaciones del autor (rondas de revisión)

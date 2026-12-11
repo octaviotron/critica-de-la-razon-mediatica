@@ -24,7 +24,7 @@
 
 ## Sugerencias de actualización y ampliación
 - [x] En *Primer movimiento* y *Segundo movimiento* (textos de Juan Barreto): evaluar si se añade una breve coda o *Cuarto movimiento* («Veinte años después»). → **Hecho:** puente «veinte años después» tras el *Segundo movimiento*, con Varoufakis y C. Reyes (citas integradas en el cuerpo).
-- [ ] Puente con **Mark Fisher** (realismo capitalista) y **Slavoj Žižek** (idea emancipatoria). → **Descartado** (Fisher ya usado en `23/25/26`; Žižek solo contexto, sin fuente citable). Sustituidos por Varoufakis + Reyes (fuentes *afin* mapeadas).
+- [x] Puente con **Mark Fisher** (realismo capitalista) y **Slavoj Žižek** (idea emancipatoria). → **Descartado** (Fisher ya usado en `23/25/26`; Žižek solo contexto, sin fuente citable). Sustituidos por Varoufakis + Reyes (fuentes *afin* mapeadas).
 - [x] **Precaución editorial (Tercer movimiento — Javier Biardeau, frontera en línea `101`):** respetada. El bloque desde `### Tercer movimiento:` se conserva íntegro (verificado por `validar_libro.py`).
 
 ## Erratas y detalles técnicos heredados de 2006

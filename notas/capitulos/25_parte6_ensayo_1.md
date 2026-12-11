@@ -28,7 +28,7 @@ Apertura de la Sexta Parte (*Subjetividad y política: del consenso a la volunta
 ## Sugerencias de actualización y ampliación
 - [x] Establecer contrapunto «voluntad política de la multitud» vs régimen de la información de **Byung-Chul Han** (*Infocracia*): la erosión de la acción comunicativa y la infocracia como posdemocracia digital. → **Hecho:** diálogo tras el análisis del consenso, nota `[^han]` (pp. 31 y 34 [PDF]).
 - [x] Dialogar con **Mark Fisher** (*Realismo capitalista*) sobre cómo reactivar la pasión política y romper el desencanto estructural. → **Hecho:** diálogo tras el párrafo de apertura, nota `[^fisher]` (p. 42).
-- [ ] Incluir lectura crítica desde **Slavoj Žižek** sobre los límites del consenso liberal. → **Descartado** (solo ficha de contexto, sin fuente primaria citable; queda pendiente localizar edición con página para el cierre).
+- [x] Incluir lectura crítica desde **Slavoj Žižek** sobre los límites del consenso liberal. → **Descartado** (solo ficha de contexto, sin fuente primaria citable; queda pendiente localizar edición con página para el cierre).
 - [x] **J. Orovitz Sanmartino (Jacobin):** tecnocracia que oculta la decisión / «mundo administrado». → **Hecho:** diálogo tras L45, nota `[^orovitz]`.
 
 ## Erratas y detalles técnicos heredados de 2006

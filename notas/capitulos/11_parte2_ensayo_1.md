@@ -44,7 +44,7 @@ Apertura de la Segunda Parte (*Campos híbridos y lecturas transversales*; epíg
 
 ## Pendientes de verificación y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales por renumerar al cierre:** `[^olmedo]`, `[^unesco]`.
-- [ ] **Nota `[^15]`:** conserva la grafía «García Canclini» (sin guion) en la cita; al cierre evaluar uniformar con «García-Canclini» (usado en el cuerpo).
+- [x] **Nota `[^15]`:** grafía ya uniformada a «García-Canclini» (aplicado en `libro/`; coincide con la grafía del cuerpo).
 - [ ] **`Hibridación` como candidato al Glosario** (hoy sin entrada en `31_glosario.md`; el diálogo de §B6 lo introduce).
 
 ## Observaciones del autor (rondas de revisión)

@@ -27,7 +27,7 @@
 
 ## Sugerencias de actualización y ampliación
 - [x] Conservar el aliento poético-filosófico del cierre y añadir una reflexión sobre la «tela arácnida» digital contemporánea (la Web literalmente como telaraña) frente a la potencia del cuerpo vivo. → **Hecho:** diálogo tras L95, nota `[^sadin]` (Sadin, «fijación de los cuerpos»).
-- [ ] Contrastar el cuerpo agotado y autoexplotado de **Byung-Chul Han** (*La sociedad del cansancio*) con el «cuerpo-potencia» spinozista. → **Descartado** (solo ficha de contexto, sin fuente primaria citable; queda pendiente localizar edición con página).
+- [x] Contrastar el cuerpo agotado y autoexplotado de **Byung-Chul Han** (*La sociedad del cansancio*) con el «cuerpo-potencia» spinozista. → **Descartado** (solo ficha de contexto, sin fuente primaria citable; queda pendiente localizar edición con página).
 
 ## Erratas y detalles técnicos heredados de 2006
 - [x] Limpiar el encabezado roto de QuarkXPress (`## LA TELA ARÁCNIDA AL HILO DEL CUERPO POTENCIA` / `### -`) → `# Ensayo III: El final de la mosca: la tela arácnida al hilo del cuerpo-potencia`.

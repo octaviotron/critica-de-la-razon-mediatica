@@ -29,7 +29,7 @@
 
 ## Sugerencias de actualización y ampliación
 - [x] Aprovechar el cierre sobre **Slavoj Žižek** («la red como el gran Otro lacaniano») para desarrollar el «gran Otro» algorítmico (feeds, métricas, vigilancia). → **Hecho:** diálogo descriptivo «gran Otro → instancia automatizada» (extiende la cita de Žižek ya existente, sin nota nueva).
-- [ ] En *Entre operadores y operaciones*: sumar a **Byung-Chul Han** y **Kingsley L. Dennis**. → **Descartado** (Han ya usado en `17`; Dennis es contexto sin página).
+- [x] En *Entre operadores y operaciones*: sumar a **Byung-Chul Han** y **Kingsley L. Dennis**. → **Descartado** (Han ya usado en `17`; Dennis es contexto sin página).
 - [x] Poner en diálogo el epígrafe de Hayles (poshumanismo) con la desubjetivación contemporánea. → **Hecho:** diálogo «subjetividad massmediática → sociedad fantasma» con **É. Sadin** (*La vie spectrale*), nota `[^sadin]`.
 
 ## Erratas y detalles técnicos heredados de 2006
@@ -37,11 +37,6 @@
 - [x] Verificar ortografía del nombre: `N. Katerine Hayles` → `N. Katherine Hayles`.
 - [x] Corregir comillas `«»` desbalanceadas (L11 `del medio».*` → `del medio.*`; L63 `categórica. Y agrega` → `categórica». Y agrega`), asteriscos dentro de palabra (L59 `incorpora*l` → `incorporal*`; L79 `*videopensa*r` → `*videopensar*`; L163 `L*a máquina de la visión,*` → `*La máquina de la visión,*`), y notas sin punto final (`[^3]`, `[^10]`, `[^11]`).
 - [x] **Extras corregidos:** comilla suelta en epígrafe de Gramsci (L41 `sociales”.*` → `sociales.*`); encabezado unificado (`# Ensayo II: La subjetividad massmediática`); `Ibid` → `Ibíd` (5 notas).
-
-## Erratas y detalles técnicos heredados de 2006
-- [x] Separar `[^13]:` (antes pegada al final de `[^12]:`).
-- [ ] Verificar ortografía del nombre en el epígrafe: `N. Katerine Hayles` → `N. Katherine Hayles`.
-- [ ] Corregir comillas `«»` desbalanceadas (L11 y L63), asteriscos dentro de palabra en L59 (`incorpora*l`), L79 (`*videopensa*r`) y L163 (`L*a máquina de la visión,*`), y notas sin punto final (L143, L157, L159).
 
 ## Autores, citas o frases adicionales por incluir
 - [x] **É. Sadin** — `[^sadin]`: *La vie spectrale*, «apariciones fugitivas, sin alma, espectrales» / «sociedad fantasma» (p. 116 [PDF], `[trad. propia]`).

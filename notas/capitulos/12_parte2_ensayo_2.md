@@ -45,7 +45,7 @@
 
 ## Pendientes de verificación y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales por renumerar al cierre:** `[^varoufakis]`, `[^sadin]`.
-- [ ] **Grafía `García Canclini`** (sin guion) en notas `[^5]`, `[^16]`, `[^20]` y en L35/L79 → uniformar con `García-Canclini` al cierre (mismo criterio que `11`).
+- [x] **Grafía `García Canclini`** (sin guion) en notas `[^5]`, `[^16]`, `[^20]` y en L35/L79 → ya uniformada a `García-Canclini` en `libro/` (mismo criterio que `11`).
 - [ ] **Sadin (*La vie spectrale*):** cita `p. 93 [PDF]` (capa de texto sin folio impreso visible; la sección «Le promptisme généralisé» abre en p. 88 PDF). Confirmar folio impreso o dejar `[PDF]`.
 
 ## Observaciones del autor (rondas de revisión)

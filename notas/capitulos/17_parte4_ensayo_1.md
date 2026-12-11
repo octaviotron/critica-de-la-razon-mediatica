@@ -30,7 +30,7 @@ Apertura de la Cuarta Parte (*Massmediática y construcción de subjetividad*; e
 
 ## Sugerencias de actualización y ampliación
 - [x] Capítulo clave para articular el paso de la subjetivación mediática clásica a la **psicopolítica digital** de **Byung-Chul Han**. → **Hecho:** diálogo «biopoder → psicopolítica» («el sujeto del rendimiento se explota a sí mismo», vía reseña González Pousada, p. 450), nota `[^han]`.
-- [ ] Conectar la «heterogénesis descentrada del sujeto» con **Mark Fisher** (salud mental) y **Kingsley L. Dennis** (reconfiguración perceptiva). → **Descartado** por densidad (no se añadieron para no sobrecargar el capítulo).
+- [x] Conectar la «heterogénesis descentrada del sujeto» con **Mark Fisher** (salud mental) y **Kingsley L. Dennis** (reconfiguración perceptiva). → **Descartado** por densidad (no se añadieron para no sobrecargar el capítulo).
 - [x] Contrastar críticamente la tesis de **Yuval Noah Harari** sobre el «hackeo de humanos» con la perspectiva guattariana. → **Hecho:** diálogo «hackeo algorítmico de la subjetividad» (*21 lecciones*, `[VERIFICAR PÁG.]`), nota `[^harari]`.
 
 ## Erratas y detalles técnicos heredados de 2006

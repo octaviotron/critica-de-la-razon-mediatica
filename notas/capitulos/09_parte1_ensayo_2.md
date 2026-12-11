@@ -33,13 +33,13 @@ Ensayo breve de fuerte carga metafórica (*Un ejercicio sobre materia oscura y a
 
 ## Autores, citas o frases adicionales por incluir (banco de fuentes asignadas)
 - [x] **Nick Bostrom:** [`nick_bostrom_superinteligencia_caminos_peligros_estr.md`](../fuentes/nick_bostrom_superinteligencia_caminos_peligros_estr.md) — *Superinteligencia*; opacidad y alineación de los modelos.
-- [ ] **Óscar Reyes Matute:** [`matute.md`](../fuentes/matute.md) — **Descartada** como fuente citable por indicación de Juan Barreto (ver Observaciones del autor).
+- [x] **Óscar Reyes Matute:** [`matute.md`](../fuentes/matute.md) — **Descartada** como fuente citable por indicación de Juan Barreto (ver Observaciones del autor).
 - [x] **Yuval Noah Harari:** citado por *Homo Deus. Breve historia del mañana* (Debate, Buenos Aires, 2016, p. 360) vía las citas verificadas de [`harari_uca_ar_1.md`](../fuentes/harari_uca_ar_1.md) — tesis dataísta «los organismos son algoritmos». *(Se prefirió *Homo Deus* a *Nexus* por el eje «algoritmo + ADN»; *Nexus* ya debutó en `07`/`08`.)*
 - [x] **J. N. Lafferrière:** [`harari_uca_ar_1.md`](../fuentes/harari_uca_ar_1.md) — crítica al reduccionismo del organismo humano como «mero algoritmo».
 
 ## Pendientes de verificación bibliográfica y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales de notas por renumerar al cierre:** `[^bostrom]`, `[^harari]` y `[^lafferriere]`.
-- [ ] **Ó. Reyes Matute** (`[^matute]`): → **Descartada** como fuente citable. Juan Barreto confirmó (2026-12-01) que el texto fue «solo una sugerencia, por si te parecía válido e interesante»; se retiró la cita y la nota, y la idea de opacidad algorítmica se conserva como prosa propia sin atribución.
+- [x] **Ó. Reyes Matute** (`[^matute]`): → **Descartada** como fuente citable. Juan Barreto confirmó (2026-12-01) que el texto fue «solo una sugerencia, por si te parecía válido e interesante»; se retiró la cita y la nota, y la idea de opacidad algorítmica se conserva como prosa propia sin atribución.
 - [x] **J. N. Lafferrière** (`[^lafferriere]`): año verificado — **2017** (artículo en *El Derecho*, 272-406, según el registro de la Biblioteca del Ministerio Público Fiscal de la Nación).
 - [x] **N. Bostrom** (`[^bostrom]`): folio impreso verificado — **p. 127** (Capítulo 9, «El problema del control», según el Índice de contenidos del propio volumen).
 
