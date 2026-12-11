@@ -11,6 +11,8 @@ description: >-
 
 Este flujo se ejecuta **una sola vez al cierre de la Segunda Edición** (o por bloques expresamente solicitados por el usuario), después de aprobar los capítulos de contenido en `libro.yaml`.
 
+> **Higiene de contexto:** al consultar el histórico de cambios, no abrir a la vez `notas/registro_cambios_edicion.md`, `libro/anexo_cambios_segunda_edicion.md` (`A1`) y `CHANGELOG.md` (se solapan). Basta con uno —preferir `registro_cambios_edicion.md` para el detalle o `A1` para la síntesis— y abrir los otros solo si hace falta un dato concreto (vía `grep`).
+
 ---
 
 ## 1. Verificación Previa del Tablero (`libro.yaml`)

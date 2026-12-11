@@ -25,7 +25,7 @@ Sigue este flujo de principio a fin trabajando siempre **un solo capítulo `.md`
    * Diagnóstico técnico activo (notas huérfanas de 2006, asteriscos impares, comillas `‹›`, encabezados partidos).
    * Ficha espejo en `notas/capitulos/<archivo>.md` y fuentes externas asignadas.
 2. **Leer el contexto mínimo obligatorio:**
-   * `libro/<archivo>.md` (solo el capítulo objetivo).
+   * `libro/<archivo>.md` (solo el capítulo objetivo; en capítulos extensos `> 10,000` palabras —p. ej. `07`, `10`, `19`, `23`, `26`, `27`, `31`— leer por apartado con `read` + `offset`/`limit` y localizar lo relevante con `buscar_libro.py --solo-conteo`, sin abrir el archivo completo).
    * `notas/mapa_obra.md` (evitar repetir autores/conceptos ya introducidos en otros capítulos).
    * `SSOT/perfil_voz_autor.md` (cadencia de Juan Barreto, anti-patrones prohibidos y los 93 términos del Glosario).
    * Las fichas de `notas/fuentes/<slug>.md` pertinentes al capítulo.
@@ -40,6 +40,7 @@ Sigue este flujo de principio a fin trabajando siempre **un solo capítulo `.md`
      python3 -B scripts/edicion/buscar_externos.py "<consulta>" --limite 8
      python3 -B scripts/edicion/buscar_externos.py --leer <slug> --paginas A-B
      ```
+   * **No leer completos `notas/NOTAS.md` (41 KB) ni `notas/orientaciones_autor_2ed.md` (58 KB):** consultar sus menciones solo vía la salida de `contexto_capitulo.py` o con `grep`/`buscar_libro.py`, nunca abriendo el archivo entero.
 4. **Plan previo de intervención y densidad de fuentes (antes de modificar `libro/`):**
    * En capítulos extensos (`> 3,000` palabras) y cuando el usuario no haya dado instrucciones puntuales párrafo por párrafo, proponer primero un **plan breve (5–8 viñetas)**: qué apartados se intervendrán, qué **2–3 fuentes** entrarán en diálogo profundo y qué erratas/omisiones de 2006 se consultarán.
    * **Repertorio, no cuota obligatoria:** las fuentes mapeadas en `notas/fuentes/catalogo.yaml` son insumos disponibles; priorizar **2–3 diálogos sustantivos** antes que forzar menciones superficiales de todos los autores listados.
