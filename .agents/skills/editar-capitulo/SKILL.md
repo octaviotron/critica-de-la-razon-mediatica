@@ -1,7 +1,7 @@
 ---
 name: editar-capitulo
 description: >-
-  Usar cuando el usuario pida editar, actualizar, revisar, validar, entregar al autor
+  Usar cuando el usuario pida editar, actualizar, revisar, validar, compilar el borrador
   o cerrar tras aprobación un capítulo específico de `libro/` para la Segunda Edición
   de Crítica de la Razón Mediática.
 ---
@@ -58,7 +58,7 @@ Aplicar las **7 decisiones editoriales confirmadas** (`SSOT/guia_estilo_editoria
 6. **Sintaxis PangoCairo:** prohibidos `####`, tablas `|...|`, bloques `` ``` ``, imágenes `![...]`, asteriscos impares y notas multipárrafo. En listas numeradas extensas, dejar una línea en blanco entre ítems.
 7. **Casos especiales:**
    * **`29_post_scriptum.md`:** editar únicamente las líneas `1–100` (Juan Barreto); **nunca** modificar desde la línea `101` (`### Tercer movimiento:`, Javier Biardeau) sin orden expresa.
-   * **Capítulos nuevos sin base en `respaldo_v1.0/`** (ej. `A1` `anexo_cambios_segunda_edicion.md` o el futuro `prefacio_segunda_edicion.md`): `reporte_cambios.py` los reportará como capítulos nuevos; seguir el mismo flujo de validación y entrega.
+   * **Capítulos nuevos sin base en `respaldo_v1.0/`** (ej. `A1` `anexo_cambios_segunda_edicion.md` o el futuro `prefacio_segunda_edicion.md`): `reporte_cambios.py` los reportará como capítulos nuevos; seguir el mismo flujo de validación y compilación del borrador.
 8. **Auto-revisión de voz y limpieza OCR (antes de compilar):**
    * Releer los párrafos nuevos frente a `SSOT/perfil_voz_autor.md` para asegurar que **no contienen ninguno de los 5 anti-patrones de prosa sintética** ni redefinen sin consultar los 93 términos del Glosario.
    * Si se citaron PDFs con capa OCR previa (p. ej. `Sadin-Eric-La-Inteligencia-Artificial...pdf`), verificar y limpiar cualquier errata OCR en la cita literal.
@@ -67,14 +67,16 @@ Aplicar las **7 decisiones editoriales confirmadas** (`SSOT/guia_estilo_editoria
 
 ---
 
-## Fase 3 — Validación y Entrega al Autor
+## Fase 3 — Validación y Compilación del Borrador
+
+> La compilación en `dist/` **no** constituye entrega al autor: todo el proyecto sigue en **edición del primer borrador** y **nada** se ha entregado (ver `AGENTS.md` §1 y `SSOT/flujo_editorial_segunda_edicion.md` §1.8). La entrega real solo ocurre por indicación expresa del usuario (habitualmente vía `empaquetar-revision`).
 
 1. **Validar el capítulo:**
    ```bash
    python3 -B scripts/edicion/validar_libro.py --capitulo <id>
    ```
    Corregir cualquier error antes de compilar.
-2. **Compilar entrega en `dist/` (por defecto: PDF limpio de lectura):**
+2. **Compilar el borrador en `dist/` (por defecto: PDF limpio de lectura):**
    ```bash
    python3 -B scripts/edicion/compilar_pdf.py --capitulo <id>
    ```
@@ -83,7 +85,7 @@ Aplicar las **7 decisiones editoriales confirmadas** (`SSOT/guia_estilo_editoria
    ```bash
    python3 -B scripts/edicion/reporte_cambios.py --capitulo <id> --incluir-diffs
    ```
-4. **Entregar al usuario:** ruta del archivo compilado en `dist/` + **resumen breve (5–10 viñetas)** de los cambios y cualquier duda puntual de 2006 para Juan Barreto. Actualizar `notas/estado_sesion.md` con el próximo paso.
+4. **Reportar al usuario:** ruta del archivo compilado en `dist/` + **resumen breve (5–10 viñetas)** de los cambios y cualquier duda puntual de 2006 para Juan Barreto. Actualizar `notas/estado_sesion.md` con el próximo paso.
 
 ---
 

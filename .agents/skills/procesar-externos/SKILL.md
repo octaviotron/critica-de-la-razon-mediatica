@@ -77,4 +77,4 @@ Preservando intactos los campos técnicos (`id`, `archivo`, `sha256`, `paginas`,
    python3 -B scripts/edicion/indexar_externos.py
    ```
 2. Verificar que los enlaces relativos de `notas/fuentes/<slug>.md` y `notas/NOTAS.md` existen y ejecutar `python3 -B scripts/edicion/validar_libro.py --verificar-respaldo`.
-3. Entregar al usuario un resumen breve con las fuentes incorporadas, su cita europea, postura de diálogo y capítulos sugeridos (sin ejecutar `git commit` ni `git push`).
+3. Reportar al usuario un resumen breve con las fuentes incorporadas, su cita europea, postura de diálogo y capítulos sugeridos (sin ejecutar `git commit` ni `git push`).
