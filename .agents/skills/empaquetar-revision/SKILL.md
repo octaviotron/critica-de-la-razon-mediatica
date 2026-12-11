@@ -48,7 +48,8 @@ python3 -B scripts/edicion/sumario_modificaciones.py
 python3 -B scripts/edicion/resumen_cambios_autor.py
 ```
 
-- Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo, **historial de cambios** (entradas fechadas), **erratas corregidas**, **remisión al documento de lectura** para el texto nuevo/modificado (sin repetir el texto, que ya viaja íntegro en el compendio), **fuentes en diálogo** y **pendientes por aprobar**.
+- Genera `dist/cambios_y_pendientes_autor.pdf` (+ fuente `.md`): por capítulo, encabezado legible **«parte - capitulo - titulo»** (p. ej. `1 - capitulo 10 - Ensayo III: …`), **historial de cambios** (entradas fechadas, sin nombres de archivo internos `dist/cap_*.pdf`), **erratas corregidas**, **fuentes en diálogo** y **pendientes por aprobar**.
+- Los pendientes se filtran en `scripts/edicion/fichas.py`: se omiten los ítems de ruido técnico («IDs temporales por renumerar al cierre» y «En espera de revisión del autor»), además de los descartados y placeholders. El texto completo y actualizado viaja íntegro en el documento de lectura (compendio), por lo que la guía **no** repite texto ni incluye sección de «texto nuevo/modificado».
 - El script se asegura de que exista el reporte de diff interno `dist/cambios_cap_<archivo>.md` de cada capítulo (registro técnico del agente); **si falta, lo regenera** con la lógica de `reporte_cambios.py`.
 
 ## 4. Guardado adicional bajo pedido (`revision/`)

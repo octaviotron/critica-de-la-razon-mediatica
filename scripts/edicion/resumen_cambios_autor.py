@@ -8,7 +8,6 @@ repetir el texto del libro, que ya viaja íntegro en el documento de lectura—:
 
 * Historial de cambios (entradas fechadas de la ficha espejo).
 * Erratas y correcciones documentadas.
-* Remisión al documento de lectura (compendio) para el texto nuevo/modificado.
 * Fuentes incorporadas en diálogo.
 * Pendientes por aprobar.
 
@@ -60,8 +59,26 @@ def _nombre_compendio(manifiesto) -> str:
     return f"Critica_de_la_Razon_Mediatica_{clean}-propia.pdf"
 
 
-def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str, compendio: str) -> str:
-    bloques_ins, _ = F.bloques_diff(txt_base, txt_act)
+def _etiqueta_parte(cap: CapituloRef) -> str:
+    """Etiqueta de «parte» para el encabezado: número para las seis partes, nombre para el resto."""
+    sid = cap.seccion_id
+    m = re.match(r"parte_(\d+)", sid)
+    if m:
+        return m.group(1)
+    if sid == "apertura":
+        return "Apertura"
+    if sid == "cierre":
+        return "Cierre"
+    return sid
+
+
+def _etiqueta_capitulo(cap: CapituloRef) -> str:
+    """Encabezado legible «parte - capitulo - titulo» (p. ej. «1 - capitulo 10 - Ensayo III: …»)."""
+    num = cap.id.lstrip("0") if cap.id.isdigit() else cap.id
+    return f"{_etiqueta_parte(cap)} - capitulo {num} - {cap.titulo}"
+
+
+def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str) -> str:
     ficha = F.cargar_ficha(cap)
 
     pa, pb = len(txt_act.split()), len(txt_base.split())
@@ -69,7 +86,7 @@ def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str, compendio: 
     nb = len(re.findall(r"^\[\^[^\]]+\]:", txt_base, re.M))
     add, dele = F.lineas_cambiadas(txt_base, txt_act)
 
-    lineas = [f"## {cap.id} · {cap.titulo}", ""]
+    lineas = [f"## {_etiqueta_capitulo(cap)}", ""]
     lineas.append(
         f"**Palabras:** {pb:,} → {pa:,} (+{pa - pb:,}) · **Notas:** {nb:,} → {na:,} "
         f"(+{na - nb:,}) · **Líneas:** +{add:,} / −{dele:,}"
@@ -87,13 +104,6 @@ def _seccion_capitulo(cap: CapituloRef, txt_base: str, txt_act: str, compendio: 
         for e in ficha.erratas:
             lineas.append("- " + F.a_autor(e))
         lineas.append("")
-
-    lineas.append("### Texto nuevo y modificado")
-    lineas.append(
-        f"Texto completo actualizado en el documento de lectura ({compendio}, cap. {cap.id}) "
-        f"· {len(bloques_ins)} bloque(s) nuevos/modificados."
-    )
-    lineas.append("")
 
     if ficha and ficha.fuentes:
         lineas.append("### Fuentes incorporadas en diálogo")
@@ -124,7 +134,7 @@ def _construir_markdown(out_dir: Path) -> str:
         cb = base_por_archivo.get(cap.archivo)
         txt_base = cb.ruta.read_text(encoding="utf-8") if cb else ""
         _asegurar_diff(cap, out_dir)
-        cuerpo.append(_seccion_capitulo(cap, txt_base, txt_act, compendio))
+        cuerpo.append(_seccion_capitulo(cap, txt_base, txt_act))
 
     fecha = datetime.now().strftime("%Y-%m-%d")
     n = len(objetivos)
@@ -143,7 +153,7 @@ lang: es
 Este documento es una **guía** que no repite el texto del libro: reúne, por capítulo, el
 **historial de cambios**, las **erratas corregidas**, las **fuentes en diálogo** y los
 **pendientes por aprobar**. El texto completo y actualizado se lee en el documento de
-lectura ({compendio}), aquí referido en cada capítulo.
+lectura ({compendio}).
 
 ---
 

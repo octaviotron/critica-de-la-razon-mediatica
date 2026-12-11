@@ -36,6 +36,12 @@ _PATRON_PLACEHOLDER = re.compile(
 )
 # Ítems sin marcar pero resueltos/descartados por anotación en el texto.
 _PATRON_DESCARTADO = re.compile(r"Descartad[oa]|→\s*\*?Hecho\*?|→\s*Resuelt[oa]", re.IGNORECASE)
+# Ítems de ruido técnico que no deben aparecer en los entregables al autor:
+# renumeración de notas temporales (se reserva al cierre) y "en espera de revisión".
+_PATRON_RUIDO_AUTOR = re.compile(
+    r"IDs?\s+temporal(?:es)?.*renumerar|en espera de revisión del autor",
+    re.IGNORECASE,
+)
 
 
 @dataclass
@@ -108,7 +114,11 @@ def cargar_ficha(cap: CapituloRef) -> Optional[FichaDatos]:
     pendientes: List[str] = []
     for _heading, lines in secciones.items():
         for it in _items_marcados(lines, hecho=False):
-            if _PATRON_PLACEHOLDER.search(it) or _PATRON_DESCARTADO.search(it):
+            if (
+                _PATRON_PLACEHOLDER.search(it)
+                or _PATRON_DESCARTADO.search(it)
+                or _PATRON_RUIDO_AUTOR.search(it)
+            ):
                 continue
             pendientes.append(it)
 
@@ -141,6 +151,15 @@ def a_plano(texto: str) -> str:
 _PATRON_DIFF_INTERNO = re.compile(
     r"\s+y\s+(?:reporte(?:\s+comparativo)?(?:\s+en)?|generado)\s+dist/cambios_cap_[A-Za-z0-9_-]+\.md"
 )
+# Referencia interna al PDF de revisión del capítulo (`dist/cap_*.pdf`), que aparece al
+# cierre de los historiales ("compilación de dist/cap_X.pdf (N págs., …)") y se elimina del
+# entregable al autor (que ya recibe el texto íntegro en el documento de lectura).
+_PATRON_CAP_PDF = re.compile(
+    r"[.,]\s*(?:PDF|compilación(?:\s+limpia)?\s+(?:de|en)|compilad[oa]\s+en)\s+"
+    r"dist/cap_[A-Za-z0-9_-]+\.pdf"
+    r"(?:\s*\([^)]*\))?"
+    r"\.?"
+)
 
 
 def _limpiar_puntuacion(t: str) -> str:
@@ -161,9 +180,10 @@ def _limpiar_puntuacion(t: str) -> str:
 
 
 def a_autor(texto: str) -> str:
-    """Limpia un texto para el autor: formato inline + sin referencias internas (diffs)."""
+    """Limpia un texto para el autor: formato inline + sin referencias internas (diffs y PDFs)."""
     t = a_plano(texto)
     t = _PATRON_DIFF_INTERNO.sub("", t)
+    t = _PATRON_CAP_PDF.sub(".", t)
     return _limpiar_puntuacion(t)
 
 
