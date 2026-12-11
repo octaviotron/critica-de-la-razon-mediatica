@@ -408,7 +408,7 @@ Ahora bien, si con esto no es suficiente, junto al asesinato moral del autor, ta
 
 [^5b]: É. Sadin, *La inteligencia artificial o el desafío del siglo. Anatomía de un antihumanismo radical*, Caja Negra Editora, Buenos Aires, 2020, Parte 1 («El giro conminatorio de la técnica», p. 47) y Parte 2 («El estadio prescriptivo de la verdad», p. 119 [PDF]).
 
-[^5c]: Y. N. Harari, *Nexus. Una breve historia de las redes de información desde la Edad de Piedra hasta la IA*, Debate, Barcelona, 2024. Para el análisis crítico de la noción de «dataísmo» formulada previamente en *Homo Deus*, véanse J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"? Una reflexión crítica sobre el libro *Homo Deus. Breve historia del mañana*», *El Derecho*, 272-406, Buenos Aires, y J. L. Meza-Rueda y C. A. López-Saavedra, «El dataísmo: ¿una nueva religión?», *Revista Siwo*, Vol. 19, N.º 1, Heredia, 2026, pp. 1-36.
+[^5c]: Y. N. Harari, *Nexus. Una breve historia de las redes de información desde la Edad de Piedra hasta la IA*, Debate, Barcelona, 2024. Para el análisis crítico de la noción de «dataísmo» formulada previamente en *Homo Deus*, véanse J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"? Una reflexión crítica sobre el libro *Homo Deus. Breve historia del mañana*», *El Derecho*, 272-406, Buenos Aires, 2017, y J. L. Meza-Rueda y C. A. López-Saavedra, «El dataísmo: ¿una nueva religión?», *Revista Siwo*, Vol. 19, N.º 1, Heredia, 2026, pp. 1-36.
 
 [^10b]: É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023, pp. 153-154 [PDF], [trad. propia].
 

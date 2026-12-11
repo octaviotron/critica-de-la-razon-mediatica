@@ -29,21 +29,18 @@ Gran ensayo introductorio del autor (*Profecías y realidades tecnológicas*, *L
 
 ## Pendientes de verificación bibliográfica y notas temporales (resolver antes de `estado: aprobado`)
 - [ ] **IDs temporales de notas al pie por renumerar al cierre (`L409–421`):** `[^5b]`, `[^5c]`, `[^10b]`, `[^11b]`, `[^20b]`, `[^20c]` y `[^20d]`.
-- [ ] **`[VERIFICAR]` datos editoriales faltantes en notas nuevas:**
-  * `[^5c]`: año de publicación de J. N. Lafferrière, «¿Los seres humanos somos meros "algoritmos"?…», *El Derecho*, `272-406`, Buenos Aires ([`harari_uca_ar_1.md`](../fuentes/harari_uca_ar_1.md)).
-  * `[^10b]` / `[^20c]`: confirmar editorial y año exactos de É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023 (PDF sin hoja de créditos; [`la_vie_spectrale.md`](../fuentes/la_vie_spectrale.md)).
-  * `[^20b]`: editorial y ciudad de la edición en español de B.-C. Han, *Infocracia. La digitalización y la crisis de la democracia*, 2022 (PDF de cátedra UNLP sin colofón; [`han_unlp_infocracia.md`](../fuentes/han_unlp_infocracia.md)).
-- [ ] **`[VERIFICAR]` sustitución de `p. X [PDF]` por folio impreso visible (en obras con paginación impresa):**
-  * `[^5b]`: É. Sadin (2020), Parte 2, actualmente `p. 119 [PDF]` ([`sadin_eric_la_inteligencia_artificial_o_el_desafio_d.md`](../fuentes/sadin_eric_la_inteligencia_artificial_o_el_desafio_d.md)).
-  * `[^11b]`: Y. N. Harari, *Nexus* (2024), Cap. 6, actualmente `pp. 235-236 [PDF]` ([`nexus_una_breve_historia_de_las_redes_de_informacion.md`](../fuentes/nexus_una_breve_historia_de_las_redes_de_informacion.md)).
-  * `[^20d]`: A. Cortina (2024), Cap. 9, actualmente `p. 134 [PDF]` ([`etica_o_ideologia_de_la_inteligencia_artificial_adel.md`](../fuentes/etica_o_ideologia_de_la_inteligencia_artificial_adel.md)).
+- [x] **Datos editoriales verificados (2026-12-11):**
+  * `[^5c]`: año de J. N. Lafferrière = **2017** (aplicado en `libro/07`; coincide con `[^lafferriere]` de `09`).
+  * `[^10b]` / `[^20c]`: É. Sadin, *La vie spectrale*, **Grasset, París, 2023** confirmado (ISBN 978-2-246-83135-8).
+  * `[^20b]`: B.-C. Han, *Infocracia*, **Taurus, Madrid, 2022** confirmado (trad. Joaquín Chamorro Mielke).
+- [ ] **Sustitución de `p. X [PDF]` por folio impreso — no resoluble desde el escaneo** (la numeración impresa no aparece en la capa OCR): `[^5b]` `p. 119 [PDF]`, `[^11b]` `pp. 235-236 [PDF]`, `[^20d]` `p. 134 [PDF]`. Se mantiene `[PDF]`; requiere copia limpia del autor para el folio impreso.
 
 ## Autores, citas o frases adicionales por incluir (banco verificado)
 - [ ] **Éric Sadin (2020)** ([`sadin_eric_la_inteligencia_artificial_o_el_desafio_d.md`](../fuentes/sadin_eric_la_inteligencia_artificial_o_el_desafio_d.md)):
   * *Cita europea:* É. Sadin, *La inteligencia artificial o el desafío del siglo. Anatomía de un antihumanismo radical*, Caja Negra Editora, Buenos Aires, 2020.
   * *Eje verificado:* Parte 1, «El giro conminatorio de la técnica» (p. 47 impresa / p. 40–41 PDF) y Parte 2, «El estadio "prescriptivo" de la verdad» (p. 119 PDF; verificar folio impreso antes de citar). Limpiar posibles erratas OCR al transcribir.
 - [ ] **Éric Sadin (2023)** ([`la_vie_spectrale.md`](../fuentes/la_vie_spectrale.md)):
-  * *Cita europea:* É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023 `[VERIFICAR EDITORIAL/AÑO]`.
+  * *Cita europea:* É. Sadin, *La vie spectrale. Penser l'ère du métavers et des IA génératives*, Grasset, París, 2023 (ISBN 978-2-246-83135-8).
   * *Pasajes verificados (`[trad. propia]` del francés):*
     * «¿Es tan difícil dar un simple paso al costado para comprender que se trata de procesos que se inscriben como al cabo de una larga historia del capitalismo y que hoy han llegado a encuadrar la vida humana y despojarnos de nuestras facultades, en el solo nombre de intereses privados y de una visión estrictamente utilitarista del mundo?» (p. 153 `[PDF]`, `[trad. propia]`).
     * Crítica al *«hararisme» et panurgisme*: denuncia el «síndrome de la época» que confunde un éxito editorial de historia general con saber riguroso sobre la IA, produciendo fórmulas efectistas sobre la «superioridad ineluctable de la máquina» o el «fin próximo de la humanidad» (pp. 153–154 `[PDF]`, `[trad. propia]`).
